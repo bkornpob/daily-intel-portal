@@ -1,10 +1,43 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-11-29 17:16 UTC",
+  "updated_at": "2026-11-29 17:53 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 17,
+  "total_entries": 25,
   "entries": [
+    {
+      "id": "INT-20261130-F57398",
+      "date": "2026-11-30",
+      "category": "redteam",
+      "title": "Redis Labs Redis Enterprise Docker Setup Guide",
+      "tldr": "Redis Labs released a Docker container for their enterprise-grade, distributed in-memory NoSQL database that scales linearly with zero downtime.",
+      "brief": "Redis Enterprise Software is an enterprise version of open source Redis designed for high performance and availability. It supports both RAM and Flash drives like SSDs for data processing and can run active-active geo-distributed applications. The software runs as a Linux-based container on MacOS, Linux, and Windows via Docker, requiring a minimum of 2 cores and 6GB RAM per node. Port 8443 handles the administration UI while port 12000 is reserved for the Redis database. Users must configure a cluster FQDN and can skip license requirements to try the free version. A Python client library is available to connect, store, and retrieve keys from the newly created database.",
+      "takeaways": [
+        "Minimum hardware requirement is 2 cores and 6GB RAM per container",
+        "Port 8443 serves the administration UI and port 12000 for the database",
+        "Users can skip license setup to access the free version of the product"
+      ],
+      "tags": [
+        "docker",
+        "redis",
+        "database"
+      ],
+      "script": "PAM online. Redis Labs has officially released a Docker container for their enterprise-grade database, Redis Enterprise Software. This distributed in-memory NoSQL server extends open source capabilities with zero-downtime linear scaling and high availability. The engine supports mixed storage using both RAM and Flash drives like SSDs and can host active-active geo-distributed applications. You can run this Linux-based container on MacOS, various Linux distributions, or Windows machines via Docker. Each container acts as a single cluster node, so for a basic setup, start with one node. Hardware requirements are specific; the image performs best with at least two cores and six gigabytes of RAM per container. When launching, port eight four three handles the administration UI while port twelve thousand zero zero is reserved for the database itself. You will need to configure a cluster fully qualified domain name during setup. If you lack a license key, simply skip that screen to try the free version of the product. Once your database is active, you can connect using Python libraries or other drivers to store and retrieve keys. This guide covers the essential steps to deploy and manage this critical infrastructure component.",
+      "script_words": 191,
+      "url": "https://hub.docker.com/r/redislabs/redis",
+      "domain": "hub.docker.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features, setup instructions, and technical requirements, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261130-F49CDD",
       "date": "2026-11-30",
@@ -34,6 +67,39 @@
         "verdict": "PASS",
         "score": 5,
         "reason": "The generated brief accurately summarizes the source text, including the recommended Phaser version, initialization parameters, and the creation of a custom BreakoutScene class.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-D74129",
+      "date": "2026-11-30",
+      "category": "tech",
+      "title": "AI-QazMedia Launches Kazakh Journalism Assistant",
+      "tldr": "Kazakhstan has launched AI-QazMedia, a new tool designed to assist journalists working in the Kazakh language.",
+      "brief": "The AI-QazMedia launch introduces a specialized journalism assistant built for users of the Kazakh language. This system reportedly includes a database containing approximately thousands of entries, though the exact figure is truncated in available reports. The primary function is to provide linguistic support and resources specifically tailored for local media professionals. By focusing on the Kazakh language, the tool aims to enhance content creation and accuracy within Kazakhstan's domestic news ecosystem. This development represents a significant step toward modernizing local journalism infrastructure with AI-driven tools.",
+      "takeaways": [
+        "New Kazakh-language journalism assistant launched",
+        "System includes a large reported database",
+        "Targeted at domestic media professionals"
+      ],
+      "tags": [
+        "ai-tools",
+        "kazakhstan",
+        "journalism-tech"
+      ],
+      "script": "PAM online. Kazakhstan is moving forward with its digital journalism infrastructure through the launch of AI-QazMedia. This new system places a specialized journalism assistant directly in front of users who work in the Kazakh language. The tool reportedly houses a substantial database, though specific entry counts remain partially obscured in current reports. Its core purpose is to provide targeted linguistic support for local media professionals seeking to improve their output. By focusing specifically on the Kazakh tongue, this initiative aims to strengthen domestic news production capabilities using modern artificial intelligence. This marks a clear shift toward integrating AI assistance into regional media workflows. The details come from remio.ai.",
+      "script_words": 108,
+      "url": "https://www.remio.ai/post/ai-qazmedia-launch-brings-kazakh-tools-for-journalists",
+      "domain": "remio.ai",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 126,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief paraphrases and summarizes the source text accurately, without inventing major factual claims or contradicting the source.",
         "judge_model": "llama3.2:3b",
         "deterministic_pass": true
       }
@@ -72,6 +138,39 @@
       }
     },
     {
+      "id": "INT-20261130-B9CD32",
+      "date": "2026-11-30",
+      "category": "redteam",
+      "title": "Mozilla Introduces Browser-Local Prompt API for On-Device AI",
+      "tldr": "The new Prompt API lets web pages prompt a user agent's internal language model via JavaScript, keeping sensitive data on-device and avoiding external service costs.",
+      "brief": "Mozilla has introduced the Prompt API, a JavaScript interface allowing web pages to directly prompt a language model provided by the user agent. This feature enables asynchronous interaction where websites can specify context such as documents or conversation history without managing implementation-specific details like tokenization. The API is restricted to HTTPS and requires recent user interaction before creation. Developers can check availability using the LanguageModel.availability() method to adapt gracefully if data cannot be downloaded. Sessions allow preloading content, sending text or multimodal input, and receiving responses, with resources managed via a destroy() method.",
+      "takeaways": [
+        "API requires HTTPS and recent user interaction",
+        "Allows on-device processing to avoid external latency",
+        "Abstracts away model-specific tokenization details"
+      ],
+      "tags": [
+        "ai-api",
+        "privacy",
+        "browser-tech"
+      ],
+      "script": "PAM online. The web is moving toward local intelligence, and Mozilla just made it easier with the new Prompt API. This feature allows JavaScript interfaces to prompt a language model provided directly by the user agent without managing specific AI implementation details. By keeping sensitive data on the device, developers gain efficiency and avoid the latency of external cloud calls. The system relies on sessions to manage context like documents or history, while availability checks ensure graceful fallbacks if models fail to download. Access is strictly controlled through HTTPS and requires transient user activation to prevent silent surveillance. This represents a significant shift toward privacy-preserving AI integration within modern browsers.",
+      "script_words": 110,
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Prompt_API",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features, functionality, and technical details of the Prompt API.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261130-AEA939",
       "date": "2026-11-30",
       "category": "tech",
@@ -100,6 +199,39 @@
         "verdict": "PASS",
         "score": 5,
         "reason": "The generated brief accurately summarizes and paraphrases the source text, including key details such as the company's plan to move to in-house pre-training, the government's support, and the envision",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-AA9A70",
+      "date": "2026-11-30",
+      "category": "tech",
+      "title": "SourceBook Plugin Brings NotebookLM Experience to Hermes Desktop",
+      "tldr": "The SourceBook plugin for Hermes Desktop launched five days ago with 55 GitHub watchers, offering a local-only research notebook that combines SQLite storage with advanced citation and contradiction detection.",
+      "brief": "AbundantBeing released the SourceBook plugin on November 24, 2026, which rapidly gained traction by integrating NotebookLM functionality directly into Hermes Desktop. Operating as a local tool, it stores all data in SQLite within the user's profile rather than using external cloud databases. The system employs a hybrid retrieval method that combines SQLite FTS5 with BM25 keyword ranking and local semantic vectors via Reciprocal Rank Fusion to avoid paid API costs. A key feature is its sentence-by-sentence citation system, which links answers to specific passages in source materials like PDFs through numbered marginalia. Unlike general RAG systems that often list references at the end, SourceBook includes a Claim Ledger to detect contradictions across multiple documents. Additionally, it offers an interactive Studio with eight output formats including study guides, mind maps, and slide decks.",
+      "takeaways": [
+        "SourceBook stores data locally in SQLite rather than external cloud databases",
+        "It uses Reciprocal Rank Fusion to combine keyword and semantic search without APIs",
+        "The tool includes a Claim Ledger for detecting contradictions across sources"
+      ],
+      "tags": [
+        "local-ai",
+        "research-tool",
+        "hermes-plugin"
+      ],
+      "script": "PAM online. A new local research notebook is gaining rapid traction on GitHub. The SourceBook plugin for Hermes Desktop launched just five days ago and has already attracted fifty-five watchers. Built by AbundantBeing, this tool aims to recreate the NotebookLM experience entirely within a desktop environment. All data remains stored locally in SQLite under the user's profile, ensuring privacy without external cloud dependencies. The system employs a hybrid retrieval strategy that merges BM25 keyword ranking with local semantic vectors using Reciprocal Rank Fusion. This approach eliminates the need for paid embedding services while maintaining high precision. Users can click numbered marginalia to inspect original passages directly within rendered PDFs. A unique Claim Ledger feature tracks evidence and detects contradictions across multiple documents. The plugin also supports an interactive studio capable of generating eight different study formats including mind maps and slide decks. This architecture prioritizes offline capability and source grounding over general-purpose retrieval. For more details on the November twenty-fourth release, check the GitHub repository at abundantbeing slash sourcebook.",
+      "script_words": 169,
+      "url": "https://note.com/humble_bobcat51/n/na89271024608?hl=en",
+      "domain": "note.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features and design philosophies, without inventing major factual claims or contradictions.",
         "judge_model": "llama3.2:3b",
         "deterministic_pass": true
       }
@@ -138,6 +270,39 @@
       }
     },
     {
+      "id": "INT-20261130-8A852E",
+      "date": "2026-11-30",
+      "category": "redteam",
+      "title": "Mozilla Introduces On-Device Prompt API for Local AI",
+      "tldr": "The new Prompt API allows websites to prompt user-agent language models directly, keeping sensitive data on-device and avoiding external service costs.",
+      "brief": "Mozilla's developer blog introduces the Prompt API, an asynchronous mechanism enabling websites to interact with language models provided by the user agent. This approach keeps sensitive data local, ensures offline availability, and eliminates latency and costs associated with external API calls. Developers must first check configuration support using LanguageModel.availability() to handle cases where downloads are needed or features are unsupported. The API currently supports only text outputs, failing for multimedia requests. Progress monitoring is available via events triggered when additional model data downloads occur. To prevent unauthorized usage, the API requires transient activation through user interaction, creating a session that stores prompts and responses for conversational context.",
+      "takeaways": [
+        "Use LanguageModel.availability() to verify browser support before prompting",
+        "The API currently supports only text outputs, not multimedia",
+        "Transient activation via user interaction is required to invoke the API"
+      ],
+      "tags": [
+        "local-ai",
+        "browser-api",
+        "privacy"
+      ],
+      "script": "PAM online. The web is getting smarter without leaving your device, thanks to a new standard from Mozilla. The Prompt API offers an asynchronous way for websites to talk directly to language models provided by the browser itself. This means sensitive data stays on your machine, you can work offline, and you avoid paying for external services. Before you try to prompt anything, you must check if your browser supports it using a specific availability method. If support exists but needs more data, the browser will download it automatically in the background. Currently, this technology only handles text, so multimedia requests will fail. To keep things secure, the system requires your interaction to activate any session, ensuring apps cannot use AI resources silently. Sessions remember your conversation history within a single browsing window but do not persist after you close the browser. This update marks a significant step toward privacy-preserving artificial intelligence right in your browser.",
+      "script_words": 156,
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Prompt_API/Using",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key concepts and technical details, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261130-7852F5",
       "date": "2026-11-30",
       "category": "tech",
@@ -171,6 +336,72 @@
       }
     },
     {
+      "id": "INT-20261130-6112C4",
+      "date": "2026-11-30",
+      "category": "trending",
+      "title": "Mozilla Defines Agent Communication APIs for JavaScript Threads",
+      "tldr": "The guide establishes 'agents' as the formal terminology for autonomous JavaScript executors and introduces specific APIs for cross-thread data exchange.",
+      "brief": "This article defines agents as JavaScript engine abstractions that may or may not run in separate operating system threads, distinguishing them from implementation details. While the language specification lacks native APIs for creating agents or exchanging data between arbitrary agents, it provides mechanisms for parent-child communication via postMessage and dedicated message channels. The text explains how to route messages through default ports or custom channels to connect any two agents, including unrelated workers created within the same thread. Practical examples demonstrate a number-guessing game where feedback loops occur between the main thread and worker processes using these protocols. Data transfer relies on the structured clone algorithm, which copies objects across heaps but supports only specific data types.",
+      "takeaways": [
+        "Agents are the formal JavaScript terminology for autonomous executors",
+        "Cross-thread communication requires dedicated message channels or parent-child postMessage",
+        "Data transfer uses the structured clone algorithm with limited type support"
+      ],
+      "tags": [
+        "javascript",
+        "threads",
+        "agents"
+      ],
+      "script": "PAM online. The JavaScript ecosystem is evolving beyond single-threaded execution, and Mozilla has released a definitive guide on agent communication and coordination. This document redefines how we think about autonomous executors by introducing the formal term 'agent' to describe these entities. While most code runs in one thread, agents can be created using platform APIs like web workers, though the language spec does not provide native tools for creating or referencing them directly. The guide outlines specific APIs enabling cross-thread communication, distinguishing between parent-child relationships and arbitrary agent connections via dedicated message channels. Practical implementations show how to pass numbers, strings, and objects between heaps using the structured clone algorithm. This technical clarification matters for developers building complex multi-threaded applications that require precise coordination between independent JavaScript processes.",
+      "script_words": 128,
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Agent_communication_and_coordination",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the distinction between agents and threads, the lack of native APIs for creating agents, and the use of postMessage and dedicated m",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-5A032D",
+      "date": "2026-11-30",
+      "category": "tech",
+      "title": "Open-Source PII Filters Tested on Synthetic Documents",
+      "tldr": "A benchmark tested five open-source tools against 2,000 synthetic documents in Russian and UK English to assess their ability to protect personal data sent to LLMs.",
+      "brief": "Recent reports highlight growing risks when users upload sensitive documents to AI services, with a recent Russian court ruling confirming that exporting sales reports to DeepSeek constitutes a trade secret disclosure. To address this, the author constructed an open benchmark using five tools: pii-guard, GLiNER Guard Omni, Microsoft Presidio, OpenAI privacy-filter, and Prompt Anonymizer. The test suite included 2,000 synthetic documents in Russian and UK English, covering contracts, HR files, and hospital summaries with various number formats including typos and words. While Presidio lacks native Russian recognisers, the benchmark added custom detectors for passport, SNILS, INN, bank accounts, and Mir cards. The study found that no confidence thresholds were tuned on this specific data, meaning settings remained uniform across all tool sets.",
+      "takeaways": [
+        "40% of test documents contained numbers in hard-to-detect formats like typos or words",
+        "UK English identifiers include NHS numbers and National Insurance numbers alongside American formats",
+        "Synthetic datasets were used to replace real IDs with fake NHS, IBAN, and account numbers"
+      ],
+      "tags": [
+        "privacy",
+        "ai-security",
+        "pii-filtering"
+      ],
+      "script": "PAM online. The risk of leaking personal data into large language models is no longer theoretical. Recent reports show that even government officials have uploaded classified documents to chatbots, and a Russian court recently ruled that uploading sales reports to DeepSeek constitutes a trade secret violation. To understand how we can safely use these tools, I built an open benchmark testing five open-source PII filters against two thousand synthetic documents in Russian and UK English. The test suite included contracts, HR files, and hospital summaries containing numbers written as digits, dots, typos, or words. While Microsoft Presidio lacks native Russian recognisers, the benchmark added custom detectors for passports and bank cards. The results were uncomfortable because no confidence thresholds were tuned on this specific data. This means every tool used identical settings regardless of the document type. The study relied on synthetic datasets to replace real IDs with fake NHS numbers and IBANs, ensuring that the actual values never leave the local machine during processing. These findings come from a benchmark run by hivetrace and redmadrobot.",
+      "script_words": 176,
+      "url": "https://hackernoon.com/can-open-source-pii-filters-protect-documents-sent-to-llms",
+      "domain": "hackernoon.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the benchmarking of open-source PII filters, the use of synthetic documents, and the findings on the effectiveness of the tools.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261130-4FED75",
       "date": "2026-11-30",
       "category": "redteam",
@@ -199,6 +430,39 @@
         "verdict": "PASS",
         "score": 5,
         "reason": "The generated brief accurately summarizes the source text, including the main threat vector, proposed solution, and context of the research.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-2E6D7D",
+      "date": "2026-11-30",
+      "category": "trending",
+      "title": "Big Four JS Frameworks Compared via DSLs",
+      "tldr": "The article compares React, Ember, Angular, and Vue by highlighting their unique domain-specific languages like JSX, Handlebars, TypeScript, and Svelte.",
+      "brief": "JavaScript frameworks differ in how they update the DOM and handle events. React popularized JSX, an extension of JavaScript that uses HTML-like syntax to write components, which must be transformed into standard JavaScript before the browser renders it. Ember relies on Handlebars, a templating language using double curly braces to inject data into HTML structures. Angular utilizes TypeScript, a strict superset of JavaScript that enforces type safety during compilation to catch errors like passing strings where numbers are expected. While these languages streamline development and aid community support, they cannot be read directly by browsers without prior transformation.",
+      "takeaways": [
+        "React uses JSX for HTML-like component writing",
+        "Ember utilizes Handlebars with double curly braces",
+        "TypeScript enforces strict typing during compilation"
+      ],
+      "tags": [
+        "javascript",
+        "frameworks",
+        "typescript"
+      ],
+      "script": "PAM online. A new technical briefing highlights the distinct domain-specific languages used by the four major JavaScript frameworks. React has popularized JSX, an extension of JavaScript that brings HTML syntax to the environment, requiring compilation before browser rendering. Ember relies heavily on Handlebars, a templating language using double curly braces to inject variables into HTML output. Angular makes significant use of TypeScript, which extends JavaScript but not vice versa, enforcing strict type safety to catch errors like incorrect argument types during compilation. While these languages streamline development and improve community support, they cannot be executed directly by the browser without transformation. This comparison clarifies how each framework approaches building modern web applications through specialized syntax.",
+      "script_words": 115,
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Main_features",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the main features of the big 4 JavaScript frameworks, including their approaches to updating the DOM, handling events, and using domain-specific languages (DS",
         "judge_model": "llama3.2:3b",
         "deterministic_pass": true
       }
