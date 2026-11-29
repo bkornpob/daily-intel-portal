@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "portal_title": "DAILY INTEL",
+  "updated_at": "2026-11-29 16:21 UTC",
+  "last_model": "qwen3.5:4b",
+  "total_entries": 9,
+  "entries": [
+    {
+      "id": "INT-20261129-FC06A5",
+      "date": "2026-11-29",
+      "category": "tech",
+      "title": "Ukraine Passes Crypto Law; Jensen Huang Returns to Nvidia",
+      "tldr": "Ukraine's parliament approved new cryptocurrency legislation while Nvidia confirmed the return of CEO Jensen Huang.",
+      "brief": "Ukraine's parliament has passed a comprehensive law regulating the cryptocurrency industry, aiming to establish clear legal frameworks for digital assets. Simultaneously, Nvidia announced that its former CEO, Jensen Huang, has returned to lead the company following his previous departure. These developments signal significant regulatory progress in Eastern Europe and renewed strategic leadership at a major semiconductor giant.",
+      "takeaways": [
+        "Ukraine approved new legislation to regulate cryptocurrency markets.",
+        "Jensen Huang has rejoined Nvidia as its CEO.",
+        "Both events mark key shifts in regional finance and tech leadership."
+      ],
+      "tags": [
+        "crypto-regulation",
+        "nvidia",
+        "ukraine-policy"
+      ],
+      "url": "https://forklog.com/en/week-in-review-ukraine-passes-crypto-law-jensen-huang-returns-to-nvidia",
+      "domain": "forklog.com",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    },
+    {
+      "id": "INT-20261129-F155E4",
+      "date": "2026-11-29",
+      "category": "tech",
+      "title": "Alibaba's Qwen AI Model Family Overview",
+      "tldr": "The Qwen family ranges from small chatbots to massive AI agents, powered by Alibaba.",
+      "brief": "Alibaba's Qwen model family encompasses a spectrum of artificial intelligence capabilities, from compact chatbots to trillion-parameter agents. These models utilize varying parameter counts to handle diverse tasks efficiently. The architecture allows for scalable deployment across different computational needs. This versatility makes the Qwen family a foundational tool for modern AI applications.",
+      "takeaways": [
+        "Covers pocket-sized chatbots",
+        "Includes trillion-parameter agents",
+        "Demonstrates scalable architecture"
+      ],
+      "tags": [
+        "alibaba",
+        "ai models",
+        "qwen"
+      ],
+      "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "domain": "decrypt.co",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    },
+    {
+      "id": "INT-20261129-D73977",
+      "date": "2026-11-29",
+      "category": "tech",
+      "title": "AI Hackers Freeze College Board Financial Aid Systems",
+      "tldr": "Cybercriminals using AI attacked the College Board to block new student sign-ups and freeze financial aid forms.",
+      "brief": "The College Board confirmed a cyberattack targeting its systems for new student accounts and financial aid applications. Attackers utilized artificial intelligence to execute the intrusion, resulting in frozen forms and halted registrations. This incident highlights the growing threat of AI-driven attacks on educational institutions and their critical administrative processes.",
+      "takeaways": [
+        "AI tools were used to conduct the cyberattack",
+        "Financial aid applications are currently frozen",
+        "New student account sign-ups are blocked"
+      ],
+      "tags": [
+        "cybersecurity",
+        "ai-threats",
+        "education-tech"
+      ],
+      "url": "https://www.msn.com/en-us/technology/cybersecurity/ai-hackers-hit-college-board-freezing-financial-aid-forms-and-new-sign-ups/ar-AA2itCcW?ocid=BingNewsVerp",
+      "domain": "msn.com",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    },
+    {
+      "id": "INT-20261129-D39DED",
+      "date": "2026-11-29",
+      "category": "trending",
+      "title": "Open Source Etiquette Guide",
+      "tldr": "This article outlines essential behaviors for new contributors to MDN Web Docs and other open-source projects.",
+      "brief": "The Mozilla Developer Network recommends reading this guide before starting to contribute to open-source communities. It focuses on foundational etiquette designed to make contributors feel valued, safe, and productive. While it does not cover every aspect of contribution, it establishes core norms for respectful interaction within these environments.",
+      "takeaways": [
+        "Adopt behaviors that foster a safe and valued environment for all contributors.",
+        "Focus on foundational etiquette rather than advanced technical skills initially.",
+        "Apply these norms to MDN Web Docs and similar open-source projects."
+      ],
+      "tags": [
+        "open-source",
+        "etiquette",
+        "contribution"
+      ],
+      "url": "https://developer.mozilla.org/en-US/docs/MDN/Community/Open_source_etiquette",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    },
+    {
+      "id": "INT-20261129-AE4491",
+      "date": "2026-11-29",
+      "category": "redteam",
+      "title": "New InjectionTarget Object for Scripting",
+      "tldr": "Mozilla introduced a new InjectionTarget object to specify targets for CSS and JavaScript injection.",
+      "brief": "The InjectionTarget object provides details necessary for defining where scripts should be injected. It is utilized by the scripting.executeScript(), scripting.insertCSS(), and scripting.removeCSS() methods. This standardizes how developers target specific elements or contexts within their web applications. The change improves clarity and control over script execution environments.",
+      "takeaways": [
+        "InjectionTarget specifies injection targets for CSS and JavaScript",
+        "Used by executeScript, insertCSS, and removeCSS methods",
+        "Enhances developer control over script execution"
+      ],
+      "tags": [
+        "web-api",
+        "scripting",
+        "security"
+      ],
+      "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/scripting/InjectionTarget",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    },
+    {
+      "id": "INT-20261129-A83170",
+      "date": "2026-11-29",
+      "category": "trending",
+      "title": "MDN Encourages Focused GitHub Discussions",
+      "tldr": "MDN Web Docs invites community members to use GitHub Discussions for project-related topics.",
+      "brief": "The MDN Web Docs team is promoting the use of GitHub Discussions as a platform for community engagement. Users are asked to keep each discussion strictly focused on a single topic rather than mixing multiple subjects. This approach aims to improve clarity and ensure efficient communication within the developer community.",
+      "takeaways": [
+        "MDN encourages using GitHub Discussions for project topics",
+        "Discussions must remain focused on one subject only",
+        "Multiple topics should not be combined in a single thread"
+      ],
+      "tags": [
+        "community",
+        "github",
+        "mdn"
+      ],
+      "url": "https://developer.mozilla.org/en-US/docs/MDN/Community/Discussions",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    },
+    {
+      "id": "INT-20261129-46643D",
+      "date": "2026-11-29",
+      "category": "redteam",
+      "title": "SQL Injection Vulnerability in Web Apps",
+      "tldr": "SQL injection exploits web applications that fail to validate user input, allowing attackers to execute malicious SQL commands.",
+      "brief": "This vulnerability occurs when web apps do not properly sanitize or validate data entered by users. Hackers can inject crafted SQL commands through the application interface, which are then executed directly by the backend database. This allows unauthorized access, data manipulation, or system compromise. Preventing this requires strict input validation and parameterized queries.",
+      "takeaways": [
+        "Vulnerability stems from lack of input validation",
+        "Attackers execute malicious SQL via web apps",
+        "Risk includes data theft and system control"
+      ],
+      "tags": [
+        "sql-injection",
+        "web-security",
+        "input-validation"
+      ],
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/SQL_Injection",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    },
+    {
+      "id": "INT-20261129-1CAC63",
+      "date": "2026-11-29",
+      "category": "trending",
+      "title": "MDN GitHub Repositories Guide",
+      "tldr": "This guide outlines the specific code repositories needed for contributing to MDN Web Docs.",
+      "brief": "MDN Web Docs is a complex project with many moving parts, making it difficult for contributors to navigate its structure. This document identifies the distinct GitHub repositories required to effectively contribute to the site's content and infrastructure. Understanding these separate repos helps developers understand how different aspects of the project are managed and maintained.",
+      "takeaways": [
+        "Identifies specific code repositories for MDN contributions",
+        "Clarifies the complex structure of the MDN project",
+        "Helps contributors navigate multiple moving parts"
+      ],
+      "tags": [
+        "mdn",
+        "github",
+        "documentation"
+      ],
+      "url": "https://developer.mozilla.org/en-US/docs/MDN/Community/Our_repositories",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    },
+    {
+      "id": "INT-20261129-17E1A7",
+      "date": "2026-11-29",
+      "category": "redteam",
+      "title": "Website Security Fundamentals",
+      "tldr": "This article explains common web threats and basic hardening techniques for applications.",
+      "brief": "Website security demands vigilance across all design and usage aspects. This introductory guide outlines where threats originate and offers methods to strengthen web applications against frequent attacks. It serves as a foundational resource rather than an exhaustive manual. Understanding these basics is essential for building resilient digital infrastructure.",
+      "takeaways": [
+        "Security requires attention to all website design and usage elements",
+        "Common attack vectors are identified and addressed",
+        "Basic hardening techniques are provided for application protection"
+      ],
+      "tags": [
+        "web-security",
+        "hardening",
+        "threats"
+      ],
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "summary_mode": "ollama"
+    }
+  ]
+}
