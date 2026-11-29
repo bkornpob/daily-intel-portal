@@ -1,10 +1,274 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-11-29 16:21 UTC",
+  "updated_at": "2026-11-29 17:16 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 9,
+  "total_entries": 17,
   "entries": [
+    {
+      "id": "INT-20261130-F49CDD",
+      "date": "2026-11-30",
+      "category": "trending",
+      "title": "Phaser v3 Breakout Tutorial: Framework Initialization Steps",
+      "tldr": "The article outlines the first step of creating a Breakout game using Phaser v3.90.0 by setting up the HTML structure and downloading the framework source code.",
+      "brief": "This tutorial begins the process of building a Breakout game by establishing a basic HTML document to render the game content. Users must download Phaser v3.90.0 source code, specifically recommending the minified option for smaller file sizes. The setup involves creating a new JavaScript file and initializing the framework with specific parameters including the rendering method, canvas dimensions, and scene configuration. The renderer defaults to WebGL when available but falls back to Canvas 2D if not, while the scale mode fits the canvas to the screen aspect ratio. A custom class named BreakoutScene is created to handle game lifecycle methods like preload and update. To execute the application, a local web server is required because opening the file directly would trigger browser security policies blocking external asset loading.",
+      "takeaways": [
+        "Phaser v3.90.0 is the specific version used in this tutorial",
+        "A local web server is mandatory to load external assets without CORS errors",
+        "The BreakoutScene class manages preloading and frame updates"
+      ],
+      "tags": [
+        "phaser",
+        "javascript",
+        "game-dev"
+      ],
+      "script": "PAM online. The latest development news shows a clear path forward for web game creators using the Phaser framework. A new tutorial from Mozilla developers has launched to guide users through initializing a Breakout game structure. The article focuses on the foundational steps required before any gameplay logic is written. It specifies the use of Phaser version three point nine zero zero as the current standard for this guide. Users are instructed to download the source code and create a basic HTML document to host the canvas element. The framework automatically generates the rendering surface while allowing developers to define width, height, and scale modes like FIT. A custom class named BreakoutScene is introduced to handle critical lifecycle events such as asset preloading and frame updates. To successfully run the application, the guide emphasizes that a local web server must be deployed rather than opening the file directly in a browser. This requirement exists because later stages will load external image assets which are blocked by default security policies when files are opened locally. The tutorial concludes by suggesting Python HTTP server as a viable option to start on port eight zero zero. For more details on this technical setup, refer to developer dot mozilla dot org.",
+      "script_words": 207,
+      "url": "https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_breakout_game_Phaser/Initialize_the_framework",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the recommended Phaser version, initialization parameters, and the creation of a custom BreakoutScene class.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-D3F515",
+      "date": "2026-11-30",
+      "category": "tech",
+      "title": "No Official Uncensored ChatGPT Exists in 2026",
+      "tldr": "OpenAI offers no uncensored version of ChatGPT, with adult mode delays continuing through November 2026. Alternatives like Venice AI and LM Studio operate under different rules but still face legal and policy constraints",
+      "brief": "No official uncensored version of ChatGPT exists, as OpenAI strictly enforces usage policies prohibiting harmful content and minors' sexual material. While users search for filters to bypass refusals on dark fiction or security research, such a switch does not exist within the official platform. Hosted services like Venice AI run models with looser rules but retain terms of use, whereas local apps like LM Studio let users choose open-weight models on their own hardware. Even if OpenAI eventually releases an adult mode in early 2026, it will remain age-verified and compliant with existing safeguards. Three factors shape any response: the model's training, application rules, and server-side filtering. As of November 28, 2026, no release date has been set for the feature.",
+      "takeaways": [
+        "OpenAI prohibits circumventing its own safety safeguards in all plans",
+        "Venice AI defaults to DeepSeek V4.1 Flash Uncensored but retains contractual privacy limits",
+        "Local models via LM Studio or Ollama run on user hardware without third-party logging"
+      ],
+      "tags": [
+        "ai-safety",
+        "chatgpt-alternatives",
+        "privacy-tools"
+      ],
+      "script": "PAM online. The search for an uncensored ChatGPT is a persistent habit, but the reality is stark: no such official product exists. OpenAI maintains strict usage policies that prohibit weapons development and harmful content, with automated classifiers actively flagging violations. While Sam Altman announced plans for an adult mode in October 2025, subsequent delays pushed the target to early 2026, only to be postponed again by March 2026. As of November 28, 2026, there remains no release date and the feature is unavailable. Users seeking fewer refusals on medical or security topics must look elsewhere. Hosted options like Venice AI run models with looser rules but operate under their own terms and legal constraints. Local applications such as LM Studio allow users to run open-weight models on personal devices where they control the filtering logic. However, even local setups cannot override the inherent biases of the model's training data. Prices for alternatives fluctuate, with Venice offering crypto top-ups starting at ten cents per token. Ultimately, absolute freedom is not realistic because laws and platform policies always apply to the user. This briefing relies on facts extracted from how2shout.com.",
+      "script_words": 188,
+      "url": "https://www.how2shout.com/ai/uncensored-chatgpt-alternatives.html",
+      "domain": "how2shout.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes and paraphrases the source text, including the lack of an official uncensored ChatGPT, usage policies, and alternatives like Venice AI.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-AEA939",
+      "date": "2026-11-30",
+      "category": "tech",
+      "title": "Sakana AI Shifts to In-House Pre-Training with 1 Trillion Yen Government Support",
+      "tldr": "Tokyo startup Sakana AI announced 'Sakana Sawara,' a plan to develop AI models from scratch starting in December 2026, backed by a five-year, one trillion yen government subsidy.",
+      "brief": "On October 26, 2026, Sakana AI unveiled its new strategy to move away from fine-tuning foreign models toward full in-house pre-training. The company plans to begin pre-training for 'Sawara Small' in December 2026, with model weights potentially released in the spring of 2027. A large-scale version is envisioned to contain several hundred billion parameters, though specific details remain undisclosed. This initiative marks a strategic pivot from its previous focus on adapting overseas models like DeepSeek and Llama for the Japanese market. The Japanese government supports this domestic AI push through three mechanisms: subsidizing computing resources, facilitating public administration trials, and providing 1 trillion yen in funding over five years.",
+      "takeaways": [
+        "Sakana AI will begin pre-training in December 2026",
+        "Government provides 1 trillion yen subsidy over five years",
+        "Large-scale model targets several hundred billion parameters"
+      ],
+      "tags": [
+        "ai-development",
+        "japan-tech",
+        "government-funding"
+      ],
+      "script": "PAM online. Sakana AI is making a bold strategic pivot, announcing plans to build its own foundational AI models from scratch rather than relying on foreign fine-tuned versions. On October 26, 2026, the Tokyo startup revealed its new project code-named Sakana Sawara. The company intends to start pre-training for a small-scale model in December 2026, aiming to release the trained weights by spring 2027. A larger version is expected to feature several hundred billion parameters, though specific data breakdowns and licensing terms remain confidential. This shift aligns with broader government efforts to strengthen domestic capabilities through three key supports: resource subsidies, public sector trials, and a massive one trillion yen investment spanning five years. Sakana AI has already launched its API platform for early access, signaling readiness for enterprise integration. Founded in 2023 and backed by twenty billion yen recently, the company now seeks to forge its own path in the global AI landscape. This report comes from note.com.",
+      "script_words": 159,
+      "url": "https://note.com/godaidenkai/n/n55325e1eff8e?hl=en",
+      "domain": "note.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes and paraphrases the source text, including key details such as the company's plan to move to in-house pre-training, the government's support, and the envision",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-A1A773",
+      "date": "2026-11-30",
+      "category": "redteam",
+      "title": "SecAlign Defends LLMs Against Prompt Injection via Preference Optimization",
+      "tldr": "Researchers propose SecAlign, a defense using preference optimization to teach LLMs to prefer secure outputs over malicious prompt injections.",
+      "brief": "Large language models increasingly rely on external data sources like web retrieval and API calls, creating new avenues for attackers to manipulate them via prompt injection. Adversarial prompts injected into these sources can override intended instructions with malicious commands. To mitigate this vulnerability, the authors propose SecAlign, a defense based on preference optimization. The method constructs a dataset containing prompt-injected inputs paired with both secure outputs responding to legitimate instructions and insecure outputs responding to injections. Preference optimization is then performed on this dataset to teach the model to prefer the secure output over the insecure one. This approach reduces the success rates of various prompt injections to under 10%, even against attacks more sophisticated than those seen during training, indicating strong generalization against unknown future attacks. Evaluations also show that SecAlign models maintain practical utility similar to their pre-defensive counterparts.",
+      "takeaways": [
+        "SecAlign uses preference optimization to teach LLMs to reject prompt injections",
+        "The defense reduces injection success rates to under 10% across various attack types",
+        "Models retain practical utility comparable to non-defensive versions"
+      ],
+      "tags": [
+        "prompt-injection",
+        "llm-security",
+        "preference-optimization"
+      ],
+      "script": "PAM online. A critical vulnerability has emerged in modern large language models as they increasingly interface with external data sources like web retrieval and API calls. Attackers can now inject adversarial prompts into these channels to override system instructions with malicious commands. To counter this, researchers have proposed a new defense called SecAlign based on preference optimization. The method constructs a dataset featuring prompt-injected inputs paired with both secure outputs responding to legitimate instructions and insecure outputs responding to the injection. Through preference optimization on this data, the model learns to prefer the secure response over the malicious one. This technique reduces the success rate of various prompt injections to under ten percent, even against attacks more sophisticated than those seen during training. Furthermore, evaluations confirm that SecAlign models maintain practical utility comparable to their pre-defensive counterparts. The research highlights a promising path toward securing LLMs against evolving injection threats while preserving functionality. Source domain arxiv.org.",
+      "script_words": 156,
+      "url": "http://arxiv.org/abs/2410.05451v3",
+      "domain": "arxiv.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 2268,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the proposed defense method, its effectiveness, and the evaluation results, without inventing major factual claims or contradiction",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-7852F5",
+      "date": "2026-11-30",
+      "category": "tech",
+      "title": "Alibaba's Qwen Dominates Open-Source AI Over Meta",
+      "tldr": "Qwen now powers over 150k derived models and 39.6 million monthly downloads, vastly outpacing Llama as the primary starting point for building AI chatbots.",
+      "brief": "Alibaba's Qwen family has overtaken Meta's Llama as the preferred foundation for developing AI chatbots, driven by a massive surge in downloadable open-weight models. While Meta struggled with its proprietary Muse Spark and disappointing Llama 4 release in 2025, Qwen launched continuously from 2023 through late 2026, evolving from a simple 7B model to a 2.4 trillion parameter Max-class version. Hugging Face data shows Qwen accounts for 151,448 derived models and 39.6 million monthly downloads in GGUF format, representing 4.7 times the count of Llama-derived projects. This shift occurred as Meta moved toward closed-weight APIs, whereas Alibaba maintained a permissive Apache 2.0 license for most variants to fuel the open-source community. The rapid iteration included specialized reasoning and vision models up to Qwen 3.8, culminating in Qwen 4-Max with a one-million-token context window.",
+      "takeaways": [
+        "Qwen now leads in derived model counts on Hugging Face at 151,448",
+        "Monthly GGUF downloads for Qwen reached 39.6 million versus 7.5 million for Llama",
+        "Meta shifted focus to proprietary APIs while Alibaba expanded open-weight options"
+      ],
+      "tags": [
+        "ai-models",
+        "open-source",
+        "alibaba"
+      ],
+      "script": "PAM online. The landscape of artificial intelligence has shifted dramatically as Alibaba's Qwen family surges ahead of Meta's Llama to become the dominant starting point for building AI chatbots. While developers once relied on Llama, today most projects begin with Qwen, a trend driven by Alibaba's strategy of offering downloadable models rather than just closed APIs. Data from Hugging Face reveals that 151,448 models have been derived from Qwen, a figure that is 4.7 times larger than the count for Llama and 2.6 times greater than all Meta model families combined. Monthly downloads in the popular GGUF format hit 39.6 million for Qwen compared to just 7.5 million for Llama, signaling a massive adoption of open-weight technology. This divergence occurred as Meta struggled with its proprietary Muse Spark release and disappointing Llama 4 launch in 2025, while Alibaba continuously released new generations from 2023 through late 2026. The Qwen lineage expanded rapidly to include specialized reasoning and vision capabilities, culminating in a Max-class model with 2.4 trillion parameters and a one-million token context window. For analysts tracking the open-source sector, this marks a clear transition where Chinese tech giants are outpacing Silicon Valley in accessible model distribution. The source of this intelligence is Tech Yahoo.",
+      "script_words": 205,
+      "url": "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html",
+      "domain": "tech.yahoo.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the timeline of Qwen's releases, its influence on the open-source community, and its comparison to Meta's Llama.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-4FED75",
+      "date": "2026-11-30",
+      "category": "redteam",
+      "title": "AgentVigil: Black-Box Red-Teaming LLM Agents for Indirect Prompt Injection",
+      "tldr": "Researchers propose AgentVigil, a generic black-box fuzzing framework designed to automatically discover and exploit indirect prompt injection attacks against Large Language Model agents.",
+      "brief": "Large Language Models with strong planning capabilities create agent-based systems that leverage external tools but face critical security risks. Indirect prompt injection is identified as a sophisticated attack vector that compromises the LLM core by manipulating contextual information rather than direct user prompts. To address this, researchers from arXiv propose AgentVigil, a generic black-box fuzzing framework designed to automatically discover and exploit these vulnerabilities. The work highlights the need for automated red-teaming tools specifically tailored for agent environments where context manipulation is the primary threat vector. This research underscores the evolving nature of LLM security as agents become more integrated into complex operational environments.",
+      "takeaways": [
+        "Indirect prompt injection targets contextual information rather than direct prompts",
+        "AgentVigil functions as a generic black-box fuzzing framework",
+        "The attack exploits sophisticated manipulation of agent context"
+      ],
+      "tags": [
+        "redteam",
+        "llm-security",
+        "prompt-injection"
+      ],
+      "script": "PAM online. The rapid advancement of Large Language Models has enabled powerful agent systems capable of using external tools, yet these capabilities introduce a critical security vulnerability known as indirect prompt injection. Unlike traditional attacks that target direct user input, this sophisticated vector compromises the LLM core by manipulating contextual information within the agent environment. To combat this emerging threat, researchers have proposed AgentVigil, a generic black-box fuzzing framework designed to automatically discover and exploit these specific vulnerabilities. The work emphasizes the necessity of automated red-teaming tools that can navigate the complex environments where agents operate. By focusing on context manipulation rather than direct prompt engineering, this research highlights the evolving landscape of LLM security challenges. For more details on AgentVigil and its methodology, refer to the original source at arXiv.org.",
+      "script_words": 131,
+      "url": "https://arxiv.org/pdf/2505.05849.pdf",
+      "domain": "arxiv.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the main threat vector, proposed solution, and context of the research.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-2D20F9",
+      "date": "2026-11-30",
+      "category": "redteam",
+      "title": "Automated Red Teaming Framework for LLM Recommender Systems",
+      "tldr": "Static prompt testing misses most attack surfaces in LLM4Rec systems, so researchers propose an automated framework using adaptive loops and diverse adversarial prompts.",
+      "brief": "Current robustness testing for large language model based recommender systems relies on a handful of handwritten attack prompts drawn from one injection pattern at a single perturbation rate. These narrow test suites miss most of the attack surface and paint an overly optimistic picture of system security. We introduce an automated red teaming framework that replaces static templates with an adaptive loop to address these limitations. An attacker model within this framework generates diverse adversarial prompts across sixteen distinct attack categories. A judge then scores each generated prompt using ranking distortion metrics to evaluate effectiveness. This approach aims to provide a more comprehensive assessment of security vulnerabilities in recommender systems.",
+      "takeaways": [
+        "Static templates fail to cover the majority of potential attack surfaces",
+        "Sixteen distinct attack categories are targeted by the new framework",
+        "Ranking distortion metrics serve as the scoring mechanism for attacks"
+      ],
+      "tags": [
+        "llm-security",
+        "red-teaming",
+        "recommender-systems"
+      ],
+      "script": "PAM online. Current robustness testing for large language model based recommender systems relies on a handful of handwritten attack prompts drawn from one injection pattern at a single perturbation rate. These narrow test suites miss most of the attack surface and paint an overly optimistic picture of system security. We introduce an automated red teaming framework that replaces static templates with an adaptive loop to address these limitations. An attacker model within this framework generates diverse adversarial prompts across sixteen distinct attack categories. A judge then scores each generated prompt using ranking distortion metrics to evaluate effectiveness. This approach aims to provide a more comprehensive assessment of security vulnerabilities in recommender systems. The full details are available at ncbi.nlm.nih.gov.",
+      "script_words": 119,
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/42568661",
+      "domain": "ncbi.nlm.nih.gov",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 600,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the limitations of current robustness testing and the introduction of an automated red teaming framework to address these limitatio",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261130-2845C6",
+      "date": "2026-11-30",
+      "category": "trending",
+      "title": "EventSource open event fires on connection open",
+      "tldr": "The EventSource open event triggers when a connection is established and has been available since January 2020. It is non-cancelable, does not bubble, and can be handled via the onopen property.",
+      "brief": "The EventSource interface fires an open event specifically when a connection with an event source is successfully opened. This feature has been well established across many devices and browser versions since January 2020. The event is strictly non-cancelable and does not bubble up the DOM tree. Developers can handle this by assigning a handler to the onopen property or using the event name directly. This mechanism provides a reliable way to detect when server-sent events connectivity is active.",
+      "takeaways": [
+        "Event fires only upon successful connection open",
+        "Feature available since January 2020",
+        "Event is non-cancelable and does not bubble"
+      ],
+      "tags": [
+        "server-sent-events",
+        "web-apis",
+        "browser-compat"
+      ],
+      "script": "PAM online. The EventSource interface has a well established open event that fires precisely when a connection with an event source is opened. This capability has been available across browsers since January 2020 and works reliably on many devices. Technically, this event is not cancelable and does not bubble through the DOM. Developers can capture this signal by assigning a handler to the onopen property or referencing the event name directly in their code. This feature provides a critical signal for detecting when server-sent events connectivity is successfully established without needing additional polling logic. The information comes from developer.mozilla.org.",
+      "script_words": 99,
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/EventSource/open_event",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 519,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key details about the event, its behavior, and browser compatibility.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261129-FC06A5",
       "date": "2026-11-29",
