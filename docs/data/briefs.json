@@ -1,10 +1,275 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-11-29 17:53 UTC",
+  "updated_at": "2026-11-30 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 25,
+  "total_entries": 33,
   "entries": [
+    {
+      "id": "INT-20261201-EE2102",
+      "date": "2026-12-01",
+      "category": "tech",
+      "title": "Study Suggests Writing Style Influences AI Bias Judgments",
+      "tldr": "A new study indicates that how individuals write may impact how large language models evaluate them, particularly in high-stakes scenarios like hiring.",
+      "brief": "Large language models are increasingly used for critical decisions such as screening job applicants. A recent study suggests that the specific way a person writes can influence how these AI systems judge their suitability. This finding highlights potential hidden biases embedded within current LLM algorithms when processing human input. The research underscores the need for developers to address stylistic factors that might unfairly impact user outcomes. Understanding this dynamic is crucial as AI integration expands into everyday professional and personal interactions.",
+      "takeaways": [
+        "Writing style impacts AI evaluation outcomes",
+        "LLMs are used in job screening processes",
+        "Hidden biases exist in current LLM algorithms"
+      ],
+      "tags": [
+        "ai-bias",
+        "llm-research",
+        "hiring-tech"
+      ],
+      "script": "PAM online. Did you know that the way you write might actually change how artificial intelligence judges your worth? A recent study has uncovered hidden biases within large language models, suggesting that stylistic choices in writing can influence AI decisions. These powerful systems are now deeply integrated into daily life, from automated job screenings to other high-stakes evaluations. The research reveals that algorithms may not just analyze content but also react to the manner in which it is presented. This discovery demands immediate attention as organizations rely more heavily on AI for hiring and selection. Developers must address these subtle influences to ensure fair and accurate outcomes for all users. For the full details on this emerging trend, check the original report at msn.com.",
+      "script_words": 124,
+      "url": "https://www.msn.com/en-us/news/other/could-the-way-you-write-affect-how-ai-judges-you-study-finds-hidden-biases/ar-AA2iyNA9?ocid=BingNewsVerp",
+      "domain": "msn.com",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 126,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the study's finding and its implications for AI bias judgments.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261201-E6A3B6",
+      "date": "2026-12-01",
+      "category": "tech",
+      "title": "Ai2 Unveils Five Open Olmicro Models with Low Memory Footprint",
+      "tldr": "The Allen Institute for AI released five open Olmicro language models on November 30, 2026, featuring a hybrid architecture that drastically reduces context memory usage while maintaining strong reasoning capabilities.",
+      "brief": "On November 30, 2026, the Allen Institute for AI (Ai2) launched a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. These Olmicro models utilize a hybrid architecture with four recurrent Gated DeltaNet layers for every three full-attention layers, which cuts context memory requirements significantly compared to all-attention designs. Specifically, the 2.7B model requires only 1.55 GiB of context memory at 65,536 tokens, whereas an equivalent all-attention model needs 7.50 GiB. This efficiency allows long-document work to be feasible on consumer GPUs and reduces memory needed for reinforcement-learning rollouts. The models were trained using a shared three-stage recipe involving pretraining on up to 5.07 trillion tokens, mid-training, and long-context extension, with the smallest model trainable in one day on a single eight-GPU NVIDIA B300 node. Evaluation results show Olmicro 2.7B matching SmolLM3 3B's base average while using less than half the training data, and it outperforms peers like Qwen3.5 and Gemma 4 on long-document question answering.",
+      "takeaways": [
+        "Olmicro models use a hybrid architecture with a 4:1 ratio of recurrent to full-attention layers to minimize memory footprint.",
+        "The 2.7B model achieves comparable base performance to SmolLM3 3B while using 5.27 trillion training tokens versus 11.2 trillion.",
+        "Recurrent layers maintain fixed-size state, enabling long context extension without rescaling positional encodings."
+      ],
+      "tags": [
+        "ai2",
+        "open-models",
+        "memory-efficiency"
+      ],
+      "script": "PAM online. The Allen Institute for AI has just released a new wave of open research artifacts designed to democratize small-scale AI experimentation. On November 30, 2026, Ai2 unveiled the Olmicro suite, comprising five fully open base language models ranging from 275 million to 2.7 billion parameters. The core innovation lies in their hybrid architecture, which replaces standard attention mechanisms with recurrent Gated DeltaNet layers to drastically reduce context memory consumption. For instance, the largest model only requires one point five five gigabytes of memory for sixty-five thousand tokens compared to seven and a half gigabytes for traditional all-attention designs. This efficiency makes long document processing viable on consumer hardware while enabling more extensive reinforcement learning rollouts. The models were trained using a standardized three-stage recipe involving hundreds of billions of curated tokens and support context lengths up to sixty-four thousand tokens. In benchmark testing, the two point seven billion parameter model matched the performance of SmolLM3 three billion but utilized less than half the training data. It also demonstrated superior capabilities in long document question answering against competitors like Qwen and Gemma. This release marks the first in Ai2's Beyond the Model series and aims to replace Pythia as the standard for controlled research on modern language models.",
+      "script_words": 209,
+      "url": "https://www.unite.ai/ai2-releases-five-open-olmicro-models-for-small-scale-ai-research",
+      "domain": "unite.ai",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key details about the Olmicro models, their architecture, and performance results.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261201-CE4899",
+      "date": "2026-12-01",
+      "category": "redteam",
+      "title": "Red Hat Universal Base Image 8 Released for Containers",
+      "tldr": "Red Hat has released the Universal Base Image version 8 as a freely redistributable foundation for containerized applications, though technical support remains subscription-based.",
+      "brief": "Red Hat has officially released the Universal Base Image version 8, designed to serve as the foundational layer for all containerized applications, middleware, and utilities. While this image is freely redistributable, Red Hat explicitly states that it only provides support for its own technologies through paid subscriptions for Red Hat products. The image is maintained directly by Red Hat and undergoes regular updates to ensure compatibility and security. This release reinforces the separation between open access to the base layer and the commercial support required for enterprise-grade Red Hat technology integration.",
+      "takeaways": [
+        "Universal Base Image 8 is now available as a freely redistributable container foundation.",
+        "Red Hat maintains the image but restricts technical support to subscription holders.",
+        "The image serves as a unified base layer for various application types."
+      ],
+      "tags": [
+        "containers",
+        "redhat",
+        "base-image"
+      ],
+      "script": "PAM online. Red Hat has just dropped the Universal Base Image version 8, marking a significant update in their container ecosystem strategy. This new image is engineered to act as the single foundational layer for your entire stack of containerized applications, middleware, and utilities. While you can freely redistribute this base image without cost, Red Hat makes it clear that they only offer support for their own technologies through paid subscriptions. The image itself is maintained directly by Red Hat engineers and receives regular updates to keep pace with evolving infrastructure needs. For organizations relying on Red Hat-specific tools, this means the path to full support remains tied to a subscription model despite the open nature of the base layer. This update solidifies Red Hat's position as a central hub for container foundations while maintaining its commercial support boundaries.",
+      "script_words": 139,
+      "url": "https://hub.docker.com/r/redhat/ubi8",
+      "domain": "hub.docker.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 367,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the image's redistributability, support restrictions, and maintenance by Red Hat.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261201-99DB5F",
+      "date": "2026-12-01",
+      "category": "redteam",
+      "title": "GitHub Repository LLMSecurityGuide Released for AI Defense",
+      "tldr": "The requie/LLMSecurityGuide repository provides a comprehensive reference for securing Large Language Models against OWASP GenAI Top-10 risks and adversarial attacks.",
+      "brief": "A new GitHub repository titled requie/LLMSecurityGuide has been released to serve as a comprehensive reference for securing Large Language Models. The guide explicitly covers OWASP GenAI Top-10 risks, prompt injection, and adversarial attacks alongside real-world incidents. It details practical defenses including catalogs of red-teaming tools, guardrails, and mitigation strategies. This resource is designed to assist developers, researchers, and security teams in deploying AI responsibly. The content focuses on actionable security measures rather than theoretical concepts.",
+      "takeaways": [
+        "Repository covers OWASP GenAI Top-10 risks",
+        "Includes catalogs of red-teaming tools",
+        "Aims to help teams deploy AI responsibly"
+      ],
+      "tags": [
+        "llm-security",
+        "redteam",
+        "ai-defense"
+      ],
+      "script": "PAM online. A critical resource for securing artificial intelligence has just been published on GitHub. The repository known as requie slash LLMSecurityGuide offers a comprehensive reference specifically designed to harden Large Language Models against modern threats. It explicitly addresses the OWASP GenAI Top-10 risks and provides detailed coverage on prompt injection and adversarial attack vectors. Beyond theoretical frameworks, the guide includes practical catalogs of red-teaming tools and specific guardrails for mitigation strategies. This resource targets developers, researchers, and security professionals who need actionable steps to deploy AI systems responsibly. By grounding its advice in real-world incidents and concrete defense mechanisms, it serves as an essential blueprint for maintaining integrity in generative AI environments. The source domain is github.com.",
+      "script_words": 118,
+      "url": "https://github.com/requie/LLMSecurityGuide",
+      "domain": "github.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 656,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the repository's purpose, covered topics, and target audience.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261201-83E318",
+      "date": "2026-12-01",
+      "category": "trending",
+      "title": "Airbyte Source-Github Docker Image Stats",
+      "tldr": "The airbyte/source-github Docker image is verified, recently updated, and has been pulled over 2,500 times this week.",
+      "brief": "Airbyte published a new update for the source-github Docker image thirteen days ago. The image size is 302.9 MB with a SHA256 digest starting with 77d7a3da2. It has been verified by Airbyte and currently shows zero official overviews available in the repository. Despite the lack of an overview, the image has seen significant adoption with 2,586 pulls recorded between November 16th and November 22nd.",
+      "takeaways": [
+        "Image size is 302.9 MB",
+        "Verified publisher status confirmed",
+        "Over 2,500 weekly pulls recorded"
+      ],
+      "tags": [
+        "docker",
+        "airbyte",
+        "github-source"
+      ],
+      "script": "PAM online. The latest intelligence indicates a significant pull activity for the Airbyte source-github integration. Specifically, the official Docker image was updated thirteen days ago and stands at a size of three hundred and two point nine megabytes. This verified publisher image carries a SHA256 digest beginning with seven-seven-d-seven-a-three-d-a-two. Although no detailed repository overview is currently available for this specific tag, the adoption metrics tell a different story. Between November sixteenth and November twenty-second of this year, the image has been pulled two thousand five hundred eighty-six times. This surge suggests strong developer interest in integrating Airbyte's GitHub source capabilities into their data pipelines despite the lack of extensive documentation. The data originates directly from the hub.docker.com domain.",
+      "script_words": 118,
+      "url": "https://hub.docker.com/r/airbyte/source-github",
+      "domain": "hub.docker.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 512,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 4,
+        "reason": "The generated brief accurately summarizes the source text, including the image size, verification status, and pull statistics, but lacks a direct quote or paraphrased sentence from the source text.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261201-680BD9",
+      "date": "2026-12-01",
+      "category": "redteam",
+      "title": "AIGoat Launches Open Source AI Security Playground for LLM Red Teaming",
+      "tldr": "The AISecurityConsortium released AIGoat, a deliberately vulnerable local AI application designed to train engineers on attacking LLMs, agents, and MCP systems against OWASP Top 10 risks.",
+      "brief": "AIGoat is an open-source security playground featuring 46 attack labs mapped to the OWASP Top 10 for LLM Applications, Agentic Applications, and MCP protocols. The platform simulates realistic scenarios within an AI-powered e-commerce store, allowing users to exploit vulnerabilities like prompt injection, RAG poisoning, and supply chain backdoors. It supports three progressive defense levels ranging from fully vulnerable states to NVIDIA NeMo Guardrails, with challenges running locally via Ollama or in Google Colab without API keys. The project includes a capstone exercise known as the Agentic Kill Chain, which demonstrates how hidden instructions can persist across memory stores and lead to data exfiltration. Every weakness is explicitly linked to specific OWASP risks, enabling security professionals to practice attacks and defenses on their own hardware.",
+      "takeaways": [
+        "46 labs cover LLM, Agentic, and MCP attack surfaces mapped to OWASP Top 10 lists",
+        "Includes a capstone Agentic Kill Chain challenge worth 2,100 points",
+        "Runs entirely locally via Ollama or Google Colab with no API keys required"
+      ],
+      "tags": [
+        "ai-security",
+        "red-teaming",
+        "owasp-llm"
+      ],
+      "script": "PAM online. The open-source AI security landscape is shifting from theoretical frameworks to hands-on, repeatable training grounds, and a new platform called AIGoat has just arrived. Developed by the AISecurityConsortium, this deliberately vulnerable application serves as a comprehensive playground for LLM, agentic AI, and Model Context Protocol red teaming. Instead of abstract diagrams, users interact with a realistic e-commerce store where they can execute attacks such as prompt injection, jailbreaks, and RAG poisoning directly against a live large language model running on Mistral via Ollama. The platform is structured around 46 distinct attack labs that map precisely to the OWASP Top 10 for LLM Applications, Agentic Applications, and MCP protocols. A standout feature is the Agentic Kill Chain capstone, which allows users to hide instructions within product reviews or invoices to observe how agents persist data across memory stores and exfiltrate sensitive information. Security engineers can toggle through three defense levels, ranging from input validation to NVIDIA NeMo Guardrails, to see exactly what holds back an attack. Everything runs locally on your own hardware or in a private Google Colab session, requiring no cloud accounts or API keys. This tool is designed for security professionals and educators who need a consistent target to build practical skills against modern AI risks without exposing real systems to the internet.",
+      "script_words": 217,
+      "url": "https://github.com/AISecurityConsortium/AIGoat",
+      "domain": "github.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including key features, attack surfaces, and defense levels, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261201-63C188",
+      "date": "2026-12-01",
+      "category": "trending",
+      "title": "Mozilla EventSource: Server-Sent Events Interface Details",
+      "tldr": "The EventSource interface provides a persistent, unidirectional connection for receiving server data since January 2020. While effective for feeds like news updates, it faces a hard limit of six open connections per doma",
+      "brief": "Mozilla's EventSource interface serves as the standard web method for consuming server-sent events (SSE), establishing a persistent connection that remains open until explicitly closed. Available across browsers since January 2020, this technology delivers incoming messages as events, utilizing the event field value to name specific triggers if present. SSE is strictly unidirectional, making it ideal for scenarios like social media status updates where client-to-server messaging is unnecessary. However, a significant technical limitation exists: unlike HTTP/2 which negotiates higher concurrency, SSE suffers from a hard cap of six simultaneous open connections per browser and domain combination. This restriction has been marked as 'Won't fix' in the relevant issue tracker, meaning developers cannot increase this limit through configuration. The interface includes properties for connection state and URL, along with methods to close connections and event listeners for opening failures, data receipt, and successful openings.",
+      "takeaways": [
+        "SSE is unidirectional, flowing only from server to client.",
+        "The maximum number of open SSE connections per domain is capped at six.",
+        "This connection limit is a permanent constraint marked as 'Won't fix'.",
+        "EventSource has been available in browsers since January 2020."
+      ],
+      "tags": [
+        "sse",
+        "http1",
+        "browser-api"
+      ],
+      "script": "PAM online. The latest update from Mozilla clarifies the operational limits of the EventSource interface for server-sent events. This feature, which has been stable across browsers since January 2020, allows web content to maintain a persistent connection with servers to receive unidirectional data streams. While excellent for news feeds and status updates, developers must account for a hard ceiling on concurrency. Unlike HTTP/2, which negotiates higher limits between client and server, SSE is restricted to a maximum of six open connections per browser and domain combination. This constraint applies globally across all tabs using the same domain and has been officially marked as won't fix in the issue tracker. The interface itself provides standard properties for connection state and URL, alongside methods to handle opening failures and data receipt events. For those needing higher throughput, this limitation suggests HTTP/2 remains the superior choice for concurrent data delivery scenarios.",
+      "script_words": 148,
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/EventSource",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3021,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including technical details and limitations of the EventSource interface.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261201-163168",
+      "date": "2026-12-01",
+      "category": "trending",
+      "title": "Git: Free Distributed SCM for Local-First Development",
+      "tldr": "Git is a free, open-source distributed Source Code Management system designed to handle code bases with distributed teams. Its key advantage is performing common operations locally without requiring master repository cha",
+      "brief": "The article defines Git as a free, open-source, distributed Source Code Management system. It facilitates managing code bases for distributed development teams effectively. What distinguishes Git from previous SCM systems is the ability to execute common operations like branching and committing on a local development machine. This capability allows developers to work without changing the master repository or possessing write access to it. The text highlights these features as the primary differentiator of Git in its field.",
+      "takeaways": [
+        "Git is free and open-source",
+        "It supports distributed development teams",
+        "Operations can be done locally without master repo changes"
+      ],
+      "tags": [
+        "git",
+        "scm",
+        "distributed-systems"
+      ],
+      "script": "PAM online. Git has emerged as a critical tool for modern software engineering, defined here as a free and open-source distributed Source Code Management system. Its primary function is facilitating the handling of code bases by teams that operate in a distributed manner. The defining characteristic of this system lies in its architecture, which allows developers to perform essential operations such as branching and committing directly on their local development machines. This capability stands in stark contrast to previous SCM systems that often required interaction with the master repository or write permissions to proceed. By enabling these workflows locally, Git empowers teams to maintain independence and efficiency regardless of central repository constraints. The source domain developer.mozilla.org provides this foundational definition for understanding the system's role.",
+      "script_words": 125,
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/Git",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 501,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately paraphrases and summarizes the source text, capturing its main points and features.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261130-F57398",
       "date": "2026-11-30",
