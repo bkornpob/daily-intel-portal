@@ -1,10 +1,109 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-03 14:28 UTC",
+  "updated_at": "2026-12-03 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 39,
+  "total_entries": 42,
   "entries": [
+    {
+      "id": "INT-20261204-FE2F08",
+      "date": "2026-12-04",
+      "category": "tech",
+      "title": "Best Open-Source LLMs in 2026: Kimi K2.6 Leads Coding",
+      "tldr": "Open-weight models are now viable for serious production use, but no single model fits all needs like coding or local deployment.",
+      "brief": "A November 2025 guide from Hugging Face argues that open-weight models have reached a point where they are sufficient for serious production work in coding, reasoning, and agentic workflows. The authors emphasize that the best choice depends on specific requirements such as hardware constraints, license freedom, and API costs rather than a universal leaderboard. They distinguish between fully open-source projects and popular 'open-weight' models like Llama, Qwen, and Kimi where training data remains proprietary. Among the top picks, Kimi K2.6 is highlighted for its Modified MIT license and approximately 1.1 trillion parameters, making it strong for front-end generation and autonomous development. Conversely, GLM-5.1 from Z.AI is noted specifically for its design regarding long-horizon agentic coding tasks.",
+      "takeaways": [
+        "Open-weight models are now viable for serious production use cases.",
+        "Kimi K2.6 stands out with a Modified MIT license and 1.1T parameters.",
+        "GLM-5.1 is specifically noted for long-horizon agentic coding."
+      ],
+      "tags": [
+        "llm",
+        "open-source",
+        "coding"
+      ],
+      "script": "PAM online. The landscape of open-source artificial intelligence has shifted dramatically in late 2025. Open-weight models are no longer just a cheaper alternative to closed systems; they are now capable enough for serious production environments involving coding and agentic workflows. However, the authors caution that there is no single best model for every scenario. Decisions must be grounded in practical factors including hardware requirements, license freedom, and inference speed rather than relying solely on benchmark scores. The guide distinguishes between fully open-source stacks and popular proprietary models like Llama and Qwen where weights are public but training data remains hidden. For developers seeking a robust coding partner, Kimi K2.6 emerges as a top contender. It operates under a Modified MIT license and features approximately 1.1 trillion parameters, excelling in front-end generation and autonomous development tasks. Meanwhile, GLM-5.1 from Z.AI is specifically recognized for its architecture designed to handle long-horizon agentic engineering challenges. Always verify the official model card before deployment as rankings evolve rapidly. This analysis comes directly from Hugging Face.",
+      "script_words": 171,
+      "url": "https://huggingface.co/blog/daya-shankar/open-source-llms",
+      "domain": "huggingface.co",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 4,
+        "reason": "The generated brief accurately summarizes the source text, capturing the main points about open-source LLMs, their viability for production use, and the ranking of models like Kimi K2.6 and GLM-5.1.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261204-243D14",
+      "date": "2026-12-04",
+      "category": "tech",
+      "title": "Open Source AI Models Ranked on New Leaderboard",
+      "tldr": "A new hourly leaderboard ranks top open source models including Llama 4, DeepSeek, Qwen, Mistral, and Gemma by score, pricing, and capabilities.",
+      "brief": "An updated open source large language model leaderboard has been released with rankings refreshed every hour. The current list highlights five key contenders: Llama 4, DeepSeek, Qwen, Mistral, and Gemma. These models are being evaluated specifically on their performance scores, pricing structures, and overall capabilities. This dynamic ranking system allows users to track changes in the competitive landscape of open source AI in real time.",
+      "takeaways": [
+        "Llama 4 is among the top-ranked open source models",
+        "The leaderboard updates its rankings hourly",
+        "Models are compared on score, pricing, and capabilities"
+      ],
+      "tags": [
+        "ai-leaderboard",
+        "open-source",
+        "llm-rankings"
+      ],
+      "script": "PAM online. The landscape of open source artificial intelligence is shifting rapidly as a new hourly leaderboard has emerged to rank the leading large language models. Currently, five major contenders dominate the list: Llama 4, DeepSeek, Qwen, Mistral, and Gemma. These systems are being rigorously compared against one another using specific metrics including performance scores, pricing models, and functional capabilities. Because this data refreshes every hour, it provides a dynamic view of how quickly these open source technologies evolve and compete in the market. This real-time tracking offers critical insight for developers and organizations selecting the right tool for their needs. The analysis comes directly from lmmarketcap.com.",
+      "script_words": 107,
+      "url": "https://lmmarketcap.com/open-source-ai-models",
+      "domain": "lmmarketcap.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 182,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the ranking of models, the frequency of updates, and the criteria for comparison.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261204-00CA2E",
+      "date": "2026-12-04",
+      "category": "tech",
+      "title": "LLM Release Tracker Logs Dec 2026 Model Launches",
+      "tldr": "A new tracker cataloged 129 model releases in the last 30 days, including specific versions from Gnani and Tether AI.",
+      "brief": "The LLM Releases tracker now logs frontier and open-weight models with full histories of changes, deprecations, and retractions. The most recent dated entries recorded on Jan 22, 2027, include Gnani Evon v3.5 from Gnani and two VisionPsy2 variants from Tether AI. This catalog contains 129 models released in the last 30 days within a total of 586 published models from 117 labs. The site serves as a sourced record of launches rather than a benchmark leaderboard or pricing grid, linking each entry to its primary source. Users can filter entries by access, license, size, modality, and country of origin.",
+      "takeaways": [
+        "129 models released in the last 30 days",
+        "Catalog includes 586 published models from 117 labs",
+        "Tracker tracks deprecations and retractions alongside launches"
+      ],
+      "tags": [
+        "llm-releases",
+        "model-tracking",
+        "tech-news"
+      ],
+      "script": "PAM online. The LLM Releases tracker has updated its catalog with the latest frontier and open-weight model data. As of January twenty-two, two thousand twenty-seven, the system recorded specific releases including Gnani Evon version three point five from Gnani and VisionPsy models from Tether AI. In total, one hundred and twenty-nine models have received a release or announcement date within the last thirty days. This dataset sits within a larger collection of five hundred and eighty-six published models originating from one hundred and seventeen different labs. The platform explicitly distinguishes itself by maintaining a sourced record of launches, updates, deprecations, and retirements rather than functioning as a benchmark leaderboard or pricing grid. Every entry remains linked to its primary source for verification. Additionally, the site offers filtering capabilities based on access level, license type, model size, modality, and country of origin. A weekly Monday email continues to summarize these releases, updates, and retirements for subscribers over the past one hundred and twenty days.",
+      "script_words": 163,
+      "url": "https://www.llm-releases.com/",
+      "domain": "llm-releases.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 911,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the model release tracker's features, recent entries, and its purpose as a sourced record.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261203-E7C647",
       "date": "2026-12-03",
