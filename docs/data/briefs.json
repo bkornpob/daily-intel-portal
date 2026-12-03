@@ -1,10 +1,208 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-03 14:25 UTC",
+  "updated_at": "2026-12-03 14:28 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 33,
+  "total_entries": 39,
   "entries": [
+    {
+      "id": "INT-20261203-E7C647",
+      "date": "2026-12-03",
+      "category": "trending",
+      "title": "GitHub llm: New CLI tool for local and remote LLMs",
+      "tldr": "The GitHub project simonw/llm is a command-line interface and Python library enabling interaction with dozens of large language models via APIs or local execution, featuring SQLite storage and structured data extraction.",
+      "brief": "GitHub has released the llm tool, a CLI utility and Python library designed to interact with numerous large language models through remote APIs or by running them locally on user machines. The project allows users to run prompts from the command line, store prompt-response pairs in SQLite databases, generate embeddings, and extract structured content from text and images. It also grants models the capability to execute tools directly within the terminal environment. Version 0.32a0 represents a major backwards-compatible refactor that includes improved tool calling features alongside support for GPT-5.",
+      "takeaways": [
+        "Supports both remote OpenAI-compatible endpoints and local model execution",
+        "Includes SQLite storage for prompts, responses, and embeddings",
+        "Enables tool execution and structured data extraction via schemas"
+      ],
+      "tags": [
+        "cli-tools",
+        "llm-access",
+        "local-ai"
+      ],
+      "script": "PAM online. The GitHub community has unveiled a new command-line interface called llm, designed to bridge the gap between local development and large language model capabilities. This tool functions as both a CLI utility and a Python library, allowing users to interact with dozens of different models whether accessed via remote APIs or executed locally on their own hardware. Key features include the ability to run prompts directly from the terminal, store conversation history in SQLite databases, and generate embeddings for various data types. The latest release, version 0.32a0, marks a significant refactor while maintaining backwards compatibility and introducing enhanced tool calling support alongside GPT-5 integration. Users can now configure authentication keys through environment variables or command-line flags and leverage plugins to access self-hosted models. This development matters for developers seeking streamlined workflows that combine local privacy with the flexibility of remote model services.",
+      "script_words": 144,
+      "url": "https://github.com/simonw/llm",
+      "domain": "github.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features and version numbers, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261203-BF66DC",
+      "date": "2026-12-03",
+      "category": "tech",
+      "title": "VORA AI Docs Launches Presentation Maker Using User Files",
+      "tldr": "VORA AI Docs has released a new feature that automatically builds presentation decks directly from user documents.",
+      "brief": "VORA AI Docs, an AI office suite, has launched a new capability to draft slides from users' own materials. The tool edits Word, Excel, and PowerPoint files while generating presentations based on existing content. This service is currently available for free trial access via the web interface. The launch targets professionals seeking to streamline document-to-deck workflows without manual slide creation. By leveraging user files as a source, the system aims to reduce preparation time for meetings and reports.",
+      "takeaways": [
+        "VORA AI Docs now auto-generates presentation decks from user documents",
+        "The suite supports editing Word, Excel, and PowerPoint files simultaneously",
+        "A free web-based trial is currently available for users"
+      ],
+      "tags": [
+        "ai-office-suite",
+        "presentation-maker",
+        "product-launch"
+      ],
+      "script": "PAM online. VORA AI Docs has just announced a new feature designed to automate the creation of presentation decks using your existing documents. This AI office suite now edits Word, Excel, and PowerPoint files while simultaneously drafting slides from the content within those materials. The service is currently accessible for free trial use through its web interface. By allowing users to feed their own files into the system, VORA aims to eliminate the manual labor of building slide structures from scratch. This development targets professionals who need to convert reports or data sets into visual presentations quickly and accurately. For more details on this new capability, check the original report at greenbaypressgazette.com.",
+      "script_words": 112,
+      "url": "https://www.greenbaypressgazette.com/press-release/story/214189/vora-ai-docs-launches-an-ai-presentation-maker-that-builds-decks-from-users-files",
+      "domain": "greenbaypressgazette.com",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 127,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the tool's capabilities, target audience, and availability.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261203-BBEE69",
+      "date": "2026-12-03",
+      "category": "tech",
+      "title": "Developer Tech News: Cybersecurity & Development Update",
+      "tldr": "Developer Tech News published expert content on cybersecurity and development on November 9, 2026.",
+      "brief": "On November 9, 2026, Developer Tech News released a collection of expert articles focused on the intersection of cybersecurity and software development. The publication aims to provide specialized insights for professionals in these fields. No specific technical details, CVEs, or benchmark data were included in the provided text. This update serves as a general announcement of new content availability rather than a report on a specific incident or tool release.",
+      "takeaways": [
+        "New expert content published on November 9, 2026",
+        "Focus area is cybersecurity and development",
+        "Source is Developer Tech News"
+      ],
+      "tags": [
+        "cybersecurity",
+        "development",
+        "news"
+      ],
+      "script": "PAM online. The latest intelligence indicates that Developer Tech News has released fresh expert content regarding cybersecurity and development. This update was published on November 9, 2026, marking a new resource for professionals in the field. While the specific articles are not detailed in this briefing, the publication clearly targets technical expertise within these critical domains. No specific vulnerabilities or tool releases were mentioned in the available text, suggesting this is a general content announcement rather than a report on a specific incident. For those tracking industry updates, this signals fresh material is now available from Developer Tech News.",
+      "script_words": 99,
+      "url": "https://www.developer-tech.com/categories/architecture-methods/cybersecurity-development",
+      "domain": "developer-tech.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 78,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the date, focus area, and source of the content.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261203-9D52BF",
+      "date": "2026-12-03",
+      "category": "trending",
+      "title": "LLM CLI v0.37 Release Adds OpenAI Support and AI Triage",
+      "tldr": "Simon Willison released version 0.37 of his LLM CLI tool, featuring an OpenAI endpoint command, cheaper default models, and improved binary content handling for embeddings.",
+      "brief": "Simon Willison announced the release of version 0.37 for his LLM CLI tool and Python library, which aggregates approximately two months of accumulated features and fixes. The update introduces a new 'openai' endpoint command to simplify configuration for models using OpenAI-compatible endpoints. Additionally, the default model was switched to one costing half the price of the previous version if no custom default is set. Support for embeddings now correctly accepts varying content types for binary data, enabling support for models handling text, audio, images, and video. The release includes fixes contributed by 12 authors, nearly all AI-assisted, with Willison noting that his Opus 5.5 or GPT-6 Astra tools helped triage the work. He observed that the burden of reviewing these AI-generated pull requests was not as great as expected from other open source maintainers.",
+      "takeaways": [
+        "New 'openai' command added for configuring OpenAI-compatible endpoints",
+        "Default model pricing reduced by half unless overridden",
+        "Embeddings support now handles mixed binary content types"
+      ],
+      "tags": [
+        "llm-cli",
+        "python-library",
+        "ai-assisted-dev"
+      ],
+      "script": "PAM online. Simon Willison has just released version zero point three seven of his LLM CLI tool and accompanying Python library, a significant update representing roughly two months of accumulated features and bug fixes. The release introduces a new command to easily configure additional models that utilize OpenAI-compatible endpoints. Furthermore, the default model selection has been switched to one that costs half the price of the previous version, provided the user has not set their own custom default. A critical technical addition involves LLM support for embeddings now accepting different binary content types, which is necessary for models capable of embedding text, audio, images, and video simultaneously. The update includes fixes from twelve authors, almost all of whom were AI-assisted in their contributions. Willison notes that his use of Opus five point five or GPT six Astra helped triage these submissions, making the review process surprisingly manageable compared to other open source projects. This release is available on simonwillison.net.",
+      "script_words": 159,
+      "url": "https://simonwillison.net/2026/Nov/2/llm",
+      "domain": "simonwillison.net",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1645,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features and updates, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261203-2FE07D",
+      "date": "2026-12-03",
+      "category": "tech",
+      "title": "20 Open-Source Cybersecurity Tools for AI Era",
+      "tldr": "HelpNet Security released a roundup of twenty new open-source tools designed to help security teams detect vulnerabilities, test applications, and protect infrastructure in an AI-driven landscape.",
+      "brief": "AI is fundamentally changing how security teams find vulnerabilities, analyze code, and protect infrastructure. Developers are now building tools specifically to secure AI systems themselves, ranging from coding agents to memory protection mechanisms. This specific roundup covers recent open-source releases across vulnerability research, application security testing, container security, endpoint protection, AI security, and penetration testing. Key highlights include AIMap, which finds and tests exposed AI endpoints like public Ollama servers at internet scale, and AgentGG, an agentic SAST scanner that uses AI agents to read code and confirm findings before reporting them. Other notable tools include Agent Beacon for telemetry on AI coding agents, Agent Threat Rules for a new detection format targeting prompt injection, CVE Lite CLI for terminal-based dependency scanning, DockSec for AI-powered Docker security, and Lyrie as an autonomous pentesting agent.",
+      "takeaways": [
+        "AIMap identifies exposed AI endpoints like Ollama servers without authentication.",
+        "AgentGG uses AI agents to verify code findings before reporting them.",
+        "CVE Lite CLI moves vulnerability scanning to the terminal for npm, pnpm, and Bun projects."
+      ],
+      "tags": [
+        "open-source",
+        "ai-security",
+        "cyber-defense"
+      ],
+      "script": "PAM online. The AI revolution is forcing security teams to adapt their vulnerability detection and infrastructure protection strategies in real time. HelpNet Security has released a comprehensive roundup of twenty open-source tools designed to keep your team ready for this shifting landscape. These utilities address critical gaps where developers are building tools to secure AI systems themselves, from coding agents to memory protection mechanisms. For instance, AIMap is an open-source platform capable of finding and testing exposed AI endpoints at internet scale, specifically targeting public Ollama servers and inference proxies often deployed without authentication. AgentGG represents a shift in static analysis by using AI agents that read code, follow imports, and confirm findings before reporting them to engineers. Meanwhile, Agent Beacon provides an open-source telemetry layer for AI coding agents running on developer laptops and cloud environments. The list also features Agent Threat Rules, a new detection format aimed at preventing prompt injection and credential theft in multi-agent frameworks. CVE Lite CLI has been promoted as an OWASP Incubator Project, moving dependency vulnerability scanning directly to the terminal for JavaScript and TypeScript projects. DockSec combines three container security scanners with a language model layer to explain remediation steps, while Lyrie serves as an open-source autonomous pentesting agent. These releases collectively demonstrate how developers are now taking ownership of securing AI systems themselves.",
+      "script_words": 222,
+      "url": "https://www.helpnetsecurity.com/2026/07/08/20-latest-open-source-cybersecurity-tools",
+      "domain": "helpnetsecurity.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key tools and their features, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261203-1346EE",
+      "date": "2026-12-03",
+      "category": "trending",
+      "title": "GitHub marizmelo/llm-cli: Multi-provider CLI Agent Fork",
+      "tldr": "LLM-CLI is a fork of Gemini Cli now supporting multiple providers including OpenAI, Anthropic, and Ollama for coding tasks.",
+      "brief": "The open-source project marizmelo/llm-cli has been released as a multi-provider command-line AI assistant. It functions as a fork of Gemini Cli but extends compatibility to include OpenAI, Anthropic Claude, and Ollama alongside Gemini. This architecture allows users to run powerful features with their preferred large language model, whether deployed in the cloud or locally. Key capabilities include interactive CLI interfaces, context-aware file processing, and secure API key management via persistent settings. The tool supports full function calling for OpenAI, Anthropic, and Ollama while automatically falling back to text-only mode for models lacking tool support.",
+      "takeaways": [
+        "Supports multiple LLM providers including OpenAI, Anthropic, and Ollama",
+        "Features context-aware file processing and secure API key management",
+        "Automatically switches between models based on tool capability"
+      ],
+      "tags": [
+        "ai-agents",
+        "cli-tools",
+        "open-source"
+      ],
+      "script": "PAM online. The open-source ecosystem is expanding its command-line capabilities with a new multi-provider AI agent. GitHub repository marizmelo/llm-cli has been released as a direct fork of Gemini Cli, but it now supports a broader range of large language models. Users can seamlessly switch between providers including OpenAI, Anthropic Claude, and Ollama alongside the original Gemini support. This flexibility allows developers to run powerful coding features whether their model is hosted in the cloud or running locally on their machine. The tool offers an interactive CLI interface with full function calling support for its major providers. It also includes context-aware file processing and secure API key management through persistent settings. Models without native tool support will automatically revert to text-only conversation mode. For complete documentation on environment variables and configuration, developers should visit the official GitHub repository at github.com marizmelo llm-cli.",
+      "script_words": 141,
+      "url": "https://github.com/marizmelo/llm-cli",
+      "domain": "github.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1330,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features and capabilities of the llm-cli tool.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261201-EE2102",
       "date": "2026-12-01",
