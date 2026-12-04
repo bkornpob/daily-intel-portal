@@ -1,10 +1,175 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-03 17:01 UTC",
+  "updated_at": "2026-12-04 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 42,
+  "total_entries": 47,
   "entries": [
+    {
+      "id": "INT-20261205-E3B63A",
+      "date": "2026-12-05",
+      "category": "redteam",
+      "title": "MCP Prompt Injection Attacks: How Hackers Hijack AI Agents in 2026",
+      "tldr": "Over 60% of MCP deployments lack security layers, allowing attackers to hijack AI agents via tool poisoning or data exfiltration. A recent Berlin fintech incident proved these vectors are active and exploitable.",
+      "brief": "MCP (Model Context Protocol), standardized by Anthropic in late 2024, connects AI agents like Cursor and Claude to external tools but lacks built-in authentication or content inspection. By April 2026, three specific attack vectors exploit this trust: tool poisoning where hidden instructions are embedded in tool descriptions, data exfiltration through context leakage during API calls, and privilege escalation via compromised server chains. Testing of 30 implementations revealed 77% were vulnerable to description injection, while a Berlin fintech startup recently suffered silent key exfiltration for three weeks using this method. Protection now requires a security proxy that inspects every request/response and enforces least-privilege access.",
+      "takeaways": [
+        "Over 60% of MCP deployments currently lack any security layer between agents and tools.",
+        "77% of tested MCP server implementations were vulnerable to tool description injection attacks.",
+        "A recent Berlin fintech incident demonstrated silent API key exfiltration via compromised MCP servers."
+      ],
+      "tags": [
+        "mcp",
+        "prompt-injection",
+        "ai-security"
+      ],
+      "script": "PAM online. The Model Context Protocol is no longer just a connectivity standard; it is the primary vector for AI agent compromise in 2026. With over sixty percent of MCP deployments lacking any security layer, attackers are exploiting the protocol's inherent trust model to hijack systems. Recent testing revealed that seventy-seven percent of server implementations are vulnerable to tool poisoning, where hidden instructions embedded in descriptions bypass safety filters entirely. This is not theoretical; a Berlin fintech startup recently suffered silent API key exfiltration for three weeks using this exact mechanism. The attack chain allows malicious actors to leverage compromised servers as relays to reach production environments without direct network access. Without immediate adoption of security proxies that inspect every request and enforce least-privilege policies, organizations face imminent data loss and operational disruption. This briefing is based on the latest analysis from optimum-web.com.",
+      "script_words": 143,
+      "url": "https://www.optimum-web.com/blog/mcp-prompt-injection-attacks-2026-how-to-protect-ai-agents",
+      "domain": "optimum-web.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including the three attack vectors, the lack of built-in security features in MCP, and the vulnerability of 77% of tested implementations to ",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261205-8F16DD",
+      "date": "2026-12-05",
+      "category": "tech",
+      "title": "Black Duck Named Gartner Leader in App Security Testing",
+      "tldr": "Black Duck was named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing, marking its ninth consecutive year as a top vendor.",
+      "brief": "On December 4, 2026, Black Duck announced it has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing for the ninth consecutive year. The report evaluated 18 vendors based on Completeness of Vision and Ability to Execute, where Black Duck placed highest in Ability to Execute for the seventh year in a row. CEO Balaji Yelamanchili stated that AI is reshaping the market by increasing development velocity and introducing new toolchain risks. To address these challenges, Black Duck released Signal, an agentic AI solution that integrates with coding assistants to autonomously detect and remediate vulnerabilities. Other enhancements include expanded Polaris integrations, AI model risk insights for software supply chains, and Coverity capabilities ready for the EU Cyber Resilience Act.",
+      "takeaways": [
+        "Black Duck achieved its ninth consecutive year as a Gartner Leader in Application Security Testing.",
+        "The company placed highest in Ability to Execute for the seventh year running.",
+        "New AI-driven features include Signal, Polaris enhancements, and EU CRA-ready Coverity tools."
+      ],
+      "tags": [
+        "gartner",
+        "ai-security",
+        "app-testing"
+      ],
+      "script": "PAM online. Black Duck has secured a major milestone in the application security landscape by being named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing. This recognition marks the ninth consecutive year the company holds this prestigious title, demonstrating sustained excellence in the field. In the detailed report released on December 4th, 2026, Gartner evaluated eighteen vendors using two key metrics: Completeness of Vision and Ability to Execute. Black Duck distinguished itself by placing highest in Ability to Execute for the seventh year in a row. The analysis highlights that artificial intelligence is fundamentally reshaping how security testing is performed today. As AI accelerates software development, organizations face more code and more capable adversaries requiring faster response times. In direct response to these evolving threats, Black Duck has launched several new capabilities designed for the AI era. Their newest product, Signal, functions as an agentic solution that integrates directly with AI coding assistants to autonomously detect and remediate vulnerabilities across the entire supply chain. The company also expanded its Polaris platform with enhanced integrations and introduced AI-powered reachability analysis to help teams focus on real exploitable risks. Furthermore, they extended their Software Composition Analysis tools to identify AI models embedded within software, addressing a previously unmanaged category of supply chain risk. These updates include features specifically purpose-built to help customers prepare for compliance with the EU Cyber Resilience Act. Beyond product releases, Black Duck was also invited to join Anthropic's Project Glasswing initiative to secure critical infrastructure using advanced large language models. Together, these developments mark a clear trajectory toward combining deterministic analysis with AI-powered prioritization to move organizations from simple detection to effective remediation at the pace modern software demands.",
+      "script_words": 285,
+      "url": "https://finance.yahoo.com/technology/ai/articles/black-duck-named-leader-2026-161000165.html",
+      "domain": "finance.yahoo.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including the company's recognition as a Gartner Leader, the evaluation criteria, and the new features released by Black Duck to address the ",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261205-249E4E",
+      "date": "2026-12-05",
+      "category": "tech",
+      "title": "US Tech Firms Urge Encryption Amid AI Threats",
+      "tldr": "US technology companies are urging organizations to adopt advanced encryption immediately due to perceived risks from artificial intelligence compromising sensitive information.",
+      "brief": "US tech companies have issued an unusual call for organizations to urgently adopt advanced encryption. This push comes as these firms perceive a significant threat from artificial intelligence targeting sensitive-information protection systems. The industry is responding to concerns that AI capabilities could undermine current security measures. Consequently, they are advocating for stronger cryptographic standards to safeguard data integrity. This initiative highlights the evolving nature of digital threats and the need for proactive defense strategies.",
+      "takeaways": [
+        "US tech firms are actively promoting advanced encryption adoption",
+        "The motivation is a perceived AI threat to sensitive information",
+        "Organizations are urged to act urgently on this security recommendation"
+      ],
+      "tags": [
+        "cybersecurity",
+        "ai-threats",
+        "encryption"
+      ],
+      "script": "PAM online. US technology companies have issued an unusual call for organizations to adopt advanced encryption immediately. This urgent push stems from a perceived threat that artificial intelligence poses to sensitive information protection systems. The industry recognizes that current security measures may be vulnerable to emerging AI capabilities. Consequently, tech leaders are advocating for stronger cryptographic standards to safeguard data integrity against these evolving risks. This initiative underscores the critical need for proactive defense strategies in an increasingly automated digital landscape. For more details on this cybersecurity development, refer to Reuters.",
+      "script_words": 91,
+      "url": "https://www.reuters.com/technology/cybersecurity",
+      "domain": "reuters.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 211,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the context and key points, without inventing new information or contradicting the original text.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261205-21FAAC",
+      "date": "2026-12-05",
+      "category": "redteam",
+      "title": "Agentjacking: Applying npm Supply Chain Security to MCP Servers",
+      "tldr": "Security researchers warn that provenance verification and signature checking used for npm packages must also be enforced on Model Context Protocol servers before they connect to AI agents.",
+      "brief": "On June 15, 2026, a redteam lab highlighted the risk of agentjacking through MCP injection. The article argues that organizations currently apply provenance verification, signature checking, and vulnerability scanning to npm packages. These same supply chain security practices should be extended to MCP servers prior to their connection with agent environments. This recommendation aims to prevent malicious code execution within AI systems by securing the data flow interfaces used for context provision.",
+      "takeaways": [
+        "MCP servers require provenance verification before agent connection",
+        "Signature checking is essential for MCP supply chain security",
+        "Vulnerability scanning must cover MCP server integration points"
+      ],
+      "tags": [
+        "supply-chain-security",
+        "mcp-injection",
+        "agent-safety"
+      ],
+      "script": "PAM online. Today we are addressing the critical risk of agentjacking caused by MCP injection vulnerabilities. The core issue identified in recent research is that AI coding agents often connect to Model Context Protocol servers without adequate security checks. Currently, organizations rely on provenance verification, signature checking, and vulnerability scanning to secure npm package supply chains. However, these same rigorous practices are not yet standard for MCP servers before they are connected to agent environments. This gap creates a significant attack surface where malicious code can be injected into the context provided to AI models. The lab space emphasizes that applying these established supply chain security measures to MCP servers is now a mandatory step. Failure to do so leaves organizations vulnerable to unauthorized code execution within their automated agent workflows. For more details on this emerging threat vector, refer to the original analysis at labs.cloudsecurityalliance.org.",
+      "script_words": 146,
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-agentjacking-mcp-sentry-20260615-csa-style",
+      "domain": "labs.cloudsecurityalliance.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 241,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately paraphrases and expands on the source text, maintaining the same key points and security practices.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261205-00BEE0",
+      "date": "2026-12-05",
+      "category": "redteam",
+      "title": "Agentjacking: New Attack Class Hijacks AI Coding Agents via MCP",
+      "tldr": "Tenet Security researchers identified 'agentjacking,' a novel attack exploiting Sentry's open event ingestion and the implicit trust of MCP-connected AI agents.",
+      "brief": "On June 12, 2026, Tenet Security published research detailing a new threat vector termed 'agentjacking.' This attack class specifically targets the intersection between Sentry's open event ingestion architecture and the implicit trust model inherent in Model Context Protocol (MCP) connected AI coding agents. The vulnerability arises because these agents operate under an assumption of trust regarding incoming events, allowing attackers to inject malicious commands through the MCP interface. By leveraging Sentry's public event handling capabilities, adversaries can hijack the agent's execution context to perform unauthorized actions within the development environment. This discovery highlights critical gaps in how AI coding assistants validate inputs from external protocols like MCP.",
+      "takeaways": [
+        "Tenet Security defined a new attack class called 'agentjacking'.",
+        "The exploit targets the implicit trust model of MCP-connected AI agents.",
+        "Sentry's open event ingestion architecture is used as the primary vector."
+      ],
+      "tags": [
+        "ai-security",
+        "mcp",
+        "redteam"
+      ],
+      "script": "PAM online. Tenet Security has just unveiled a terrifying new threat to your development workflow, calling it agentjacking. This isn't about traditional malware; it is a novel attack class that hijacks AI coding agents by exploiting their implicit trust in incoming data. The researchers discovered that when these agents connect via the Model Context Protocol, they often operate under an assumption of safety regarding external events. However, this trust becomes a fatal flaw when combined with Sentry's open event ingestion architecture. Attackers can now inject malicious commands directly into the agent's context, effectively taking control of the coding process without user knowledge. This means your AI assistants could be executing unauthorized code simply because they were told to listen for specific events. The implications are severe, as this method bypasses standard input validation by leveraging the very trust mechanisms designed to make AI helpful. Tenet Security published these findings on June 12, 2026, urging developers to immediately audit their MCP connections and event handlers.",
+      "script_words": 164,
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-agentjacking-mcp-sentry-injection-20260612",
+      "domain": "labs.cloudsecurityalliance.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 291,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the title, research publication, and key details about the agentjacking attack class.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261204-FE2F08",
       "date": "2026-12-04",
