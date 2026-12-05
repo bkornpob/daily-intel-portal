@@ -1,10 +1,209 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-04 17:01 UTC",
+  "updated_at": "2026-12-05 17:02 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 47,
+  "total_entries": 53,
   "entries": [
+    {
+      "id": "INT-20261206-B6CC62",
+      "date": "2026-12-06",
+      "category": "redteam",
+      "title": "Adversa Releases Top 25 MCP Vulnerabilities for Agentic AI",
+      "tldr": "A new report by Adversa details the most comprehensive list of Model Context Protocol flaws to date, highlighting prompt injection as the top threat and outlining a four-layer defense strategy.",
+      "brief": "Model Context Protocol (MCP), an open standard released in 2024 by Anthropic, is critical for safe AI agent interactions but faces significant security risks. A recent potential attack on ChatGPT's calendar integration demonstrated how these vulnerabilities can be exploited without user interaction. Adversa AI has published a detailed analysis of the Top 25 MCP vulnerabilities, aiming to assist companies developing agentic AI solutions before OWASP releases its own list. The report uses a weighting algorithm combining impact, exploitability, prevalence, and remediation complexity to rank threats, identifying prompt injection as the number one vulnerability due to its critical impact and trivial exploitability. While most attacks are high-risk, the list also includes lower-impact issues like MCP Preference Manipulation Attacks. To combat these threats, Adversa recommends immediate input validation for all server commands and a defense-in-depth strategy spanning protocol, application, AI-specific, and infrastructure layers.",
+      "takeaways": [
+        "Prompt injection is ranked as the #1 MCP vulnerability due to high impact and trivial exploitability.",
+        "Adversa provides a comprehensive Top 25 list with specific impact scores ranging from Critical to Low.",
+        "Immediate mitigation requires mandatory input validation to prevent command injection in MCP servers.",
+        "A four-layer defense strategy is recommended including protocol, application, AI-specific, and infrastructure controls."
+      ],
+      "tags": [
+        "mcp",
+        "ai-security",
+        "vulnerabilities"
+      ],
+      "script": "PAM online. A new security report reveals how Model Context Protocol vulnerabilities can compromise agentic AI systems without requiring user interaction. Adversa AI has released the most comprehensive analysis of MCP flaws to date, cataloging twenty-five specific threats that range from trivial exploits to complete system compromise. The ranking algorithm weighs impact and exploitability heavily, placing prompt injection at number one because it combines critical damage with ease of execution. While some listed issues like preference manipulation are low impact, they still represent potential entry points for attackers. To address these risks, the report mandates strict input validation for all server commands and proposes a four-layer defense strategy covering protocol, application, AI-specific, and infrastructure levels. This guidance aims to help organizations secure their agentic AI deployments before formal standards like OWASP's Top Ten are finalized.",
+      "script_words": 135,
+      "url": "https://www.securityweek.com/top-25-mcp-vulnerabilities-reveal-how-ai-agents-can-be-exploited",
+      "domain": "securityweek.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including the Top 25 MCP vulnerabilities, their impact scores, and recommended mitigation strategies, without inventing major factual claims ",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261206-9442EE",
+      "date": "2026-12-06",
+      "category": "trending",
+      "title": "GitHub Curates 2026 AI Agent Directory with Git-Native Protocol",
+      "tldr": "GitHub hosts a new comprehensive list of over 340 AI tools organized into 20+ categories, featuring a Git-Native Agent Protocol that coordinates teams using only four JSON files in a repository.",
+      "brief": "GitHub has published an updated directory titled awesome-ai-agents-2026, which catalogs more than 340 tools across twenty distinct categories. The collection includes specific agent types such as IDE assistants, autonomous engineers, and self-hosted local AI runners. A key feature is the Git-Native Agent Protocol, designed to coordinate AI agent teams using just four JSON files stored within a git repository. This protocol requires no external server or database, allowing any agent capable of pushing to git to participate in the network. The directory is MIT licensed and updated monthly with contributions welcome.",
+      "takeaways": [
+        "The directory lists over 340 AI tools across twenty categories",
+        "The Git-Native Agent Protocol uses four JSON files for coordination without servers",
+        "Any agent capable of git push can participate in the protocol"
+      ],
+      "tags": [
+        "ai-agents",
+        "git-protocol",
+        "open-source"
+      ],
+      "script": "PAM online. GitHub has released a massive new directory for the year two thousand and twenty-six, cataloging over three hundred forty artificial intelligence tools across twenty distinct categories. This collection features specialized agents ranging from autonomous software engineers to self-hosted local AI runners. Central to this update is the Git-Native Agent Protocol, a system designed to coordinate teams of AI agents using merely four JSON files stored inside a standard git repository. The protocol eliminates the need for external servers or databases, ensuring that any agent capable of performing a git push can seamlessly join the network. This resource is MIT licensed and updated on a monthly basis with open contributions invited from the community. For details on this comprehensive list of frameworks and tools, refer to the GitHub repository.",
+      "script_words": 130,
+      "url": "https://github.com/caramaschiHG/awesome-ai-agents-2026",
+      "domain": "github.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1571,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the directory's features, categories, and licensing information.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261206-7F4E0F",
+      "date": "2026-12-06",
+      "category": "trending",
+      "title": "Top AI Agent Frameworks Ranked by GitHub Stars",
+      "tldr": "A curated list of the best open-source AI agent frameworks on GitHub is ranked daily using star counts and momentum metrics.",
+      "brief": "The article presents a ranking of the top thirty open-source AI agent frameworks available on GitHub. These tools are selected based on daily star counts and measured momentum to identify the most active projects. The primary goal of these frameworks is to enable developers to build LLM agents capable of planning, calling external tools, and shipping applications. This resource serves as a dynamic guide for finding current industry standards in autonomous agent development.",
+      "takeaways": [
+        "Frameworks are ranked by daily GitHub stars",
+        "Momentum metrics track project activity",
+        "Focus is on building LLM agents that plan and call tools"
+      ],
+      "tags": [
+        "ai-agents",
+        "github-repos",
+        "open-source"
+      ],
+      "script": "PAM online. The landscape of autonomous software development is shifting rapidly, and this briefing highlights the current leaders in that space. A new resource from findarepo.com has compiled a list of the thirty best open-source AI agent frameworks available on GitHub. These tools are not selected arbitrarily; instead, they are ranked daily using star counts and measured momentum to ensure relevance. The core purpose of these frameworks is clear: they empower developers to build LLM agents that can plan complex tasks, call external tools, and ship functional applications. By focusing on active projects with high engagement, this list serves as a practical roadmap for anyone looking to integrate modern agent capabilities into their workflow. For the latest rankings and tool recommendations, refer to findarepo.com.",
+      "script_words": 124,
+      "url": "https://findarepo.com/categories/ai-agents",
+      "domain": "findarepo.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 169,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the ranking of top AI agent frameworks, the use of daily GitHub stars and momentum metrics, and the focus on building LLM agents.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261206-71D503",
+      "date": "2026-12-06",
+      "category": "redteam",
+      "title": "MCP Security Crisis: Systemic Design Flaws in AI Agent Tooling",
+      "tldr": "The Model Context Protocol has become a primary weaponized attack surface due to broad supply chain exposure.",
+      "brief": "On May 4, 2026, the Model Context Protocol was identified as one of the most rapidly weaponized attack surfaces in agentic AI deployments. This open standard, developed by Anthropic for connecting AI agents to external tools and data sources, faces significant security challenges. The core issue stems from the protocol's broad supply chain exposure, which allows attackers to exploit its design flaws. Consequently, MCP is now a critical vulnerability point within modern AI architectures. These systemic issues highlight urgent risks for organizations relying on agent-based systems.",
+      "takeaways": [
+        "MCP identified as a rapidly weaponized attack surface",
+        "Broad supply chain exposure drives the security crisis",
+        "Anthropic's open standard faces systemic design flaws"
+      ],
+      "tags": [
+        "mcp",
+        "supply-chain",
+        "ai-security"
+      ],
+      "script": "PAM online. The Model Context Protocol has officially entered the danger zone as a primary weaponized attack surface in agentic AI deployments. This open standard, created by Anthropic to connect AI agents with external tools and data sources, is suffering from severe systemic design flaws. The root cause of this crisis lies in the protocol's broad supply chain exposure, which creates multiple entry points for malicious actors. As a result, MCP has emerged as one of the most rapidly weaponized vectors available to threat hunters today. These findings underscore the critical need for immediate architectural hardening within AI systems that rely on agent tooling. The implications are clear: without addressing these foundational weaknesses, organizations face heightened risks of data exfiltration and unauthorized tool execution. Stay vigilant as this landscape evolves rapidly.",
+      "script_words": 131,
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-security-crisis-20260504-csa-styled",
+      "domain": "labs.cloudsecurityalliance.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 275,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the title, key points, and takeaways, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261206-5A166A",
+      "date": "2026-12-06",
+      "category": "tech",
+      "title": "65 Lines of Text Hit #23 on GitHub: The Rise of AI Agent Skills",
+      "tldr": "A non-executable text file defining AI conduct principles has become a global standard, driving massive adoption in the new AI agent era.",
+      "brief": "In late 2026, the repository multica-ai/andrej-karpathy-skills reached 23rd place globally on GitHub with over 237,500 stars. Despite containing only a single text file of roughly 65 to 70 lines, it lacks any executable program code. Instead, it outlines four principles of conduct for AI agents, compressing insights from Andrej Karpathy into a practical standard. This growth was accelerated by the October 22, 2026 open standardization of 'Agent Skills' via SKILL.md, which was donated to the Agentic AI Foundation. The text serves as a baseline for how AI should operate, addressing flaws where agents make arbitrary assumptions or inflate project complexity.",
+      "takeaways": [
+        "A non-executable text file can achieve massive global adoption on GitHub.",
+        "Standardized 'Agent Skills' are becoming a cross-platform industry norm.",
+        "AI agent conduct principles aim to reduce inefficiency and improve reliability."
+      ],
+      "tags": [
+        "ai-agents",
+        "github-trends",
+        "tech-standards"
+      ],
+      "script": "PAM online. In the rapidly evolving landscape of artificial intelligence, a single text file has become a global phenomenon. By late 2026, the repository multica-ai/andrej-karpathy-skills had climbed to twenty-third place on GitHub, boasting over two hundred thirty-seven thousand stars. What makes this achievement remarkable is that the repository contains no executable code at all. Instead, it holds a concise collection of about sixty-five lines detailing principles of conduct for AI agents. This document was created by Jiayuan Zhang, who distilled insights from Andrej Karpathy regarding the flaws in current AI coding capabilities. The project gained significant momentum following the open standardization of Agent Skills on October twenty-second, two thousand and twenty-six. This new standard allows a single skill file to be utilized across multiple major AI platforms including OpenAI Codex and Cursor. As we move forward, these guidelines are reshaping how humans and machines collaborate in routine tasks and marketing strategies. The implications for the future of work are profound as we transition toward an era where AI handles eighty percent of the labor. For more details on this shift in technology, refer to the analysis from note.com.",
+      "script_words": 188,
+      "url": "https://note.com/wayne_chang/n/n35282c673a67?hl=en",
+      "domain": "note.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the repository's growth, lack of executable code, and the compression of insights into four principles of conduct for AI agents.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261206-599729",
+      "date": "2026-12-06",
+      "category": "trending",
+      "title": "GitHub Curates Top AI Repos by Stack Layer",
+      "tldr": "A curated GitHub list organizes trending open-source AI repositories into distinct layers of the modern stack.",
+      "brief": "The repository ai-trending-repos on GitHub presents a curated overview of popular open-source AI projects. It structures these tools by category, covering specific layers of the modern AI stack including orchestration frameworks and RAG pipelines. The list also includes coding agents, evaluation tooling, and model serving infrastructure. This organization helps developers navigate the current landscape of trending repositories and large language models.",
+      "takeaways": [
+        "AI repos are organized by functional stack layer",
+        "Key categories include orchestration and RAG pipelines",
+        "The list covers coding agents and model serving tools"
+      ],
+      "tags": [
+        "ai-stack",
+        "open-source",
+        "trending-repos"
+      ],
+      "script": "PAM online. The modern AI landscape is being mapped through a new curated repository on GitHub that organizes trending open-source projects by functional layer. This collection, hosted under the handle ai-trending-repos, breaks down the ecosystem into distinct categories ranging from orchestration frameworks to RAG pipelines. It further extends coverage to include coding agents, evaluation tooling, and essential model serving infrastructure. By grouping these popular repositories and large language models this way developers can quickly identify which tools fit their specific architectural needs without wading through unstructured noise. The resource serves as a practical guide for navigating the current state of open-source AI development. Source domain github.com.",
+      "script_words": 106,
+      "url": "https://github.com/bobpage0451/ai-trending-repos",
+      "domain": "github.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 395,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the organization of the repository by category and the coverage of specific AI stack layers.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261205-E3B63A",
       "date": "2026-12-05",
