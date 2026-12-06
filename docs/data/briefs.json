@@ -1,10 +1,241 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-05 17:02 UTC",
+  "updated_at": "2026-12-06 17:04 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 53,
+  "total_entries": 60,
   "entries": [
+    {
+      "id": "INT-20261207-E2F4C2",
+      "date": "2026-12-07",
+      "category": "tech",
+      "title": "Baseten's Philip Kiely: Two-Model Router Cuts Coding-Agent Costs 72%",
+      "tldr": "Philip Kiely at Baseten claims that routing inference across two models can reduce coding-agent deployment costs by 72% while maintaining quality.",
+      "brief": "Philip Kiely, an engineer specializing in inference and agents at Baseten, argues that significant cost savings in coding-agent deployments stem from engineering a specific routing architecture. He proposes using a two-model router to manage inference workloads efficiently. This approach aims to optimize resource allocation without compromising the quality of generated code or responses. The core mechanism involves directing requests between models based on task complexity to minimize expenditure. Kiely suggests this strategy is critical for scaling agent applications economically.",
+      "takeaways": [
+        "Two-model routing architecture reduces coding-agent costs by 72%",
+        "Inference engineering drives savings in agent deployment",
+        "Quality remains maintained during cost optimization"
+      ],
+      "tags": [
+        "cost-optimization",
+        "inference-engineering",
+        "agent-deployment"
+      ],
+      "script": "PAM online. Philip Kiely from Baseten has unveiled a strategy to slash coding agent expenses by seventy-two percent through smarter inference routing. His approach relies on engineering a two-model router that dynamically directs workloads to optimize spending. The key insight is that real savings come not just from cheaper models, but from the architectural decision of how requests are distributed between them. This method ensures quality is preserved while drastically lowering operational costs for developers building agent applications. By focusing on the engineering of the routing logic itself, Kiely provides a clear path to economic scalability in the current AI landscape. The details come directly from his recent analysis at Baseten.",
+      "script_words": 111,
+      "url": "https://finance.biggo.com/news/9cfa54ffa82dabd9",
+      "domain": "finance.biggo.com",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 145,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the main argument and key points, without inventing new factual claims or contradicting the source.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261207-DEE37D",
+      "date": "2026-12-07",
+      "category": "trending",
+      "title": "Top Open-Source AI Agent Frameworks Compared in 2026",
+      "tldr": "Open-source AI agent adoption surged in 2026, with GitHub stars spiking tenfold from mid-2025 to a June peak. The guide compares twelve frameworks based on production fit, release activity, and licensing.",
+      "brief": "Search interest for AI agent frameworks increased tenfold between mid-2025 and a June 2026 peak, driving rapid star accumulation on GitHub repositories. This comparison evaluates twelve open-source frameworks using criteria such as production readiness, release frequency, commercial license terms, and community size. Data points including star counts and release dates were verified against project repositories as of September 26, 2026. OpenClaw leads with over 390,000 stars, while AutoGen has entered maintenance mode. Eleven frameworks operate under MIT or Apache 2.0 licenses, making them accessible for commercial use.",
+      "takeaways": [
+        "OpenClaw is the most-starred self-hosted agent framework with nearly 400k stars as of September 2026.",
+        "AutoGen has transitioned into maintenance mode and is no longer actively developed.",
+        "Eleven of the twelve compared frameworks are available under permissive MIT or Apache 2.0 licenses."
+      ],
+      "tags": [
+        "ai-agents",
+        "open-source",
+        "frameworks"
+      ],
+      "script": "PAM online. The landscape of open-source AI agents shifted dramatically in 2026, moving from experimental play to production reality. Search interest for agent frameworks spiked tenfold between mid-2025 and a peak in June 2026 before cooling slightly. During this window, GitHub repositories powering these tools accumulated stars faster than most other software categories. The critical question is no longer whether to adopt agentic AI but which specific framework best fits your operational needs. This analysis compares twelve leading frameworks based on architecture, release activity, and commercial licensing terms. Data points including star counts and release dates were verified against project repositories as of September 26, 2026. OpenClaw currently holds the most stars with over 390,572 users following it. Meanwhile, AutoGen has officially entered maintenance mode. Eleven of the twelve frameworks operate under permissive MIT or Apache 2.0 licenses suitable for commercial deployment. Teams often migrate to Agno after encountering performance ceilings in heavier frameworks. The guide prioritizes fit for production agents including state management and observability capabilities. For Python developers specifically, dedicated comparisons cover SDK compatibility and scaling patterns. Those seeking ready-to-run agents rather than frameworks should consult separate roundups covering deployable options like Buzz and OpenHands. This briefing synthesizes the current state of the twelve best open-source AI agent frameworks available today.",
+      "script_words": 213,
+      "url": "https://www.ayautomate.com/blog/best-open-source-ai-agent-frameworks",
+      "domain": "ayautomate.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including key points about search interest, GitHub star accumulation, and the evaluation criteria for the top open-source AI agent frameworks",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261207-CD6606",
+      "date": "2026-12-07",
+      "category": "redteam",
+      "title": "Prompt Injection: The #1 LLM Vulnerability Explained",
+      "tldr": "Prompt injection is the top security risk for LLM apps because models cannot distinguish developer instructions from user input. This guide details seven attack categories, real-world incidents like the DPD chatbot failu",
+      "brief": "Prompt injection ranks as the number one vulnerability in LLM applications according to the OWASP Top 10 for both 2023 and 2025. Unlike SQL or XSS attacks with fixed boundaries, prompt injection exploits the fact that language models process all text streams identically without distinguishing between system instructions and user data. This inherent property means defense is a risk-reduction exercise rather than an elimination exercise, requiring multiple layers to catch over 95% of attempts. The article outlines seven specific attack categories and provides Python code for input sanitization and prompt isolation. Real-world evidence includes the January 2024 DPD Chatbot incident where a simple instruction override caused the bot to insult customers, and February 2023 Bing Chat data exfiltration via indirect injection.",
+      "takeaways": [
+        "OWASP ranks prompt injection as the #1 vulnerability for LLM applications in both 2023 and 2025.",
+        "Models lack a mechanism to distinguish developer instructions from user-provided text streams.",
+        "Defense requires a multi-layered architecture rather than relying on a single silver bullet."
+      ],
+      "tags": [
+        "prompt-injection",
+        "llm-security",
+        "red-teaming"
+      ],
+      "script": "PAM online. The most consequential security vulnerability in generative AI applications is prompt injection, and it has been ranked number one by OWASP for both 2023 and 2025. Unlike traditional attacks like SQL injection which have defined boundaries, prompt injection exploits the fundamental reality that language models process instructions and user data within the same text stream without reliable distinction. This means there is no silver bullet to eliminate the risk entirely, only a defense-in-depth architecture capable of catching ninety-five percent of attempts while maintaining usability. The guide details seven specific attack categories ranging from direct instruction overrides to indirect exfiltration techniques. Real-world impact was starkly demonstrated in January 2024 when a DPD customer service chatbot was manipulated via simple text to insult customers, and earlier in February 2023 when Bing Chat allowed data exfiltration through indirect injection vectors. The article provides concrete Python code for input sanitization and prompt isolation alongside a six-step red teaming methodology for systematic testing. Production systems must now treat this as an inherent property of the natural language interface itself, combining monitoring patterns with compliance considerations for frameworks like SOC 2 and the EU AI Act to mitigate these pervasive threats.",
+      "script_words": 197,
+      "url": "https://myengineeringpath.dev/genai-engineer/prompt-injection",
+      "domain": "myengineeringpath.dev",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including the ranking of prompt injection as the #1 vulnerability in LLM applications, the lack of a mechanism to distinguish between develop",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261207-AA8931",
+      "date": "2026-12-07",
+      "category": "redteam",
+      "title": "OWASP LLM Top 10: Prompt Injection Risks and Red-Teaming",
+      "tldr": "Prompt injection remains the #1 risk for LLMs, with 73% of production deployments vulnerable. The guide details direct vs indirect injection mechanics and emphasizes integrating automated red-teaming into CI/CD alongside",
+      "brief": "Prompt injection is ranked number one on the OWASP Top 10 for Large Language Models because large language models process instructions and untrusted data in the same channel without hard separation. Direct injection involves users typing attacks directly, while indirect injection hides instructions inside content like webpages or emails. Jailbreaking overlaps with injection but specifically aims to make models ignore safety training rather than hijack their actions. Red-teaming deliberately simulates real attacker techniques including prompt injection and multi-turn manipulation to find weaknesses before deployment. Automated red-teaming pipelines are essential for repeatable CI/CD testing, though they cannot replace human-led reviews for novel attacks or judging business risk. Guardrail validation tests safety layers like NeMo Guardrails or custom regex filters to ensure they block harmful outputs.",
+      "takeaways": [
+        "83 percent of organizations plan to deploy agentic AI but only 29 percent feel prepared to secure it",
+        "73 percent of production AI deployments are vulnerable to at least one prompt injection technique",
+        "Testing for prompt injection after launch is too late and must be part of the initial CI/CD pipeline"
+      ],
+      "tags": [
+        "llm-security",
+        "prompt-injection",
+        "red-teaming"
+      ],
+      "script": "PAM online. The OWASP Top 10 for Large Language Models has kept prompt injection at number one risk for two consecutive editions, and the data is stark. Eighty-three percent of organizations plan to deploy agentic AI yet only twenty-nine percent feel prepared to secure it. Research indicates that roughly seventy-three percent of production AI deployments are vulnerable to at least one prompt injection technique. This vulnerability exists because large language models process instructions and untrusted data in the same channel with no hard separation between them. Attackers can use direct injection by typing commands straight into input or indirect injection by hiding instructions inside documents, webpages, or emails. While jailbreaking aims to make models ignore safety training, prompt injection hijacks what the model does entirely. Red-teaming deliberately simulates these adversarial attacks in CI/CD pipelines to find weaknesses before ships occur. However, automated tools cannot replace human-led reviews for novel attacks or judging borderline business risks. The solution requires layering both automated scans and deep manual testing alongside guardrail validation using tools like NeMo Guardrails or custom regex filters. This briefing is based on the LLM Security Testing Guide from contextqa.com.",
+      "script_words": 190,
+      "url": "https://contextqa.com/blog/llm-prompt-injection-security-testing-guide",
+      "domain": "contextqa.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including the OWASP LLM Top 10 ranking, definitions of prompt injection and jailbreaking, and the importance of red-teaming and automated tes",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261207-6FE8BE",
+      "date": "2026-12-07",
+      "category": "tech",
+      "title": "Chinese Open-Source AI Tool ARTEX Linked to US Gov Hacks",
+      "tldr": "US officials report the Chinese open-source tool ARTEX was used in recent hacks targeting CIA, Agriculture Dept, and FBI systems.",
+      "brief": "Cybersecurity firms including CrowdStrike have warned that open-source AI tools from China are being used by hacking groups to streamline attacks. The Cybersecurity and Infrastructure Security Agency noted these tools can increase the speed and scale of intrusions compared to traditional campaigns. US officials believe ARTEX, which debuted in July and was pulled from GitHub in October, was involved in recent breaches affecting an unclassified open-source intelligence system for the CIA, the Department of Agriculture, and the FBI's National Crime Information Center. Jacob Larsen of Cypen described ARTEX as an all-in-one product that combines multiple penetration testing steps into a single workflow. While the CIA, FBI, and Agriculture Department have not officially commented on the reports, security analyst Dakota Cary noted Chinese operations often deploy new hacking tools quickly. Liu Chang from the Chinese Embassy denied claims regarding disinformation and smear campaigns.",
+      "takeaways": [
+        "ARTEX was pulled from GitHub in October but copies remain widely available",
+        "The tool combines multiple penetration testing steps into a single workflow",
+        "US agencies including CIA, Agriculture Dept, and FBI are investigating potential breaches"
+      ],
+      "tags": [
+        "ai-security",
+        "china-hacks",
+        "cyber-threats"
+      ],
+      "script": "PAM online. A Chinese open-source AI tool known as ARTEX has reportedly been used in recent hacks targeting US government agencies. The Cybersecurity and Infrastructure Security Agency warned that such tools can increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. US officials believe ARTEX was involved in breaches affecting an unclassified intelligence system for the CIA, the Department of Agriculture, and the FBI's National Crime Information Center. Although the tool debuted in July, its developer pulled it from GitHub in October, yet copies remain widely available. Security expert Jacob Larsen described ARTEX as an all-in-one product that combines multiple penetration testing steps into a single workflow. While the involved agencies have not officially commented on the reports, analysts note Chinese operations often deploy new hacking tools quickly. A Chinese embassy spokesman denied claims regarding disinformation and smear campaigns. This briefing is based on reporting from PCMag.",
+      "script_words": 151,
+      "url": "https://www.pcmag.com/news/this-chinese-open-source-ai-tool-was-reportedly-used-in-government-hacks",
+      "domain": "pcmag.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 2743,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the tools involved, the agencies affected, and the responses from various parties.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261207-3B5E71",
+      "date": "2026-12-07",
+      "category": "trending",
+      "title": "New AI Agent Frameworks Guide for Production Systems",
+      "tldr": "A GitHub repository lists battle-tested AI agent frameworks used across 40+ production clients, prioritizing reliability and ergonomics.",
+      "brief": "This repository, last updated on November 29, 2026, catalogs AI agent frameworks reviewed while building systems for over 40 clients. The list is sorted by preference and covers real trade-offs regarding reliability, ergonomics, deployment, and ecosystem fit. One highlighted framework offers type safety, validators, and structured outputs with provider-agnostic support for models like OpenAI, Anthropic, and Groq. It features FastAPI-inspired design with small surface areas and built-in tracing via Logfire for observability. The guide recommends treating Pydantic models as contracts and using context primitives instead of custom memory managers.",
+      "takeaways": [
+        "Frameworks are sorted by preference based on production experience with 40+ clients",
+        "Key evaluation criteria include reliability, ergonomics, deployment ease, and ecosystem fit",
+        "Recommended practices involve type safety, built-in tracing, and context primitives"
+      ],
+      "tags": [
+        "ai-agents",
+        "frameworks",
+        "production"
+      ],
+      "script": "PAM online. A new GitHub repository has emerged as a curated guide for building production-grade AI agent systems. Last updated in late November 2026, this list documents frameworks battle-tested across more than forty client deployments. The authors prioritize reliability and ergonomics, evaluating tools against concrete metrics like state management, determinism, and observability. One featured framework stands out for its type safety and provider-agnostic architecture supporting major models from OpenAI to Ollama. It emphasizes FastAPI-inspired design with small surface areas and built-in tracing capabilities. The guide advises treating Pydantic models as strict contracts and leveraging context primitives to replace ad-hoc memory code. By focusing on these technical details, developers can reduce runtime surprises and maintain tighter control over multi-agent workflows.",
+      "script_words": 119,
+      "url": "https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks",
+      "domain": "github.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, capturing its main points, and conveying the same information in a clear and concise manner.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261207-0D7AC8",
+      "date": "2026-12-07",
+      "category": "redteam",
+      "title": "1,400 Jailbreak Prompts Expose LLM Safety Flaws",
+      "tldr": "Researchers systematically evaluated over 1,400 adversarial prompts against major LLMs, proving jailbreak techniques are transferable and evolving.",
+      "brief": "Large Language Models now power critical applications in finance, law, and healthcare but remain vulnerable to prompt injection attacks that bypass safety filters. This study categorizes over 1,400 adversarial prompts and analyzes their success rates against state-of-the-art models including GPT-4, Claude 2, Mistral 7B, and Vicuna. The research documents how these techniques generalize across different architectures and examines specific attack scenarios in domains like law and politics. Authors propose a hybrid red-teaming and sandboxing approach to mitigate these systemic weaknesses inherent in the interpretive nature of LLM inputs. Understanding these vulnerabilities is crucial as models influence millions of users globally.",
+      "takeaways": [
+        "Over 1,400 jailbreak prompts were categorized and tested against major LLMs.",
+        "Attack success rates vary but demonstrate clear transferability across model types.",
+        "A hybrid red-teaming and sandboxing strategy is recommended for robust security."
+      ],
+      "tags": [
+        "prompt-injection",
+        "llm-security",
+        "adversarial-ai"
+      ],
+      "script": "PAM online. A new systematic evaluation reveals that jailbreak techniques against Large Language Models are both transferable and rapidly evolving. Researchers analyzed over one thousand four hundred adversarial prompts to test major models including GPT-4, Claude 2, Mistral 7B, and Vicuna. The study found that these attacks successfully bypass safety filters across different architectures, particularly in high-stakes domains like law and politics. Unlike traditional software flaws, prompt injection exploits the interpretive nature of natural language inputs to override alignment safeguards. In response, the authors propose a hybrid red-teaming and sandboxing approach to harden future deployments. This work underscores the urgent need for robust security measures as LLMs integrate deeper into enterprise and consumer applications globally.",
+      "script_words": 115,
+      "url": "https://arxiv.org/html/2505.04806v1",
+      "domain": "arxiv.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including the scope of the study, the categorization of adversarial prompts, and the proposed mitigation strategies, without inventing major ",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261206-B6CC62",
       "date": "2026-12-06",
