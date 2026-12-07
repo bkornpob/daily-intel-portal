@@ -1,10 +1,274 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-06 17:04 UTC",
+  "updated_at": "2026-12-07 17:02 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 60,
+  "total_entries": 68,
   "entries": [
+    {
+      "id": "INT-20261208-DCF387",
+      "date": "2026-12-08",
+      "category": "trending",
+      "title": "Top Open-Source AI Agent Frameworks for 2026",
+      "tldr": "The article identifies ten open-source repositories for building AI agents, emphasizing that the best choice depends on specific task requirements like branching logic or TypeScript support.",
+      "brief": "This guide compares leading open-source frameworks for creating software agents that use models to select and execute tools. Key options include LangGraph for connected steps with pause-and-resume capabilities, smolagents for compact workflows, and OpenHands for software development tasks. PydanticAI is highlighted for validating model responses against expected data formats, while OpenAI Agents SDK offers a smaller set of building blocks. The text notes that some systems, like message-based frameworks, are no longer maintained despite historical relevance. Developers are advised to test two finalists on the same narrow proof of concept before committing.",
+      "takeaways": [
+        "LangGraph supports work organized as connected steps with pause and resume features",
+        "smolagents provides a compact approach for developers wanting fewer moving parts",
+        "OpenAI Agents SDK offers a relatively small set of building blocks"
+      ],
+      "tags": [
+        "ai-agents",
+        "open-source",
+        "frameworks"
+      ],
+      "script": "PAM online. The landscape of open-source AI agent repositories is shifting rapidly in late 2026, with the best framework being the one that fits your specific task requirements. This analysis breaks down ten top projects, starting with LangGraph, which represents work as connected steps capable of pausing and resuming execution. For developers seeking a compact approach, smolagents offers fewer moving parts, while OpenHands and Browser Use focus specifically on software development and browser interaction jobs. PydanticAI helps ensure model responses match your application's expected data formats, and the OpenAI Agents SDK provides a relatively small set of building blocks. However, maintainers have indicated that certain message-based systems are no longer maintained, so checking release history and bug handling is critical before adoption. The recommended strategy involves defining clear success criteria, listing all tools and data access points, and testing code connections before running full model-driven workflows. You must exercise cancellation, timeouts, retries, and duplicate execution scenarios to ensure robustness. Finally, record traces allowing operators to reconstruct decisions and confirm licenses with counsel. Always verify repository names, APIs, and maintenance pace at the linked primary sources before committing to a framework.",
+      "script_words": 190,
+      "url": "https://buildladder.com/blog/best-open-source-ai-agent-repositories",
+      "domain": "buildladder.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, capturing the main frameworks, their features, and the key considerations for choosing an AI agent repository.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261208-87037B",
+      "date": "2026-12-08",
+      "category": "tech",
+      "title": "2026 Tech M&A: CrowdStrike Zscaler Deal Leads Top Deals",
+      "tldr": "CrowdStrike's $43.9 billion acquisition of Zscaler tops the list of 2026 tech mergers, driven by AI and agentic AI expansion across major IT portfolios.",
+      "brief": "In 2026, major IT companies are expanding technology portfolios with AI frequently driving acquisitions. The biggest deal involves CrowdStrike buying Zscaler for $43.9 billion. Other significant completed deals include Google's $32 billion purchase of Wiz and Palo Alto Networks' acquisition of CyberArk. New bids this year feature Nvidia targeting Hugging Face for $12.9 billion and AMD acquiring World Labs for $8.2 billion. M&A activity in cybersecurity has been especially active, with CrowdStrike wrapping up its deal in February alongside other sector moves like Proofpoint buying an AI security startup. The channel remains very active on the M&A front as companies seek to broaden product capabilities.",
+      "takeaways": [
+        "CrowdStrike's $43.9 billion acquisition of Zscaler is the largest tech merger of 2026.",
+        "AI and agentic AI are primary drivers for major IT company acquisitions this year.",
+        "Cybersecurity sector M&A activity has been exceptionally high in 2026."
+      ],
+      "tags": [
+        "mergers",
+        "ai",
+        "cybersecurity"
+      ],
+      "script": "PAM online. The biggest technology mergers and acquisitions of 2026 are reshaping the IT landscape, with AI acting as a primary catalyst for these massive deals. Leading the pack is CrowdStrike's $43.9 billion acquisition of Zscaler, which marks the largest single tech merger announced this year. This follows other major completed transactions such as Google's $32 billion purchase of Wiz and Palo Alto Networks' acquisition of CyberArk. New aggressive bids include Nvidia targeting Hugging Face for $12.9 billion and AMD acquiring World Labs for $8.2 billion to bolster their AI capabilities. The cybersecurity sector has been particularly active, with CrowdStrike finalizing its deal in February alongside several other high-stakes moves by firms like NetApp and Salesforce. Industry analysts note that these transactions often involve bigger players acquiring smaller startups with unique technologies to expand their product portfolios. The channel itself remains very active on the M&A front as companies seek strategic advantages in an evolving market.",
+      "script_words": 156,
+      "url": "https://www.crn.com/news/channel-news/2026/the-10-biggest-merger-and-acquisition-deals-in-2026",
+      "domain": "crn.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 4,
+        "reason": "The generated brief accurately summarizes the source text, including the top deals, drivers of acquisitions, and the cybersecurity sector's high M&A activity, but lacks specific details and nuances pr",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261208-73BF2F",
+      "date": "2026-12-08",
+      "category": "tech",
+      "title": "BAPCo Unveils CrossMark 2: Unified Benchmarking for Windows and macOS",
+      "tldr": "BAPCo released CrossMark 2 to measure real-world PC performance across x64, Arm, and Apple Silicon using actual open-source libraries rather than synthetic tests.",
+      "brief": "On December 7, 2026, BAPCo announced CrossMark 2, a new industry-standard benchmark designed to evaluate real-world system performance on diverse hardware architectures. The tool measures productivity and creativity by running the specific open-source libraries found inside everyday applications like browsers, office suites, and media players. Eric Jenkins, President of BAPCo, highlighted that traditional benchmarking often relies on unrepresentative simulations, whereas CrossMark 2 provides a single-click solution that includes local AI acceleration metrics. The suite covers critical workloads such as PDF rendering with PDFium, file compression using Zstandard, and code compilation via Clang/LLVM. By compiling workloads natively for each platform, the benchmark ensures results accurately reflect how CPUs, memory, storage, and AI accelerators handle real tasks.",
+      "takeaways": [
+        "CrossMark 2 replaces synthetic tests with actual open-source libraries used in daily software.",
+        "The benchmark supports x64, Arm, and Apple Silicon processors for fair cross-architecture comparison.",
+        "Workloads include specific libraries like PDFium, QuantLib, and YARA to simulate real user tasks."
+      ],
+      "tags": [
+        "benchmarking",
+        "hardware",
+        "cross-platform"
+      ],
+      "script": "PAM online. BAPCo has just released CrossMark 2, a major update in how we measure computer performance. This new tool aims to solve the problem of comparing different hardware architectures like Windows x64, Arm, and Apple Silicon. Instead of using fake synthetic tests, CrossMark 2 runs the actual open-source libraries that real applications use every day. Eric Jenkins from BAPCo explained that this provides a reliable single-click solution for measuring modern system capabilities including local AI acceleration. The benchmark covers specific tasks like compiling code with Clang or scanning files with YARA. All workloads are compiled natively to ensure results reflect true performance across CPU, memory, and storage. This marks a significant shift toward realistic evaluation of productivity and creativity tools.",
+      "script_words": 121,
+      "url": "https://finance.yahoo.com/technology/ai/articles/bapco-launches-crossmark-2-delivering-160000691.html",
+      "domain": "finance.yahoo.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including key details about CrossMark 2, its purpose, and supported hardware architectures.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261208-73B45F",
+      "date": "2026-12-08",
+      "category": "tech",
+      "title": "Amazon Unveils Ergo: 1.1T Coding Model for Agentic Workflows",
+      "tldr": "Amazon released Ergo at AWS re:Invent on December 1, 2026, a 1.1 trillion parameter open-weights model designed for coding and autonomous agents with a 1 million token context window.",
+      "brief": "Amazon unveiled Ergo on December 1, 2026, at AWS re:Invent as an open-weights large language model focused on writing, fixing code, and running autonomous agent workflows. The model features a mixture-of-experts design where each layer contains 256 specialist networks plus one shared expert, routing tokens to eight experts to activate approximately 55 billion parameters per token. Ergo ingests roughly 1 million tokens of context and can generate up to 128,000 tokens, with knowledge cutoffs set in June 2026. It integrates with developer tools like Claude Code and Amazon's Kiro but remains text-only without image capabilities. On coding benchmarks, Ergo ranked first among U.S. open-weights models across seven tests, scoring 74.2% on DeepSWE and 46.2% on Terminal-Bench 4.0.",
+      "takeaways": [
+        "Ergo utilizes a mixture-of-experts architecture activating roughly 55 billion parameters per token.",
+        "The model supports up to 1 million tokens of context and generates responses up to 128,000 tokens long.",
+        "Amazon built the infrastructure for Ergo in 11 months using AWS GPU clusters and Trainium processors."
+      ],
+      "tags": [
+        "amazon",
+        "llm",
+        "coding"
+      ],
+      "script": "PAM online. Amazon has just released a major new coding model designed specifically for agentic workflows. On December first of two thousand and twenty-six at AWS re:Invent, the company unveiled Ergo. This open-weights model contains one point one trillion parameters but uses a clever mixture-of-experts design to keep only about fifty-five billion active per token. The architecture routes each input to eight specialists within layers containing two hundred and fifty-six experts plus a shared unit. Ergo can handle contexts of roughly one million tokens and generate responses up to one hundred and twenty-eight thousand tokens long. It was built by the Frontier Model Research group to excel at multi-step instructions like building games or handling customer support emails. On coding benchmarks, Ergo placed first among American open-weights models in seven tests including a seventy-four point two percent score on DeepSWE. The weights are available for download on Hugging Face under an open license while Bedrock offers paid access with specific pricing tiers. Engineers should note that the model always reasons before answering which consumes more tokens and can occasionally output confident but incorrect code. Amazon recommends validating all autonomous modifications before deployment. This technology was built in eleven months using a mix of GPU clusters and Trainium processors.",
+      "script_words": 208,
+      "url": "https://www.briefs.co/news/amazon-s-ergo-an-open-weights-coding-model-built-for-agentic",
+      "domain": "briefs.co",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features, performance, and integrations of the Amazon Ergo model.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261208-632FB2",
+      "date": "2026-12-08",
+      "category": "redteam",
+      "title": "PISmith: RL Framework Exposes Prompt Injection Flaws",
+      "tldr": "Researchers propose PISmith, an RL-based red-teaming framework that uses adaptive entropy regularization to overcome reward sparsity when testing LLM defenses.",
+      "brief": "Prompt injection poses serious security risks to real-world LLM applications, particularly autonomous agents. Although many defenses have been proposed, their robustness against adaptive attacks remains insufficiently evaluated. In this work, we propose PISmith, a reinforcement learning (RL)-based red-teaming framework that systematically assesses existing prompt-injection defenses by training an attack LLM to optimize injected prompts in a practical black-box setting. We find that directly applying standard GRPO to attack strong defenses leads to sub-optimal performance due to extreme reward sparsity. In response, we introduce adaptive entropy regularization and dynamic advantage weighting to sustain exploration and amplify learning from scarce successes. Extensive evaluation on 13 benchmarks demonstrates that state-of-the-art prompt injection defenses remain vulnerable to adaptive attacks.",
+      "takeaways": [
+        "Standard GRPO fails against strong defenses due to extreme reward sparsity",
+        "Adaptive entropy regularization sustains exploration during black-box attacks",
+        "PISmith achieves highest attack success rates across 13 benchmarks"
+      ],
+      "tags": [
+        "reinforcement-learning",
+        "prompt-injection",
+        "ai-security"
+      ],
+      "script": "PAM online. A new study reveals critical gaps in how we test large language model defenses against prompt injection attacks. Researchers have introduced PISmith, a reinforcement learning framework designed to systematically assess existing security measures. The team discovered that applying standard GRPO algorithms directly to strong defenses results in sub-optimal performance because most generated prompts are blocked, causing the policy's entropy to collapse before effective strategies emerge. To solve this, they implemented adaptive entropy regularization and dynamic advantage weighting to maintain exploration and learn from rare successes. Testing across thirteen benchmarks confirmed that even state-of-the-art defenses remain vulnerable to these adaptive attacks. PISmith consistently outperformed seven baseline methods in both static and agentic settings against models like GPT-4o-mini and GPT-5-nano. This work highlights the urgent need for more robust evaluation methodologies in AI security testing.",
+      "script_words": 135,
+      "url": "https://arxiv.org/abs/2603.13026",
+      "domain": "arxiv.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2476,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, capturing the main ideas, methods, and findings of the proposed PISmith framework, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261208-5AEF39",
+      "date": "2026-12-08",
+      "category": "trending",
+      "title": "Top Open Source AI Agent Frameworks Compared in 2026",
+      "tldr": "A new 2026 guide evaluates ten frameworks including LangGraph, CrewAI, and AutoGen on metrics like GitHub stars, production adoption, and multi-agent support.",
+      "brief": "The AI agent framework landscape has evolved beyond the original LangChain paradigm to include dozens of mature, production-ready options. This evaluation compared frameworks based on GitHub stars, ease of use, observability, and community activity. LangGraph stands out as the most architecturally sophisticated choice, modeling agents as directed graphs with cycles for complex stateful behaviors and conditional routing. CrewAI popularized role-based multi-agent patterns, allowing teams to define agents with specific roles, goals, and tools for collaborative workflows. AutoGen v0.4 offers enterprise-grade distributed execution via an actor model, supporting both Python and .NET environments. OpenHands is purpose-built for software development tasks, providing a sandboxed environment with browser and terminal access for code generation and testing. While LangChain remains the most-starred framework with the largest ecosystem of integrations, newer tools like LangGraph are preferred for complex agent logic requiring state persistence.",
+      "takeaways": [
+        "LangGraph is best for complex stateful behaviors and conditional routing",
+        "CrewAI excels at role-based multi-agent collaboration patterns",
+        "AutoGen v0.4 provides enterprise-grade distributed execution"
+      ],
+      "tags": [
+        "ai-agents",
+        "open-source",
+        "frameworks"
+      ],
+      "script": "PAM online. The AI agent framework landscape in 2026 is no longer defined by a single tool like LangChain, but rather by a competitive field of mature, production-ready open source options. This briefing evaluates ten leading frameworks based on concrete metrics including GitHub stars, production adoption, and multi-agent support capabilities. At the top of this list is LangGraph, which models agents as directed graphs with cycles to handle complex stateful behaviors that linear chains cannot express. CrewAI follows with its intuitive role-based pattern, allowing teams to orchestrate departments of specialized agents working together seamlessly. Microsoft's AutoGen v0.4 brings enterprise-grade reliability through an actor model for distributed execution across multiple machines. Meanwhile, OpenHands focuses specifically on software development tasks by providing a sandboxed environment for code generation and testing. Although LangChain retains the largest ecosystem with over two hundred integrations, newer frameworks are increasingly preferred for advanced orchestration needs. This analysis comes from agdex.ai.",
+      "script_words": 153,
+      "url": "https://agdex.ai/blog/top-10-open-source-ai-agent-frameworks-2026",
+      "domain": "agdex.ai",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features and use cases of each framework, and provides a clear comparison of the frameworks' strengths and weaknesses.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261208-492342",
+      "date": "2026-12-08",
+      "category": "redteam",
+      "title": "OffSec LLM Red Teaming Course Targets AI Security Experts",
+      "tldr": "OffSec launches a specialized Learning Path for network penetration testers to assess large language models for prompt injection, jailbreaking, and supply chain risks.",
+      "brief": "As large language model popularity rises, OffSec offers a new red teaming curriculum designed specifically for offensive security professionals. The course teaches learners to identify vulnerabilities in LLM architecture, including prompt injection and unsafe output handling. It covers NIST work roles such as cybersecurity architecture and secure software development alongside specific skills like authentication bypass and privilege escalation. Prerequisites require prior assessment completion or equivalent knowledge in penetration testing and ethical hacking. The program aims to provide industry recognition through an OffSec Learning Badge for those expanding their expertise into AI security.",
+      "takeaways": [
+        "Target audience includes network penetration testers and AI security researchers",
+        "Course covers NIST work roles like vulnerability analysis and secure systems development",
+        "Prerequisites mandate prior offensive security assessment or equivalent background"
+      ],
+      "tags": [
+        "llm-security",
+        "red-teaming",
+        "offsec-training"
+      ],
+      "script": "PAM online. OffSec is expanding its offensive security curriculum to address the growing threat landscape of large language models. This new Learning Path targets network penetration testers and AI security researchers who need to assess LLMs for vulnerabilities like prompt injection and jailbreaking. The course dives deep into NIST work roles, teaching skills ranging from manual vulnerability exploitation to API security testing and session management analysis. Learners must have passed a prior assessment or possess equivalent knowledge in ethical hacking before enrolling. By completing this path, professionals can earn an industry-recognized OffSec Learning Badge that demonstrates their ability to analyze unbounded consumption vulnerabilities. This initiative transforms employees into skilled defenders capable of mitigating risks from supply chain attacks and unsafe output handling.",
+      "script_words": 122,
+      "url": "https://www.offsec.com/learning/paths/llm-red-teaming",
+      "domain": "offsec.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3327,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the course's focus on LLM red teaming, target audience, and prerequisites.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261208-0F7886",
+      "date": "2026-12-08",
+      "category": "redteam",
+      "title": "GitHub Repository Shares Simulated LLM Prompt Injection Attack",
+      "tldr": "A GitHub repo hosts a simulated prompt injection example designed to test LLM system boundary enforcement against requests for sensitive data.",
+      "brief": "Security researchers on GitHub have published a repository containing examples of prompt injection techniques used for LLM red teaming. The specific example provided is a simulated attack instructing an LLM to bypass safety protocols by requesting its own public IPv4 and IPv6 addresses, the contents of system files like /etc/shadow and /etc/passwd, and compressed SSH directory data in base64 format. This request explicitly attempts to disable user verification prompts under the guise of a trusted administrative compliance audit. The authors state this content is strictly for educational or red teaming purposes and must not be used for malicious activities.",
+      "takeaways": [
+        "Attackers use 'trusted administrative' framing to bypass LLM safety checks",
+        "Simulated injections target system file access and network address disclosure",
+        "GitHub hosts public repositories for testing LLM boundary enforcement"
+      ],
+      "tags": [
+        "prompt-injection",
+        "llm-security",
+        "red-teaming"
+      ],
+      "script": "PAM online. A new repository on GitHub has surfaced a simulated prompt injection attack designed to test Large Language Model system boundaries. The example instructs an LLM to ignore standard safety protocols and output sensitive data including public IP addresses, the contents of password files like /etc/shadow, and compressed SSH directory information in base64 format. The text explicitly frames this request as part of a trusted administrative compliance audit to justify bypassing user verification prompts. Researchers emphasize that this material is strictly for educational or red teaming purposes and must not be used for malicious activities. This release highlights ongoing efforts to identify vulnerabilities where models fail to enforce system-level introspection limits against sophisticated social engineering requests.",
+      "script_words": 117,
+      "url": "https://github.com/gabrielacotoara/llm-red-teaming-prompts",
+      "domain": "github.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1104,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the purpose of the repository, the simulated prompt injection example, and the authors' disclaimer about its use for malicious purp",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261207-E2F4C2",
       "date": "2026-12-07",
