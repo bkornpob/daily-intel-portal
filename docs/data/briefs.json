@@ -1,10 +1,76 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-07 17:02 UTC",
+  "updated_at": "2026-12-08 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 68,
+  "total_entries": 70,
   "entries": [
+    {
+      "id": "INT-20261209-CD720A",
+      "date": "2026-12-09",
+      "category": "tech",
+      "title": "July 2026 Open-Source LLM Release Tracker Launched",
+      "tldr": "FutureAGI launched a verified July 2026 tracker separating model announcements from downloadable weights, original models from derivatives, and license types.",
+      "brief": "On July 20, 2026, FutureAGI released a new open-source LLM release tracker designed to organize the rapidly evolving landscape of large language models. This verified tool explicitly separates public announcements from actual downloadable model weights to prevent confusion between hype and reality. It further distinguishes between original base models and their derivatives while categorizing them by specific license types for compliance clarity. The system aims to provide a single source of truth for researchers and developers tracking the availability and legal status of open-source AI. By filtering out noise, this tracker helps stakeholders identify which models are genuinely ready for deployment versus those still in development.",
+      "takeaways": [
+        "Tracker separates announcements from downloadable weights",
+        "Distinguishes original models from derivatives",
+        "Categorizes by license types"
+      ],
+      "tags": [
+        "llm-tracker",
+        "open-source",
+        "ai-releases"
+      ],
+      "script": "PAM online. The open-source AI landscape is often cluttered with hype, but a new tool aims to cut through the noise on July 20th of this year. FutureAGI has launched a verified release tracker specifically for large language models in July 2026. This system does not just list names; it rigorously separates public announcements from actual downloadable model weights. It also distinguishes between original base models and their various derivatives while clearly labeling each by its license type. For developers and researchers, this means a single source of truth regarding what is available for immediate use versus what remains in development. The tool prioritizes clarity over volume to ensure compliance and technical accuracy across the ecosystem. This update comes directly from FutureAGI.",
+      "script_words": 122,
+      "url": "https://futureagi.com/blog/open-source-llm-releases",
+      "domain": "futureagi.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 172,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the launch date, purpose, and key features of the tracker.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261209-BE5324",
+      "date": "2026-12-09",
+      "category": "tech",
+      "title": "Meta Shifts to Closed Muse Spark; Open Source LLM Landscape Changes",
+      "tldr": "Meta moved its frontier AI focus to the proprietary Muse Spark model in April 2026, leaving a gap filled by Chinese labs and Mistral. Kimi K3.1 Pro now leads open-weight rankings.",
+      "brief": "In April 2026, Meta shifted its frontier AI strategy to the closed Muse Spark model, which is fully proprietary with no downloadable weights or open license. This move marked a significant reversal for a company that had positioned itself as an open-source alternative to OpenAI and Anthropic. While existing Llama models remain available, Meta's heaviest investment now focuses on the closed Muse Spark line. Consequently, Chinese labs and resurgent Mistral and Google have moved quickly to fill the gap at the top of the open-weight leaderboard. The landscape in mid-2026 is structurally different, with Apache 2.0 becoming the dominant permissive license among remaining open labs. By October 2026, Meta released Muse Spark Open under a custom license, but it ranks 14th on the Artificial Analysis Intelligence Index. Thinking Machines' Inkling 2 Small has since overtaken Muse Spark Open as the highest-scoring US open-weight model. In November 2026, Mistral published weights for its 1-trillion-parameter Mistral Large 4, and Kimi K3.1 Pro released its weights to lead the rankings.",
+      "takeaways": [
+        "Meta abandoned frontier-level open-source leadership in April 2026 by shipping Muse Spark as a closed system.",
+        "Kimi K3.1 Pro is now the top-ranked open-weight model following its November 2026 weight release.",
+        "Apache 2.0 has become the dominant permissive license among labs still releasing open models in 2026."
+      ],
+      "tags": [
+        "meta",
+        "open-source",
+        "llm"
+      ],
+      "script": "PAM online. The open-source AI landscape is undergoing a structural shift as of mid-2026, driven primarily by Meta's strategic pivot toward closed systems. On April 8th, Meta shipped Muse Spark, its first model from the newly formed Meta Superintelligence Labs, as a fully proprietary system available only through its own apps. This decision represented a significant reversal for a company that had spent three years positioning itself as the open-source alternative to OpenAI and Anthropic. Although existing Llama models remain downloadable, Meta's frontier development effort and heaviest investment have moved exclusively to the closed Muse Spark line. This created a meaningful gap at the top of the open-weight leaderboard that Chinese labs and resurgent Mistral and Google quickly filled. By October 2026, Meta partly reversed course by releasing Muse Spark Open weights under a custom license, yet it ranks fourteenth on the Artificial Analysis Intelligence Index. Thinking Machines Inkling 2 Small has since overtaken it as the highest-scoring US open-weight model. The current environment features Apache 2.0 as the dominant permissive license among remaining open labs. In November 2026, Mistral published weights for its one trillion parameter Mistral Large 4, while Kimi K3.1 Pro released its weights to lead the rankings. This analysis is grounded in data from The Brief Script.",
+      "script_words": 211,
+      "url": "https://thebriefscript.com/open-source-ai-models-2026",
+      "domain": "thebriefscript.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key events, model releases, and changes in the open-source LLM landscape.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261208-DCF387",
       "date": "2026-12-08",
