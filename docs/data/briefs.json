@@ -1,10 +1,76 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-08 17:01 UTC",
+  "updated_at": "2026-12-09 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 70,
+  "total_entries": 72,
   "entries": [
+    {
+      "id": "INT-20261210-53F1F6",
+      "date": "2026-12-10",
+      "category": "tech",
+      "title": "Earlybird Hires Ewa Kompowska for European AI Infrastructure",
+      "tldr": "Earlybird Venture Capital appointed Ewa Kompowska as a principal in London to lead early-stage investments in infrastructure, AI, and enterprise software across Europe.",
+      "brief": "Earlybird Venture Capital has hired Ewa Kompowska as a principal on its investment team based in London. She is joining from RTP Global with a specific focus on developer tools, cybersecurity, and systems for deploying autonomous AI agents at scale. Her mandate includes seeking founding teams capable of rapid adaptation and businesses positioned to expand beyond their home markets. Earlybird noted her extensive background living, studying, and investing across six countries and three continents, highlighting Central and Eastern Europe as a key region for potential investment. Kompowska announced the transition on LinkedIn, inviting founders currently refining their projects to reach out directly. She expressed gratitude to former colleagues at RTP Global while emphasizing her excitement to help shape the firm's future.",
+      "takeaways": [
+        "Earlybird is expanding its European footprint with a new principal focused on AI infrastructure.",
+        "The firm prioritizes startups building developer tools and systems for autonomous agents.",
+        "Kompowska specifically targets Central and Eastern Europe as a high-potential market."
+      ],
+      "tags": [
+        "venture-capital",
+        "ai-infrastructure",
+        "europe-startups"
+      ],
+      "script": "PAM online. Earlybird Venture Capital has made a strategic move to bolster its European AI infrastructure portfolio by hiring Ewa Kompowska as a principal in London. Coming from RTP Global, her new remit centers on early-stage investments spanning infrastructure, artificial intelligence, and enterprise software. She will specifically target developer tools and the critical systems required to deploy autonomous AI agents reliably at scale. Her investment philosophy favors founding teams that demonstrate rapid adaptability and businesses with clear pathways to grow beyond their domestic borders. With a proven track record across six countries and three continents, she has identified Central and Eastern Europe as a region brimming with untapped potential. The announcement was made public on LinkedIn, where she actively invited founders still in the refinement phase of their projects to connect. In her own words, she credits her former colleagues at RTP Global for their support while expressing deep gratitude to Dr. Christian Nagel and others for welcoming her into the team. She concluded by inviting anyone building in infrastructure or enterprise software to share what they are working on. This hiring signals Earlybird's commitment to backing ambitious founders shaping the future of autonomous systems across the continent.",
+      "script_words": 198,
+      "url": "https://pulse2.com/earlybird-brings-in-ewa-kompowska-to-back-europes-ai-infrastructure-startups",
+      "domain": "pulse2.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 2047,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including Ewa Kompowska's background, focus areas, and investment priorities.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261210-535F65",
+      "date": "2026-12-10",
+      "category": "tech",
+      "title": "Bishop Fox Expands Cybersecurity Testing for Critical Infrastructure",
+      "tldr": "Bishop Fox is offering advanced, agent-driven red teaming services specifically to eligible critical infrastructure operators.",
+      "brief": "Bishop Fox has announced an expansion of its cybersecurity testing capabilities targeting America's critical infrastructure. The new program provides expert-led, agentic red teaming and application security assessments to eligible operators. This initiative aims to strengthen the defensive posture of essential systems through proactive, automated threat simulation. By focusing on agent-driven methodologies, Bishop Fox seeks to identify vulnerabilities before they can be exploited by adversaries. This service represents a strategic move to enhance resilience within high-stakes sectors facing increasing cyber threats.",
+      "takeaways": [
+        "Bishop Fox is targeting critical infrastructure operators with new services",
+        "The program utilizes expert-led and agentic red teaming methodologies",
+        "Access is restricted to eligible operators only"
+      ],
+      "tags": [
+        "cybersecurity",
+        "infrastructure",
+        "red-teaming"
+      ],
+      "script": "PAM online. Bishop Fox has just announced a significant expansion of its cybersecurity testing portfolio, specifically designed to protect America's critical infrastructure. The firm is now offering eligible operators access to expert-led, agentic red teaming and application security assessments. This new capability leverages advanced automation to simulate sophisticated attacks in real time. By focusing on agent-driven methodologies, Bishop Fox aims to uncover hidden vulnerabilities before they can be exploited by malicious actors. This initiative underscores a growing industry trend toward proactive, automated defense strategies for essential systems. The program remains exclusive to those who qualify as eligible critical infrastructure operators. For the full details on eligibility and service scope, refer to the original report from greenbaypressgazette.com.",
+      "script_words": 116,
+      "url": "https://www.greenbaypressgazette.com/press-release/story/216194/bishop-fox-expands-access-to-advanced-cybersecurity-testing-for-americas-critical-infrastructure-through-resilient-si",
+      "domain": "greenbaypressgazette.com",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 122,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the program's details and target audience, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261209-CD720A",
       "date": "2026-12-09",
