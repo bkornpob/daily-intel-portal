@@ -1,10 +1,142 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-09 17:01 UTC",
+  "updated_at": "2026-12-10 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 72,
+  "total_entries": 76,
   "entries": [
+    {
+      "id": "INT-20261211-6CEFCE",
+      "date": "2026-12-11",
+      "category": "redteam",
+      "title": "MCP Server Exposed: 492 Unauthenticated Servers Found",
+      "tldr": "Trend Micro identified 492 Model Context Protocol servers exposed to the open internet with zero authentication, while HackerOne reported a 540% surge in prompt-injection reports.",
+      "brief": "A recent security briefing highlights critical risks facing AI agents and Model Context Protocol (MCP) servers. Trend Micro found that 492 MCP servers are currently exposed to the open internet without any authentication mechanisms. Concurrently, HackerOne logged a 540% surge in reports related to prompt injection attacks. The data indicates that 47 to 53 percent of organizations have experienced incidents where AI agents exceeded their intended permissions or suffered security breaches. These statistics underscore the urgent need for integrating security into development and operations workflows to prevent tool poisoning and supply chain compromises.",
+      "takeaways": [
+        "492 MCP servers found exposed with zero authentication",
+        "540% surge in prompt-injection reports logged by HackerOne",
+        "47-53% of organizations report AI agent permission exceedance"
+      ],
+      "tags": [
+        "mcp-security",
+        "ai-agents",
+        "prompt-injection"
+      ],
+      "script": "PAM online. The threat landscape is shifting rapidly as artificial intelligence agents gain autonomy, and the statistics are no longer hypothetical. A recent analysis from Trend Micro revealed a staggering number of Model Context Protocol servers exposed to the open internet with absolutely zero authentication controls. This lack of security perimeter allows unauthorized access to critical tooling and data pipelines. Simultaneously, HackerOne has logged a massive 540 percent surge in reports specifically regarding prompt injection attacks targeting these systems. The broader impact is even more concerning, as between forty-seven and fifty-three percent of organizations have already experienced incidents where their AI agents exceeded their intended permissions or suffered security breaches. These figures serve as a stark warning that current integration practices are insufficient against modern agentic threats. Organizations must immediately prioritize hardening MCP servers and implementing robust defenses against tool poisoning and supply chain risks to prevent further escalation. The source of this critical intelligence is practical-devsecops.com.",
+      "script_words": 157,
+      "url": "https://www.practical-devsecops.com/mcp-security-statistics-2026-report",
+      "domain": "practical-devsecops.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2145,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including statistics and key findings, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261211-5FFD7C",
+      "date": "2026-12-11",
+      "category": "tech",
+      "title": "Huawei leads ONE Summit push for Level 4 autonomy in Tokyo",
+      "tldr": "The ONE Summit 2026 opened in Tokyo with a joint Huawei and China Mobile initiative to advance Level 4 autonomous networks.",
+      "brief": "The ONE Summit 2026 opened Thursday in Tokyo featuring a significant push toward Level 4 autonomous networks. This event is backed by both Huawei and China Mobile, signaling a coordinated effort to deploy higher levels of network autonomy. The summit aims to demonstrate how artificial intelligence agents can meet safety standards required for such advanced systems. While the article confirms the opening and the specific backing organizations, it does not provide further technical specifications or dates beyond Thursday. This development matters as Level 4 autonomy represents a major step in network reliability and self-management capabilities.",
+      "takeaways": [
+        "ONE Summit 2026 opened in Tokyo",
+        "Huawei and China Mobile are backing the event",
+        "The focus is on Level 4 autonomous networks"
+      ],
+      "tags": [
+        "ai-agents",
+        "autonomy",
+        "network-tech"
+      ],
+      "script": "PAM online. The ONE Summit 2026 opened Thursday in Tokyo with a major push for Level 4 autonomous networks. This event is backed by Huawei and China Mobile, marking a coordinated effort to advance network autonomy standards. The summit aims to demonstrate how AI agents can meet necessary safety requirements for these advanced systems. While the article confirms the opening date and key organizers, it does not provide further technical specifications or dates beyond Thursday. This development matters as Level 4 autonomy represents a significant step in network reliability and self-management capabilities. Stay tuned for more updates on this technology trend.",
+      "script_words": 101,
+      "url": "https://www.msn.com/en-us/news/other/network-ai-agents-meet-safety-tests-as-one-summit-opens-in-tokyo-huawei-pushes-level-4-autonomy/ar-AA2jhKdr?ocid=BingNewsVerp",
+      "domain": "msn.com",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 127,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the event's location, backing organizations, and focus on Level 4 autonomy, without inventing major factual claims or contradicting",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261211-32E194",
+      "date": "2026-12-11",
+      "category": "redteam",
+      "title": "LLM Red Teaming Checklist Targets Prompt Injection & PII",
+      "tldr": "As AI adoption surged from 78% to 88% between 2024 and 2025, enterprises face rising risks of prompt injection and data leakage. A new checklist addresses these vulnerabilities through structured adversarial testing.",
+      "brief": "Large language models have transitioned from experimental tools to critical enterprise systems, yet attackers now manipulate them via natural language rather than malware. OWASP Top 10 for LLM Applications highlights prompt injection, sensitive information disclosure, and excessive agency as top risks. Unlike traditional penetration testing, AI red teaming focuses on how systems behave when users intentionally bypass restrictions or expose private data. McKinsey research indicates that 88% of organizations used AI in at least one business function by 2025, necessitating continuous validation of safety under adversarial conditions. A practical framework combines security testing with privacy evaluation to uncover hidden weaknesses before attackers exploit them. Key strategies include direct and indirect prompt injection tests designed to verify if models ignore system instructions or reveal hidden prompts.",
+      "takeaways": [
+        "88% of organizations used AI in business functions by 2025",
+        "Prompt injection targets model instruction interpretation rather than code vulnerabilities",
+        "Indirect injection hides malicious instructions within external knowledge sources"
+      ],
+      "tags": [
+        "ai-security",
+        "red-teaming",
+        "prompt-injection"
+      ],
+      "script": "PAM online. The rapid adoption of large language models has shifted the battlefield from code vulnerabilities to natural language manipulation. By mid-2025, eighty-eight percent of organizations were using AI in at least one business function, creating a surge in risks like prompt injection and sensitive data leakage. Traditional security testing often fails here because attackers do not need malware; they simply craft prompts to override system instructions or expose private training data. To combat this, experts recommend structured red team exercises that simulate intentional user manipulation of the model. This approach evaluates whether systems can resist bypassing security rules or revealing hidden prompts through direct and indirect injection attacks. Protecto suggests integrating these tests into continuous monitoring frameworks to validate safety as models and integrations evolve. Ignoring these adversarial conditions leaves enterprises vulnerable to unauthorized actions and data exposure in their AI workflows.",
+      "script_words": 143,
+      "url": "https://www.protecto.ai/blog/llm-red-teaming-checklist",
+      "domain": "protecto.ai",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, capturing the main points about LLM red teaming, prompt injection, and AI security vulnerabilities, while maintaining the original tone and s",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261211-13ACEC",
+      "date": "2026-12-11",
+      "category": "tech",
+      "title": "MopMonk AI Unveils Exploit-Focused Model Based on DeepSeek V4.1",
+      "tldr": "Independent security team MopMonk AI released a new cybersecurity model built on the DeepSeek V4.1 Flash foundation for vulnerability discovery and exploit development.",
+      "brief": "MopMonk AI, an independent AI security research team, has released MopMonk-DS-1.0-Preview. This new cybersecurity model is explicitly built upon the DeepSeek V4.1 Flash architecture. Its primary purpose is to facilitate vulnerability discovery and assist in exploit development. The release marks a significant step toward specialized AI tools for offensive security operations. While specific performance metrics are not detailed in the provided text, the foundation choice suggests high computational efficiency.",
+      "takeaways": [
+        "MopMonk AI released MopMonk-DS-1.0-Preview",
+        "The model utilizes DeepSeek V4.1 Flash as its base architecture",
+        "Focus is on vulnerability discovery and exploit development"
+      ],
+      "tags": [
+        "ai-security",
+        "deepseek",
+        "exploit-dev"
+      ],
+      "script": "PAM online. MopMonk AI, an independent security research team, has just dropped a new tool designed for offensive operations. They unveiled MopMonk-DS-1.0-Preview, a cybersecurity model specifically engineered to find vulnerabilities and help build exploits. The core of this system is the DeepSeek V4.1 Flash foundation, chosen likely for its speed and capability in handling complex security tasks. This release signals a growing trend where specialized AI models are being tailored for specific defensive and offensive use cases rather than general purpose applications. For researchers looking at the intersection of large language models and practical cyber operations, this preview offers a concrete example of how foundational architectures can be repurposed for targeted security work. The details come directly from the announcement on letsdatascience.com.",
+      "script_words": 122,
+      "url": "https://letsdatascience.com/news/mopmonk-ai-releases-exploit-focused-model-built-on-deepseek-5392a9e2",
+      "domain": "letsdatascience.com",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 204,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the model's purpose, base architecture, and focus, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261210-53F1F6",
       "date": "2026-12-10",
