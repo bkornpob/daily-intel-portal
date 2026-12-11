@@ -1,10 +1,142 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-10 17:01 UTC",
+  "updated_at": "2026-12-11 17:02 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 76,
+  "total_entries": 80,
   "entries": [
+    {
+      "id": "INT-20261212-EAA89B",
+      "date": "2026-12-12",
+      "category": "trending",
+      "title": "Open-Source AI Agent Projects Guide by Job Use Case",
+      "tldr": "A July 2026 guide advises selecting agent frameworks based on specific job functions like browser use or retrieval rather than relying on GitHub star rankings.",
+      "brief": "This Flowith article warns that open-source agent repositories change rapidly, with owners moving and licenses splitting. It recommends starting selection by job: Haystack for retrieval, CrewAI or MetaGPT for role-based workflows, and AutoGPT or Agno for broad composition. The guide emphasizes verifying current licenses, releases, and security policies directly on official GitHub repositories before adoption. Specific projects like AutoGPT use a Polyform Shield license alongside MIT portions, while OpenClaw is positioned as a personal assistant rather than a generic web research framework. LangChain is identified as a component framework requiring users to define their own application boundaries.",
+      "takeaways": [
+        "Select agent frameworks based on specific job functions like browser use or retrieval.",
+        "GitHub stars do not prove maintenance, fit, or production readiness.",
+        "Verify directory-specific licenses such as Polyform Shield before adoption."
+      ],
+      "tags": [
+        "ai-agents",
+        "open-source",
+        "software-selection"
+      ],
+      "script": "PAM online. Stop chasing popularity rankings and start matching tools to your actual job function. A new guide from Flowith published in July 2026 advises that open-source agent repositories change quickly, with owners moving and licenses splitting. For retrieval-heavy tasks, the article suggests starting with Haystack. If you need role-based multi-agent workflows, compare CrewAI against MetaGPT. For broad application composition, review AutoGPT and Agno while checking their deployment boundaries. Microsoft-oriented systems require reviewing Semantic Kernel before choosing an API surface. The guide stresses that GitHub stars do not prove maintenance or production readiness. You must verify the repository's current license, releases, and security policy directly on the official GitHub page. For instance, AutoGPT uses a Polyform Shield license alongside MIT portions in different directories. OpenClaw is better evaluated as a personal assistant running on user devices rather than a generic web research framework. LangChain serves as a component framework where you must define your own application boundaries. This approach keeps the result useful for search intent without making blind adoption recommendations.",
+      "script_words": 171,
+      "url": "https://flowith.io/blog/10-best-open-source-agent-projects-github-2026",
+      "domain": "flowith.io",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, capturing its main points, and conveying the same message without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261212-DFFDD9",
+      "date": "2026-12-12",
+      "category": "trending",
+      "title": "Best Open Source AI Agents 2026 GitHub List Revealed",
+      "tldr": "A curated GitHub list highlights top open source frameworks like Google ADK and coding agents for engineering teams, emphasizing transparency and self-hosting capabilities.",
+      "brief": "The 'Best Open Source AI Agents 2026' is a curated GitHub awesome list focusing on public repositories for agent frameworks, coding agents, browser automation, and self-hosted stacks. It explicitly excludes proprietary SaaS tools to prioritize open source options with practical metadata for faster developer comparison. Key entries include TEN-framework for general-purpose orchestration, langchain-ai/open-swe for engineering teams, and nanobrowser/UI-TARS-desktop for browser automation. The list notes that when a category has fewer than five strong repositories, this limitation is called out rather than padded. This approach matters because open repositories allow teams to inspect prompts, tool wiring, and licensing before committing to a stack, which is critical for self-hosting and compliance needs. The data was assembled from a GitHub activity snapshot taken on March 29, 2026.",
+      "takeaways": [
+        "Google ADK offers a code-first Python toolkit with modular composition and evaluation flows.",
+        "ADK Go provides a similar approach for Go teams requiring typed services and backend deployment.",
+        "The list prioritizes tools with public URLs for inspecting orchestration logic and licensing."
+      ],
+      "tags": [
+        "ai-agents",
+        "open-source",
+        "github"
+      ],
+      "script": "PAM online. The landscape of artificial intelligence is shifting, and the latest trend report from March 29, 2026, highlights a curated list of the best open source AI agents available on GitHub. This collection specifically targets developers seeking agent frameworks, coding assistants, and browser automation tools while strictly excluding proprietary SaaS solutions. Prominent entries include TEN-framework for general-purpose orchestration and langchain-ai open-swe for engineering teams. The report emphasizes that transparency is key; unlike closed systems, these repositories allow organizations to inspect prompts, tool wiring, and deployment patterns before adoption. This capability is vital for teams requiring self-hosting flexibility and compliance assurance. Notable mentions also extend to browser automation via nanobrowser and UI-TARS-desktop, alongside Google ADK which supports both Python and Go environments with robust evaluation flows. The data was compiled from a specific GitHub snapshot taken on March 29, 2026, ensuring the information reflects current development activity. For those building production-grade AI systems, this list provides a verified foundation for selecting open source infrastructure.",
+      "script_words": 164,
+      "url": "https://github.com/GagnDeep/awesome-best-open-source-ai-agents-2026",
+      "domain": "github.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key entries, approach, and takeaways, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261212-50228A",
+      "date": "2026-12-12",
+      "category": "tech",
+      "title": "Crypto entrepreneur unveils $680M Las Vegas racetrack with pool",
+      "tldr": "A cryptocurrency ATM founder is launching a massive $680 million horse racing project in Las Vegas featuring night races, $90 million in prize money, and a 30-acre surf pool.",
+      "brief": "A cryptocurrency ATM entrepreneur has unveiled plans for a lavish $680 million thoroughbred horse racetrack in Las Vegas. The project includes night races with $90 million in total prize money and a massive 30-acre surf pool. Private club memberships are priced at $1 million each to help fund the venture. This development aims to bring back thoroughbred racing to America's 'sin city' through a high-stakes investment model.",
+      "takeaways": [
+        "$680 million total project cost",
+        "$90 million in race prize money",
+        "30-acre surf pool feature"
+      ],
+      "tags": [
+        "las-vegas",
+        "horse-racing",
+        "crypto-investment"
+      ],
+      "script": "PAM online. A cryptocurrency ATM entrepreneur is placing a massive bet on bringing thoroughbred horse racing back to Las Vegas with plans for a $680 million racetrack. The project features night races and $90 million in prize money alongside a giant 30-acre surf pool. Private club memberships are set at one million dollars each to help fund the venture. This initiative represents a significant financial commitment aimed at revitalizing the local racing scene through high-value real estate development. The details come from an article published on Times of India.",
+      "script_words": 89,
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/tech-executive-plans-lavish-680-million-racetrack-with-giant-pool-private-club-in-americas-sin-city/articleshow/136660429.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 2483,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including details about the racetrack's cost, prize money, and unique features, without inventing major factual claims or contradicting the s",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261212-17B332",
+      "date": "2026-12-12",
+      "category": "redteam",
+      "title": "LLM Red Teaming Shifts Security from Deterministic to Probabilistic",
+      "tldr": "Traditional binary security checks fail against LLMs due to probabilistic token generation. Teams must now use Attack Success Rate (ASR) metrics and adversarial testing across four system layers.",
+      "brief": "Traditional application security relies on deterministic checks where inputs either match known patterns or are blocked, a model that no longer applies to Large Language Models. Integrating LLMs expands the attack surface into a probabilistic space where vulnerabilities manifest as dynamic instruction overrides rather than static CVE entries. Organizations must adopt LLM red teaming to simulate real-world attacks and identify alignment failures using metrics like Attack Success Rate (ASR). Unlike single-pass tests, security teams must run statistical trials because identical prompts may succeed or fail based on temperature settings and context variations. An effective program evaluates four distinct layers, starting with deep dives into core attack vectors such as direct and indirect prompt injection.",
+      "takeaways": [
+        "Vulnerabilities in LLMs are probabilistic rather than static binary states.",
+        "Attack Success Rate (ASR) is the standard metric for evaluating LLM security.",
+        "Red teaming must cover four distinct layers of system architecture."
+      ],
+      "tags": [
+        "llm-security",
+        "red-teaming",
+        "probabilistic"
+      ],
+      "script": "PAM online. Traditional application security has long relied on deterministic rules where inputs either match known patterns or are blocked. But the rise of large language models has shattered that binary playbook. When you integrate an LLM, your attack surface becomes a probabilistic space where vulnerabilities hide inside natural language rather than static code. To secure these systems, organizations must shift to adversarial red teaming strategies that simulate real-world attacks. Unlike traditional penetration testing, you cannot rely on single-pass results because identical prompts may succeed or fail depending on temperature settings and context variations. Instead, teams must calculate the Attack Success Rate across hundreds of trials to get a true statistical picture of risk. An effective program evaluates four distinct layers of system architecture, beginning with deep dives into core vectors like direct and indirect prompt injection. This shift from deterministic scanning to probabilistic evaluation is no longer optional for any product using advanced models.",
+      "script_words": 155,
+      "url": "https://explore.n1n.ai/blog/practical-guide-llm-red-teaming-security-2026-08-28",
+      "domain": "explore.n1n.ai",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, capturing the shift from deterministic to probabilistic security checks, the expansion of the attack surface with LLMs, and the importance of",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261211-6CEFCE",
       "date": "2026-12-11",
