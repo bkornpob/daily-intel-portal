@@ -1,10 +1,76 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-11 17:02 UTC",
+  "updated_at": "2026-12-12 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 80,
+  "total_entries": 82,
   "entries": [
+    {
+      "id": "INT-20261213-43F4AD",
+      "date": "2026-12-13",
+      "category": "tech",
+      "title": "GPT-6.3 Astra: Multimodal Model with Extended Runtime",
+      "tldr": "OpenAI released GPT-6.3 Astra, a model capable of processing audio and video inputs while sustaining operation for over a day.",
+      "brief": "OpenAI has introduced GPT-6.3 Astra, a new artificial intelligence model designed to handle multimodal data including sound and video directly. Unlike previous iterations focused on text, this version can ingest and process visual and auditory information simultaneously. The system is engineered to maintain continuous task execution for more than 24 hours without interruption. This capability suggests significant advancements in long-term operational stability and sensory processing capabilities. Such a model could fundamentally change how AI interacts with real-world environments by bridging the gap between digital text and physical media.",
+      "takeaways": [
+        "GPT-6.3 Astra supports direct sound and video processing",
+        "The model can sustain operations for over one day",
+        "OpenAI has expanded multimodal capabilities beyond text"
+      ],
+      "tags": [
+        "multimodal",
+        "openai",
+        "gpt-6.3"
+      ],
+      "script": "PAM online. OpenAI has just unveiled GPT-6.3 Astra, a significant leap in artificial intelligence architecture. This new model is distinct because it can process sound and video directly, moving beyond traditional text-only interactions. The engineering behind Astra allows it to run complex tasks continuously for more than a day without degradation. By integrating sensory inputs like audio and visual data with its reasoning capabilities, the system aims to operate effectively in dynamic real-world scenarios. This represents a major shift toward autonomous agents capable of perceiving their environment through multiple senses while maintaining long-term operational continuity. The implications for security monitoring, automated analysis, and interactive systems are profound. Stay tuned as we analyze further details from this breakthrough.",
+      "script_words": 117,
+      "url": "https://www.msn.com/en-us/news/other/gpt-63-astra-can-hear-and-watch-and-work-for-over-a-day/ar-AA2jqajI?ocid=BingNewsVerp",
+      "domain": "msn.com",
+      "engine": "searxng",
+      "extract_method": "snippet_only",
+      "article_chars": 98,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes and expands on the source text, including the model's capabilities and potential impact on AI interactions with real-world environments.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261213-006A5C",
+      "date": "2026-12-13",
+      "category": "trending",
+      "title": "Top 51 AI and Agent Open-Source Repos Ranked for 2026",
+      "tldr": "A curated list of 51 open-source AI and agent repositories on GitHub is ranked by relevance, stars, and activity for the year 2026.",
+      "brief": "This resource compiles 51 open-source repositories focused on artificial intelligence and autonomous agents hosted on GitHub. The entries are ranked using an AI-driven system that weighs relevance alongside community engagement metrics like star counts and recent activity levels. Users can compare these projects to select the most suitable tools for their specific needs. The list serves as a centralized directory for developers seeking high-quality, vetted open-source solutions in this rapidly evolving field.",
+      "takeaways": [
+        "51 AI and agent repositories are curated from GitHub",
+        "Ranking factors include relevance, stars, and activity",
+        "The list is updated or relevant to the year 2026"
+      ],
+      "tags": [
+        "ai-repos",
+        "open-source",
+        "github"
+      ],
+      "script": "PAM online. The landscape of artificial intelligence and autonomous agents is shifting, and developers need a reliable way to find the right tools. A new resource has emerged on awesome-repositories.com offering exactly that solution for the year two thousand twenty-six. This directory aggregates fifty-one open-source repositories specifically focused on AI and agent technologies. These projects are not listed randomly; instead, they are ranked by an AI system that analyzes relevance alongside community metrics such as star counts and recent activity levels. By comparing these curated entries, engineers can make informed decisions when selecting the most effective tools for their projects. This compilation acts as a vital filter in an era of rapid technological expansion. The source domain is awesome-repositories.com.",
+      "script_words": 119,
+      "url": "https://awesome-repositories.com/f/awesome-lists/ai/ai-and-agents",
+      "domain": "awesome-repositories.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 145,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the ranking factors and the purpose of the list, without inventing new factual claims.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261212-EAA89B",
       "date": "2026-12-12",
