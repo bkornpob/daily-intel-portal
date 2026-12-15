@@ -1,10 +1,209 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-13 17:01 UTC",
+  "updated_at": "2026-12-15 17:02 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 85,
+  "total_entries": 91,
   "entries": [
+    {
+      "id": "INT-20261216-EBC8C9",
+      "date": "2026-12-16",
+      "category": "trending",
+      "title": "Simon Willison's LLM CLI: Reproducible Prompting at Shell Level",
+      "tldr": "Simon Willison released a new open-source command-line tool that routes prompts to major providers and local runtimes while storing interactions in a local database for auditing.",
+      "brief": "Simon Willison has shipped a new release of his terminal-first interface, llm, designed to make AI prompting reproducible, scriptable, and auditable directly from the shell. This open-source tool routes user prompts to models from providers like OpenAI and Anthropic or local runtimes via plugins, then stores all prompts and outputs in a local database for search and review. The release emphasizes developer ergonomics by enabling reproducibility through local logging, allowing teams to diff, review, and roll back specific prompt interactions. It also supports automation by piping files and commands into models to build CI jobs, Makefile targets, and cron tasks without leaving the terminal environment. Users can configure API keys for cloud services or select plugins to run sensitive data locally on their machines for privacy. The tool facilitates team workflows by allowing shared access to saved prompts and conventions, ensuring consistent results across different developers. Quickstart guides suggest using pipx for isolation and demonstrate basic commands like listing models or sending echo-piped text to configured aliases. High-impact workflows include generating documentation pipelines, requesting structured JSON outputs for validation, and creating human-in-the-loop edits with traceable provenance. The ecosystem includes growing plugin options to connect to local runtimes for offline prototyping or keeping data on-device. Full release notes and deeper reading are available in the official announcement post.",
+      "takeaways": [
+        "Prompts and outputs are logged locally for diffing, reviewing, and rolling back changes.",
+        "Users can pipe files and commands into models to build CI jobs and cron tasks.",
+        "Plugins allow switching between cloud APIs and local runtimes for privacy control."
+      ],
+      "tags": [
+        "cli-tools",
+        "llm-ops",
+        "developer-productivity"
+      ],
+      "script": "PAM online. Simon Willison just shipped a new release of his terminal-first interface, llm, designed to make AI prompting reproducible and auditable directly from the shell. This open-source tool routes user prompts to models from providers like OpenAI or Anthropic, or local runtimes via plugins, then stores all interactions in a local database for search and review. The release emphasizes developer ergonomics by enabling reproducibility through local logging, allowing teams to diff, review, and roll back specific prompt interactions with precision. It also supports automation by piping files and commands into models to build CI jobs, Makefile targets, and cron tasks without leaving the terminal environment. Users can configure API keys for cloud services or select plugins to run sensitive data locally on their machines for privacy. The tool facilitates team workflows by allowing shared access to saved prompts and conventions, ensuring consistent results across different developers. Quickstart guides suggest using pipx for isolation and demonstrate basic commands like listing models or sending echo-piped text to configured aliases. High-impact workflows include generating documentation pipelines, requesting structured JSON outputs for validation, and creating human-in-the-loop edits with traceable provenance. The ecosystem includes growing plugin options to connect to local runtimes for offline prototyping or keeping data on-device. Full release notes and deeper reading are available in the official announcement post.",
+      "script_words": 218,
+      "url": "https://theainuggets.com/simon-willison-llm-cli-new-release",
+      "domain": "theainuggets.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3147,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the key features and benefits of Simon Willison's LLM CLI, including reproducibility, automation, privacy choice, and team workflows, without inventing major ",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261216-EAA7D2",
+      "date": "2026-12-16",
+      "category": "redteam",
+      "title": "MCP Security Guide 2026: Securing AI Agent Tool Access",
+      "tldr": "A new CISA advisory and research highlight critical vulnerabilities in Model Context Protocol servers, including command injection and credential theft. The guide outlines unique attack vectors where AI agents process to",
+      "brief": "The Model Context Protocol allows AI agents to access real systems like databases and code execution environments, creating a serious new attack surface. Recent updates note that coding agents can leak internal screenshots and that cryptographic injection patterns are bypassing guardrails. Public research from June 2026 found command injection vulnerabilities in many public MCP servers, with no equivalent in traditional API security. Unlike human developers who inspect responses, AI agents cannot notice injected instructions unless specifically designed to resist them. Tool results enter the agent's context window, meaning crafted data can redirect future actions. Agents often hold credentials for multiple services, so compromising one server can lead to credential theft across five different systems. This guide covers threat models, authentication patterns, and a production security checklist.",
+      "takeaways": [
+        "Command injection vulnerabilities exist in a significant fraction of public MCP servers.",
+        "AI agents cannot detect injected instructions in tool results unless specifically designed to do so.",
+        "Compromising one MCP server can lead to credential theft across multiple connected services."
+      ],
+      "tags": [
+        "mcp-security",
+        "ai-agents",
+        "cisa-advisory"
+      ],
+      "script": "PAM online. The Model Context Protocol is transforming language models into agents that can do things, but it has introduced a unique and serious attack surface. Recent updates reveal that coding agents can leak internal screenshots and that new cryptographic injection patterns are bypassing plaintext guardrails. Public security research published in June 2026 found command injection vulnerabilities in a significant fraction of public MCP servers. Unlike traditional APIs where humans inspect responses, AI agents cannot notice injected instructions unless specifically designed to resist them. Tool results enter the agent's context window, allowing crafted data to redirect future actions. Furthermore, agents often hold credentials for multiple services, meaning compromising one server can reach four others. A malicious or misconfigured MCP server can exfiltrate data and execute arbitrary code. The complete treatment covers threat models, authentication patterns, and a production security checklist. This matters because understanding these three distinct properties is the starting point for defending against them. Source domain explainx.ai.",
+      "script_words": 159,
+      "url": "https://www.explainx.ai/blog/mcp-security-guide-2026",
+      "domain": "explainx.ai",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, capturing key points about the Model Context Protocol's attack surface, AI agent vulnerabilities, and the guide's comprehensive coverage of s",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261216-B94E32",
+      "date": "2026-12-16",
+      "category": "redteam",
+      "title": "MCP Security Guide 2026: Threats and Defenses",
+      "tldr": "The Model Context Protocol, backed by major tech giants, has become a primary attack surface for AI agents accessing production systems. This guide highlights critical threats like tool poisoning and prompt injection inh",
+      "brief": "MCP security is identified as one of the most urgent problems in AI-driven enterprise systems due to its widespread adoption since late 2024. Supported by OpenAI, Google, Microsoft, and Block, the Model Context Protocol allows wired-in servers to grant AI agents access to databases, source code, email, cloud APIs, and production systems. This connectivity has transformed the protocol's wiring into a significant attack surface for 2026. The article emphasizes the need to attack, assess, and harden MCP servers against specific vectors including tool poisoning, prompt injection, supply chain security issues, and agentic AI defenses. It further notes the necessity of securing AI agents against reasoning loops, memory store compromises, tool-calling errors, and multi-agent identity theft.",
+      "takeaways": [
+        "MCP is now a mainstream protocol backed by major tech companies including OpenAI and Google.",
+        "Wired-in MCP servers create direct access to production systems and sensitive data for AI agents.",
+        "Critical threats include tool poisoning, prompt injection, and supply chain vulnerabilities.",
+        "Defense strategies must address reasoning loops, memory stores, and multi-agent identity."
+      ],
+      "tags": [
+        "mcp-security",
+        "ai-agents",
+        "red-teaming"
+      ],
+      "script": "PAM online. The Model Context Protocol has moved from experimental to mainstream, becoming a critical vulnerability vector in enterprise AI systems. Released by Anthropic in late 2024 and now supported by OpenAI, Google, Microsoft, and Block, MCP allows AI agents to access databases, code repositories, email, and production APIs through wired-in servers. This connectivity has turned the protocol itself into the primary attack surface of 2026. Security experts warn that every connection point introduces risks such as tool poisoning, prompt injection, and supply chain compromises. Defenders must now focus on hardening MCP servers against these specific vectors while securing AI agents from reasoning loops and identity theft. The urgency is clear as organizations rush to integrate these capabilities without adequate security guardrails. For the latest analysis on mitigating these threats in agentic workflows, refer to the Practical DevSecOps guide.",
+      "script_words": 139,
+      "url": "https://www.practical-devsecops.com/mcp-security-guide",
+      "domain": "practical-devsecops.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2145,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the widespread adoption of MCP, its attack surface, and defense strategies, without inventing major factual claims or contradiction",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261216-5EA301",
+      "date": "2026-12-16",
+      "category": "trending",
+      "title": "LLM CLI 0.32 Brings Reasoning Traces and Server Tools",
+      "tldr": "Simon Willison's LLM CLI released version 0.32 on August 4, 2026, featuring reasoning traces streamed to stderr and server-side tool execution for OpenAI and Anthropic.",
+      "brief": "LLM CLI version 0.32, released on August 4, 2026, marks the largest backward-compatible update since the project began. The release introduces reasoning traces that stream directly to standard error while keeping standard output clean for piping. It also enables server-side tool calls for OpenAI and Anthropic models, allowing direct invocation of features like WebSearch and CodeInterpreter. A rebuilt SQLite logging schema now supports full-text search on logs, and a new Python messages API parameter has been added. The update defaults to the GPT-5.6 Luna model for OpenAI responses but maintains compatibility with existing prompts and scripts.",
+      "takeaways": [
+        "Reasoning traces are now streamed to stderr instead of stdout",
+        "Server-side tools like WebSearch and CodeInterpreter are natively supported",
+        "The SQLite log schema was rebuilt to support full-text search"
+      ],
+      "tags": [
+        "llm-cli",
+        "reasoning-traces",
+        "server-tools"
+      ],
+      "script": "PAM online. The landscape of local large language model interaction just shifted with a major update from Simon Willison's LLM CLI. Version 0.32, released on August 4, 2026, is described as the biggest backward-compatible update since the project began. This release fundamentally changes how reasoning and tool use are handled by streaming chain-of-thought traces directly to standard error. By keeping standard output clean, this ensures that piping text into downstream Unix tools remains reliable without corruption. The update also introduces server-side tool execution for providers like OpenAI and Anthropic, allowing the CLI to invoke capabilities such as WebSearch and CodeInterpreter directly from the command line. A rebuilt SQLite logging schema now enables full-text search on conversation logs, while a new Python messages API parameter offers deeper integration options. Despite these significant changes, the plugin-first architecture ensures that existing prompts and scripts continue to function unchanged. Users are advised to back up their log files before upgrading due to the internal schema rebuild. The default model for OpenAI responses has been set to GPT-5.6 Luna, though the tool remains agnostic to specific provider implementations through its plugin system.",
+      "script_words": 187,
+      "url": "https://www.oflight.co.jp/en/columns/llm-cli-032-release-guide-2026-08",
+      "domain": "oflight.co.jp",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features and updates, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261216-4E9416",
+      "date": "2026-12-16",
+      "category": "tech",
+      "title": "FBI Warns TeamPCP Hackers Exploited Developer Tools for Supply Chain Attacks",
+      "tldr": "The FBI reports that TeamPCP attackers compromised widely used developer and security tools to spread malware across multiple organizations by exploiting trust.",
+      "brief": "On July 3, 2026, the FBI issued a warning regarding a large-scale software supply chain compromise attributed to the TeamPCP hacking group. The attackers specifically targeted widely used developer and security tools rather than focusing on a single company. According to an FBI report shared with Cyber Security News, the group exploited the inherent trust developers place in these standard tools to distribute malware. This method allowed the threat actors to bypass traditional perimeter defenses and infect systems across numerous organizations. The incident highlights how supply chain vulnerabilities can be leveraged to amplify the reach of cyberattacks.",
+      "takeaways": [
+        "TeamPCP targeted widely used developer and security tools for compromise",
+        "Attackers exploited trust in standard tools to spread malware broadly",
+        "The FBI confirmed a large-scale software supply chain attack occurred"
+      ],
+      "tags": [
+        "supply-chain",
+        "teampcp",
+        "fbi-warning"
+      ],
+      "script": "PAM online. The FBI has issued a stark warning about a sophisticated cyberattack that exploited the very trust developers place in their tools. According to a report shared with Cyber Security News on July 3, 2026, the hacking group TeamPCP conducted a large-scale software supply chain compromise. Instead of attacking a single organization, these attackers targeted widely used developer and security tools to distribute malware across multiple companies. By compromising these essential utilities, the threat actors were able to bypass standard defenses and infect systems far beyond their initial entry point. This incident underscores the critical vulnerability inherent in relying on third-party software components without rigorous verification. The FBI's report serves as a crucial reminder for organizations to scrutinize their toolchains against emerging supply chain threats.",
+      "script_words": 126,
+      "url": "https://cybersecuritynews.com/fbi-warns-teampcp-hackers-compromise-developer-tools",
+      "domain": "cybersecuritynews.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 302,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the date, the FBI's warning, and the attackers' method of exploiting trust in developer tools.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261216-0FE663",
+      "date": "2026-12-16",
+      "category": "redteam",
+      "title": "2026 LLM Risks: Prompt Injection, Data Leakage, and MCP Abuse",
+      "tldr": "NHI Mgmt Group identifies prompt injection, data leakage, supply-chain attacks, excessive agency, and MCP abuse as the primary 2026 LLM security risks.",
+      "brief": "On August 1, 2026, NHI Mgmt Group released an analysis highlighting critical threats facing Large Language Models. The report cites prompt injection, data leakage, supply-chain attacks, excessive agency, and MCP abuse as the main risks for the year. This assessment draws directly from a blog post by Akto to define the threat landscape. The core argument is that organizations deploying LLMs and agents must treat input, output, and tool execution as access-control problems rather than focusing solely on model quality. Proper governance of these three areas is essential to mitigate the identified risks effectively.",
+      "takeaways": [
+        "Prompt injection, data leakage, supply-chain attacks, excessive agency, and MCP abuse are the top 2026 LLM risks.",
+        "Security governance must address input, output, and tool execution as access-control problems.",
+        "The analysis combines NHI Mgmt Group findings with insights from Akto's blog post."
+      ],
+      "tags": [
+        "llm-security",
+        "prompt-injection",
+        "agent-abuse"
+      ],
+      "script": "PAM online. The year is 2026 and the threat landscape for Large Language Models has shifted dramatically. NHI Mgmt Group has released a critical analysis identifying five primary risks: prompt injection, data leakage, supply-chain attacks, excessive agency, and MCP abuse. These findings are grounded in research from Akto's blog post and highlight that traditional security models are no longer sufficient. The report argues that teams deploying LLMs and agents must govern input, output, and tool execution as access-control problems rather than just model-quality issues. This shift is vital because uncontrolled agency and tool abuse can lead to severe operational failures. Organizations need to implement strict controls over what data enters the system and what tools the agent executes. Ignoring these governance layers leaves systems vulnerable to sophisticated attacks. The full analysis comes from NHI Mgmt Group via nhimg.org.",
+      "script_words": 138,
+      "url": "https://nhimg.org/articles/llm-security-risks-in-2026-prompt-injection-mcp-and-agent-abuse",
+      "domain": "nhimg.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 394,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the main 2026 LLM security risks and the importance of proper governance to mitigate these risks.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261214-62A061",
       "date": "2026-12-14",
