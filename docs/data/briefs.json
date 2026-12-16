@@ -1,10 +1,43 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-15 17:02 UTC",
+  "updated_at": "2026-12-16 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 91,
+  "total_entries": 92,
   "entries": [
+    {
+      "id": "INT-20261217-0D5B36",
+      "date": "2026-12-17",
+      "category": "tech",
+      "title": "Eightfold AI Unveils Workforce Intelligence Platform",
+      "tldr": "Eightfold AI launched Workforce Intelligence to manage talent by skills rather than job titles, integrating HR data with AI agents for hybrid workforce productivity.",
+      "brief": "On December 16, 2026, Eightfold AI announced Workforce Intelligence, a platform that combines talent intelligence, AI agent profiles, and embedded work design. The system integrates with existing human resources software to manage workforces by skills instead of traditional job titles, enabling employees to augment their days with agentic AI capabilities. CEO Joe Korngiebel emphasized that leaders must redesign work around outcomes rather than bolt AI onto current processes. Eightfold sits atop HR systems to help large enterprises hire, deploy, and train workers based on project knowledge and critical progress. The platform provides a holistic view of worker data to identify skills gaps and internal opportunities for role changes or promotion before they become bottlenecks. This intelligence combines data from human capital systems, workforce planning tools, and labor market resources into a single connected view.",
+      "takeaways": [
+        "Workforce management is shifting from job titles to skill-based organization",
+        "AI agents are designed to work alongside employees rather than replace them",
+        "Holistic data integration bridges gaps between HR systems and future talent needs"
+      ],
+      "tags": [
+        "ai-workforce",
+        "talent-management",
+        "enterprise-software"
+      ],
+      "script": "PAM online. Eightfold AI has officially launched Workforce Intelligence, a new platform designed to revolutionize how enterprises manage talent and integrate artificial intelligence. The system moves beyond traditional job titles to organize workforces by skills, allowing human employees to collaborate seamlessly with AI agents on daily tasks. CEO Joe Korngiebel stated that true value comes from redesigning work around outcomes rather than simply adding AI tools to existing workflows. By sitting atop current human resources systems, Eightfold aggregates data from multiple sources including workforce planning and labor market tools to provide a unified view of employee capabilities. This holistic approach enables companies to automate candidate screening and identify internal opportunities for skill development or role advancement before bottlenecks occur. The launch marks the beginning of a design-first product series aimed at building an AI-native intelligence platform that multiplies value by making enterprise intelligence work effectively.",
+      "script_words": 145,
+      "url": "https://siliconangle.com/2026/12/16/eightfold-ai-launches-workforce-intelligence-that-puts-enterprise-skill-and-talent-knowledge-to-work",
+      "domain": "siliconangle.com",
+      "engine": "searxng",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key quotes from CEO Joe Korngiebel, and provides a clear overview of the Eightfold AI Workforce Intelligence platform.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261216-EBC8C9",
       "date": "2026-12-16",
