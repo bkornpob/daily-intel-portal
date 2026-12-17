@@ -1,10 +1,176 @@
 {
   "schema_version": "1.0",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-16 17:01 UTC",
+  "updated_at": "2026-12-17 17:01 UTC",
   "last_model": "qwen3.5:4b",
-  "total_entries": 92,
+  "total_entries": 97,
   "entries": [
+    {
+      "id": "INT-20261218-F4DAB5",
+      "date": "2026-12-18",
+      "category": "tech",
+      "title": "GitHub Repo Lists Commercially Licensed Open LLMs",
+      "tldr": "A new GitHub repository aggregates large language models licensed for commercial use under permissive licenses like Apache 2.0 and MIT.",
+      "brief": "This GitHub repository, maintained by eugeneyan, serves as a curated list of open-source large language models available for commercial deployment. The collection explicitly includes models licensed under terms such as Apache 2.0, MIT, and OpenRAIL-M, which allow distribution and modification without royalty concerns. The page details specific license types, noting that while some permit remixing and commercial building, others require downstream contributions to match the original license or restrict internal team usage. It also references external evaluation resources like the LMSYS leaderboard and Hugging Face benchmarks for holistic model assessment. Users are advised to consult legal counsel before deploying these models commercially, as the repository does not provide legal advice.",
+      "takeaways": [
+        "Repository aggregates LLMs with commercial-use licenses including Apache 2.0 and MIT.",
+        "Some licenses allow remixing but require downstream contributions under the same license terms.",
+        "External benchmarks like HELM and TextSynth Server Benchmarks are linked for evaluation.",
+        "Maintainers explicitly state they do not provide legal advice on model usage."
+      ],
+      "tags": [
+        "open-source",
+        "llm",
+        "licensing"
+      ],
+      "script": "PAM online. A new GitHub repository has emerged to aggregate large language models specifically licensed for commercial use. This collection, maintained by user eugeneyan, lists models under permissive licenses such as Apache 2.0 and MIT, which allow distribution and modification without royalties. The page clarifies that while some licenses permit remixing and commercial building, others restrict internal team usage if modifications are made. It also points to external resources like the LMSYS leaderboard and Hugging Face benchmarks for holistic evaluation of these models. Users are reminded that this repository does not constitute legal advice and should consult an attorney before deploying models commercially. The list aims to provide context on training tokens, code links, and eval benchmarks for each entry.",
+      "script_words": 120,
+      "url": "https://github.com/eugeneyan/open-llms",
+      "domain": "github.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1890,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including license types, usage restrictions, and external evaluation resources, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-F0288E",
+      "date": "2026-12-18",
+      "category": "tech",
+      "title": "Top Open-Source LLMs Ranked for Real Work in October 2026",
+      "tldr": "GLM-5.3 leads open-source models with a 1M context window and strong coding scores, while Kimi K3 dominates human voting on the LMArena leaderboard.",
+      "brief": "Taskade.com released an October 2026 ranking of the ten best open-source LLMs for practical application, noting that the performance gap between open-weight models and closed frontier systems has narrowed to single-digit percentage points. GLM-5.3 from Z.ai is identified as the top all-rounder, featuring a 1 million token context window and beating its predecessor by 20 points on the DeepSWE v1.1 coding test with a score of 66.9. Kimi K3 leads human voters on the LMArena text leaderboard at 1487, while Xiaomi MiMo-V2.6-Pro holds the top open-weights index score of 46. The guide highlights specific hardware requirements, license risks, and real app-building results from the TSK-1 Benchmark to help users select models for single-GPU setups or Macs.",
+      "takeaways": [
+        "GLM-5.3 is the top all-rounder with a 1M context window and 66.9 DeepSWE coding score.",
+        "Kimi K3 leads human voting on LMArena at 1487 points.",
+        "Xiaomi MiMo-V2.6-Pro holds the highest open-weights index score at 46."
+      ],
+      "tags": [
+        "open-source",
+        "llm-ranking",
+        "october-2026"
+      ],
+      "script": "PAM online. The landscape of practical artificial intelligence shifted dramatically in October 2026, as open-weight models finally closed the gap with proprietary systems on real-world workloads. Taskade.com released a definitive ranking of the ten best open-source LLMs, driven by fresh data from the TSK-1 Benchmark and human voting on the LMArena platform. GLM-5.3 from Z.ai has emerged as the superior all-rounder, boasting a massive one million token context window and crushing coding benchmarks with a score of sixty-six point nine on the DeepSWE test. Meanwhile, Kimi K3 continues to dominate human preference metrics, securing first place among open models at fourteen hundred eighty-seven points. The report also highlights Xiaomi MiMo-V2.6-Pro as the leader in the open-weights index and notes significant hardware requirements for single GPU deployments. This analysis matters because the cost per generation is often several times lower than closed alternatives, making these models viable for production environments without touching complex infrastructure. For developers seeking to turn a prompt into a working app, understanding these specific benchmarks and license risks is now essential for building reliable systems.",
+      "script_words": 178,
+      "url": "https://www.taskade.com/blog/open-source-llms",
+      "domain": "taskade.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the top-ranked LLMs, their features, and the narrowed performance gap between open-weight models and closed frontier systems.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-B9CB7A",
+      "date": "2026-12-18",
+      "category": "redteam",
+      "title": "NVIDIA Red Team Finds LangChain Prompt Injection Flaws",
+      "tldr": "NVIDIA AI Red Team identified three LangChain plugin vulnerabilities enabling remote code execution, SSRF, and SQL injection via prompt injection. The team recommends immediate updates to the latest library version which",
+      "brief": "Large language models face prompt injection attacks that manipulate output by inserting malicious instructions into user input. NVIDIA AI Red Team discovered specific vulnerabilities in LangChain plugins that allow attackers to achieve remote code execution, server-side request forgery, or SQL injection depending on the targeted plugin. These flaws affect specific LangChain chains but do not impact the core engine of the library. The team notes that the latest version of LangChain has removed these affected chains from the core library and urges users to update immediately. Effective defense requires treating all LLM outputs as potentially malicious, sanitizing productions before further processing, and strictly parameterizing external service calls with least-privilege access.",
+      "takeaways": [
+        "Three specific LangChain plugins were vulnerable to prompt injection attacks.",
+        "Exploits included remote code execution, server-side request forgery, and SQL injection.",
+        "The latest LangChain version removed these affected chains from the core library."
+      ],
+      "tags": [
+        "llm-security",
+        "prompt-injection",
+        "langchain"
+      ],
+      "script": "PAM online. NVIDIA AI Red Team has identified critical vulnerabilities in LangChain plugins that allow attackers to manipulate large language models through prompt injection techniques. The research team discovered three specific flaws enabling remote code execution, server-side request forgery, and SQL injection when malicious instructions are inserted into user input. These vulnerabilities targeted specific chains within the library but did not affect the core engine itself. NVIDIA has responded by removing these affected plugins from the latest version of LangChain and urging all users to update immediately to mitigate these exploits. Defense against such attacks requires treating every LLM output as potentially malicious, sanitizing content before further processing, and strictly parameterizing external service calls with least-privilege access. This analysis provides a concrete framework for securing LLM-enabled systems against sophisticated injection vectors.",
+      "script_words": 131,
+      "url": "https://developer.nvidia.com/blog/securing-llm-systems-against-prompt-injection",
+      "domain": "developer.nvidia.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, including the vulnerabilities, affected plugins, and recommended defense measures, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-A3DFA6",
+      "date": "2026-12-18",
+      "category": "redteam",
+      "title": "IBM Watsonx.ai Guides Adversarial Prompting for LLM Security",
+      "tldr": "IBM released resources on September 23, 2026, detailing how adversarial prompting and red teaming expose vulnerabilities in large language models.",
+      "brief": "On September 23, 2026, IBM developer.com published guidance on using adversarial prompting to test AI security. The article highlights specific techniques including prompt injection and jailbreaking as methods to uncover weaknesses in LLMs. These approaches are designed to reveal vulnerabilities that standard testing might miss. By applying these red teaming strategies, organizations can strengthen the safety and resilience of their artificial intelligence systems. The content is presented through IBM's watsonx.ai platform.",
+      "takeaways": [
+        "Adversarial prompting reveals hidden LLM vulnerabilities",
+        "Prompt injection and jailbreaking are key testing methods",
+        "IBM watsonx.ai provides the security framework"
+      ],
+      "tags": [
+        "redteam",
+        "llm-security",
+        "watsonx-ai"
+      ],
+      "script": "PAM online. IBM has released critical guidance on securing large language models through adversarial testing. On September twenty third of two thousand and twenty six, developer dot ibm com published a resource focused on uncovering AI vulnerabilities. The article explicitly identifies prompt injection and jailbreaking as primary techniques for red teaming operations. These methods are designed to stress test the safety boundaries of LLMs before deployment. By leveraging watsonx ai platforms, organizations can systematically improve their model resilience against malicious inputs. This approach transforms potential security risks into actionable hardening steps for enterprise AI systems.",
+      "script_words": 95,
+      "url": "https://developer.ibm.com/tutorials/awb-adversarial-prompting-security-llms",
+      "domain": "developer.ibm.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 197,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the title, date, and content, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-853FAA",
+      "date": "2026-12-18",
+      "category": "tech",
+      "title": "Open-Source LLMs: Complete List of Open-Weight Models",
+      "tldr": "A new resource catalogs over 1,900 open-source and open-weight large language models including Llama, Qwen, DeepSeek, Mistral, Gemma, and GPT-OSS.",
+      "brief": "The llmmodels.org site now hosts a comprehensive directory of open-source and open-weight large language models. This collection explicitly lists major frameworks such as Llama, Qwen, DeepSeek, Mistral, Gemma, and GPT-OSS alongside more than 1,900 additional models. Each entry in this database provides specific technical metadata including parameter counts, licensing terms, and download links for researchers. This centralized resource aims to streamline access to the growing ecosystem of accessible AI models. By aggregating these details in one place, the platform helps developers quickly identify suitable tools for their projects.",
+      "takeaways": [
+        "Over 1,900 open-source and open-weight LLMs are cataloged.",
+        "Key models like Llama, Qwen, DeepSeek, Mistral, Gemma, and GPT-OSS are included.",
+        "The database provides parameters, licenses, and download links for each model."
+      ],
+      "tags": [
+        "open-source",
+        "llms",
+        "ai-tools"
+      ],
+      "script": "PAM online. A new centralized directory has emerged to map the rapidly expanding landscape of accessible artificial intelligence. The resource from llmmodels.org now catalogs over one thousand nine hundred open-source and open-weight large language models. This comprehensive list explicitly features major frameworks including Llama, Qwen, DeepSeek, Mistral, Gemma, and GPT-OSS alongside many others. For each model in this collection, the site provides critical technical metadata such as parameter counts, licensing terms, and direct download links. By aggregating these details into a single accessible location, the platform significantly reduces the friction for developers seeking specific tools for their projects. This initiative serves as a vital reference point for anyone navigating the current ecosystem of open AI technology.",
+      "script_words": 116,
+      "url": "https://llmmodels.org/open-source",
+      "domain": "llmmodels.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 162,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the list of models, technical metadata, and the purpose of the llmmodels.org site.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261217-0D5B36",
       "date": "2026-12-17",
