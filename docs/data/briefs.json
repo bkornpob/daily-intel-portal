@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
-  "updated_at": "2026-12-18 02:11 UTC",
+  "updated_at": "2026-12-18 03:35 UTC",
   "last_model": "qwen3.5:4b",
   "topics": [
     {
@@ -25,6 +25,46 @@
     }
   ],
   "total_entries": 97,
+  "rollup": {
+    "schema_version": "1.0",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-18T03:34:54+00:00",
+    "generated_by": "sanctum-editor (ollama-gbnf-fallback)",
+    "model": "qwen3.5:4b",
+    "today_count": 5,
+    "history_count": 12,
+    "top_signal": {
+      "headline": "Adversarial prompting and prompt injection are confirmed as critical, immediate vulnerabilities in major LLM frameworks like LangChain",
+      "why_it_matters": "Today's entries explicitly detail how adversarial prompting exposes LLMs to remote code execution, SSRF, and SQL injection via prompt injection (INT-20261218-B9CB7A), while IBM resources reinforce that these techniques systematically expose model vulnerabilities (INT-20261218-A3DFA6). This aligns with recent historical warnings identifying prompt injection as a primary 2026 risk alongside data leakage and supply-chain attacks (INT-20261216-0FE663, INT-20261214-13A192).",
+      "source_ids": [
+        "INT-20261218-A3DFA6",
+        "INT-20261218-B9CB7A"
+      ]
+    },
+    "multi_day_arcs": [
+      {
+        "theme": "MCP Security & Agent Tooling Vulnerabilities",
+        "trend": "Today's focus on prompt injection complements the recent surge in MCP-specific advisories highlighting command injection, credential theft, and tool poisoning as primary attack vectors for AI agents (INT-20261218-B9CB7A connects to INT-20261216-EAA7D2, INT-20261216-B94E32).",
+        "entry_ids": [
+          "INT-20261218-B9CB7A",
+          "INT-20261216-EAA7D2",
+          "INT-20261216-B94E32"
+        ]
+      },
+      {
+        "theme": "Open-Source LLM Benchmarking & Licensing Shifts",
+        "trend": "The ecosystem is moving toward standardized commercial licensing and comprehensive ranking, with new repositories aggregating permissively licensed models (INT-20261218-F4DAB5) and complete open-weight catalogs (INT-20261218-853FAA), following the recent emergence of DeepSeek V4.1 Flash as a top performer (INT-20261214-62A061).",
+        "entry_ids": [
+          "INT-20261218-F4DAB5",
+          "INT-20261218-853FAA"
+        ]
+      }
+    ],
+    "watch_items": [
+      "Monitor immediate patch status for LangChain plugins following NVIDIA's discovery of RCE and SQLi vulnerabilities via prompt injection (INT-20261218-B9CB7A).",
+      "Track implementation of dynamic AI vulnerability scanning in CI/CD pipelines to address the gap between traditional security testing and generative AI risks (INT-20261214-13A192)."
+    ]
+  },
   "entries": [
     {
       "id": "INT-20261218-F4DAB5",
