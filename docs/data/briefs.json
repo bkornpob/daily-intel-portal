@@ -1,8 +1,29 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
-  "updated_at": "2026-12-17 17:01 UTC",
+  "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
+  "updated_at": "2026-12-18 02:11 UTC",
   "last_model": "qwen3.5:4b",
+  "topics": [
+    {
+      "id": "redteam",
+      "label": "RED-TEAM / SEC",
+      "badge": "🛡️",
+      "color": "#ff4d6d"
+    },
+    {
+      "id": "tech",
+      "label": "TECH NEWS",
+      "badge": "⚡",
+      "color": "#ff9f43"
+    },
+    {
+      "id": "trending",
+      "label": "TRENDING",
+      "badge": "🚀",
+      "color": "#a855f7"
+    }
+  ],
   "total_entries": 97,
   "entries": [
     {
