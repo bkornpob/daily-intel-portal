@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
-  "updated_at": "2026-12-18 18:41 UTC",
+  "updated_at": "2026-12-18 18:58 UTC",
   "last_model": "qwen3.5:4b",
   "topics": [
     {
@@ -27,6 +27,8 @@
   "total_entries": 104,
   "subscribe": {
     "rss": true,
+    "email_subscribe_url": "",
+    "substack_url": "https://bkornpob.substack.com/",
     "telegram_url": "",
     "discord_url": "",
     "ntfy_topic_url": "",
