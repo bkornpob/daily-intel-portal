@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>DAILY INTEL</title>
+    <description>Midnight Ops Feed — LLM Red-Teaming, Tech News &amp; Emerging Trends</description>
+    <link>./</link>
+    <lastBuildDate>Fri, 18 Dec 2026 18:41:00 +0000</lastBuildDate>
+    <generator>C-ZONE intel-portal-build</generator>
+    <item>
+      <title>Airbyte Source Postgres Image Details and Pull Stats</title>
+      <link>https://hub.docker.com/r/airbyte/source-postgres</link>
+      <guid isPermaLink="false">INT-20261219-EEAE3D</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>The airbyte/source-postgres Docker image is verified by Airbyte, recently updated, and has pulled over 10 million times.
+
+Key takeaways:
+- Image size is 320.6 MB
+- Total pulls exceed 10 million
+- Last updated 23 days ago</description>
+    </item>
+    <item>
+      <title>AI Agents Verify Signal Protocol Security in Lean</title>
+      <link>https://arxiv.org/abs/2612.26424</link>
+      <guid isPermaLink="false">INT-20261219-BC3B70</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Researchers used AI agents to generate formal proofs verifying the compiled machine code of libsignal using the Lean proof assistant.
+
+Key takeaways:
+- AI agents can now generate formal proofs for real-world software
+- The verification covered 4 million lines of Lean code for libsignal
+- This marks the first machine-code level security proof for Signal</description>
+    </item>
+    <item>
+      <title>Google Unveils Gemini Helium for High-Volume Workflows</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium</link>
+      <guid isPermaLink="false">INT-20261219-BBC9F7</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Google introduces Gemini Helium as a new model optimized for speed and efficiency in high-volume tasks. It delivers top-tier intelligence with over 40% fewer output tokens than the previous Hydrogen model.
+
+Key takeaways:
+- Gemini Helium uses over 40% fewer output tokens than Gemini Hydrogen
+- Live coding costs are reduced by up to 30% with the new model
+- Helium supports parallel subagents for high-volume workflows</description>
+    </item>
+    <item>
+      <title>HiddenLayer named 'Stars' in MarketsandMarkets AI TRiSM report</title>
+      <link>https://finance.yahoo.com/technology/ai/articles/hidden-layer-recognized-stars-marketsandmarkets-160000713.html</link>
+      <guid isPermaLink="false">INT-20261219-5D154A</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>HiddenLayer was recognized as a 'Stars' company in the MarketsandMarkets 360Quadrants platform for its work in AI Trust, Risk, and Security Management.
+
+Key takeaways:
+- HiddenLayer recognized as 'Stars' in MarketsandMarkets 360Quadrants platform
+- Company specializes in protecting enterprise AI models against adversarial threats
+- Platform covers discovery, supply chain integrity, and runtime protection</description>
+    </item>
+    <item>
+      <title>OpenAI Unveils GPT-Live-1.2 with Full-Duplex Video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">INT-20261219-59A3BC</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>OpenAI released GPT-Live-1.2, a voice model integrating native full-duplex video to listen, speak, and see simultaneously.
+
+Key takeaways:
+- GPT-Live-1.2 enables simultaneous listening, speaking, and visual analysis via full-duplex video.
+- The model integrates live video capabilities into ChatGPT on iOS and Android devices.
+- OpenAI expanded its voice library to include 41 unique voices across 11 languages.</description>
+    </item>
+    <item>
+      <title>Freefall: Open-Source macOS Voice Agent for Any Model</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <guid isPermaLink="false">INT-20261219-44160F</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>Walid Boulanouar's Freefall is a voice and screen agent for macOS that serves as an open-source alternative to OpenAI Skydive, supporting any AI model.
+
+Key takeaways:
+- Freefall offers an open-source alternative to OpenAI Skydive
+- The tool supports voice interaction and screen automation on macOS
+- It is compatible with any AI model rather than being locked to one vendor</description>
+    </item>
+    <item>
+      <title>HKUDS/Game-Anything: A JavaScript Game Hub for Learning</title>
+      <link>https://github.com/HKUDS/Game-Anything</link>
+      <guid isPermaLink="false">INT-20261219-2958D9</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>The HKUDS/Game-Anything repository is a JavaScript project with 8355 stars designed to let users play games and learn concepts simultaneously.
+
+Key takeaways:
+- Project uses JavaScript as its primary programming language
+- Repository contains 261 tracked commits on the main branch
+- Structure includes dedicated folders for games, modes, and integrations</description>
+    </item>
+    <item>
+      <title>GitHub Repo Lists Commercially Licensed Open LLMs</title>
+      <link>https://github.com/eugeneyan/open-llms</link>
+      <guid isPermaLink="false">INT-20261218-F4DAB5</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>A new GitHub repository aggregates large language models licensed for commercial use under permissive licenses like Apache 2.0 and MIT.
+
+Key takeaways:
+- Repository aggregates LLMs with commercial-use licenses including Apache 2.0 and MIT.
+- Some licenses allow remixing but require downstream contributions under the same license terms.
+- External benchmarks like HELM and TextSynth Server Benchmarks are linked for evaluation.
+- Maintainers explicitly state they do not provide legal advice on model usage.</description>
+    </item>
+    <item>
+      <title>Top Open-Source LLMs Ranked for Real Work in October 2026</title>
+      <link>https://www.taskade.com/blog/open-source-llms</link>
+      <guid isPermaLink="false">INT-20261218-F0288E</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>GLM-5.3 leads open-source models with a 1M context window and strong coding scores, while Kimi K3 dominates human voting on the LMArena leaderboard.
+
+Key takeaways:
+- GLM-5.3 is the top all-rounder with a 1M context window and 66.9 DeepSWE coding score.
+- Kimi K3 leads human voting on LMArena at 1487 points.
+- Xiaomi MiMo-V2.6-Pro holds the highest open-weights index score at 46.</description>
+    </item>
+    <item>
+      <title>NVIDIA Red Team Finds LangChain Prompt Injection Flaws</title>
+      <link>https://developer.nvidia.com/blog/securing-llm-systems-against-prompt-injection</link>
+      <guid isPermaLink="false">INT-20261218-B9CB7A</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>NVIDIA AI Red Team identified three LangChain plugin vulnerabilities enabling remote code execution, SSRF, and SQL injection via prompt injection. The team recommends immediate updates to the latest library version which
+
+Key takeaways:
+- Three specific LangChain plugins were vulnerable to prompt injection attacks.
+- Exploits included remote code execution, server-side request forgery, and SQL injection.
+- The latest LangChain version removed these affected chains from the core library.</description>
+    </item>
+    <item>
+      <title>IBM Watsonx.ai Guides Adversarial Prompting for LLM Security</title>
+      <link>https://developer.ibm.com/tutorials/awb-adversarial-prompting-security-llms</link>
+      <guid isPermaLink="false">INT-20261218-A3DFA6</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>IBM released resources on September 23, 2026, detailing how adversarial prompting and red teaming expose vulnerabilities in large language models.
+
+Key takeaways:
+- Adversarial prompting reveals hidden LLM vulnerabilities
+- Prompt injection and jailbreaking are key testing methods
+- IBM watsonx.ai provides the security framework</description>
+    </item>
+    <item>
+      <title>Open-Source LLMs: Complete List of Open-Weight Models</title>
+      <link>https://llmmodels.org/open-source</link>
+      <guid isPermaLink="false">INT-20261218-853FAA</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>A new resource catalogs over 1,900 open-source and open-weight large language models including Llama, Qwen, DeepSeek, Mistral, Gemma, and GPT-OSS.
+
+Key takeaways:
+- Over 1,900 open-source and open-weight LLMs are cataloged.
+- Key models like Llama, Qwen, DeepSeek, Mistral, Gemma, and GPT-OSS are included.
+- The database provides parameters, licenses, and download links for each model.</description>
+    </item>
+    <item>
+      <title>Eightfold AI Unveils Workforce Intelligence Platform</title>
+      <link>https://siliconangle.com/2026/12/16/eightfold-ai-launches-workforce-intelligence-that-puts-enterprise-skill-and-talent-knowledge-to-work</link>
+      <guid isPermaLink="false">INT-20261217-0D5B36</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Eightfold AI launched Workforce Intelligence to manage talent by skills rather than job titles, integrating HR data with AI agents for hybrid workforce productivity.
+
+Key takeaways:
+- Workforce management is shifting from job titles to skill-based organization
+- AI agents are designed to work alongside employees rather than replace them
+- Holistic data integration bridges gaps between HR systems and future talent needs</description>
+    </item>
+    <item>
+      <title>Simon Willison's LLM CLI: Reproducible Prompting at Shell Level</title>
+      <link>https://theainuggets.com/simon-willison-llm-cli-new-release</link>
+      <guid isPermaLink="false">INT-20261216-EBC8C9</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>Simon Willison released a new open-source command-line tool that routes prompts to major providers and local runtimes while storing interactions in a local database for auditing.
+
+Key takeaways:
+- Prompts and outputs are logged locally for diffing, reviewing, and rolling back changes.
+- Users can pipe files and commands into models to build CI jobs and cron tasks.
+- Plugins allow switching between cloud APIs and local runtimes for privacy control.</description>
+    </item>
+    <item>
+      <title>MCP Security Guide 2026: Securing AI Agent Tool Access</title>
+      <link>https://www.explainx.ai/blog/mcp-security-guide-2026</link>
+      <guid isPermaLink="false">INT-20261216-EAA7D2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>A new CISA advisory and research highlight critical vulnerabilities in Model Context Protocol servers, including command injection and credential theft. The guide outlines unique attack vectors where AI agents process to
+
+Key takeaways:
+- Command injection vulnerabilities exist in a significant fraction of public MCP servers.
+- AI agents cannot detect injected instructions in tool results unless specifically designed to do so.
+- Compromising one MCP server can lead to credential theft across multiple connected services.</description>
+    </item>
+    <item>
+      <title>MCP Security Guide 2026: Threats and Defenses</title>
+      <link>https://www.practical-devsecops.com/mcp-security-guide</link>
+      <guid isPermaLink="false">INT-20261216-B94E32</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>The Model Context Protocol, backed by major tech giants, has become a primary attack surface for AI agents accessing production systems. This guide highlights critical threats like tool poisoning and prompt injection inh
+
+Key takeaways:
+- MCP is now a mainstream protocol backed by major tech companies including OpenAI and Google.
+- Wired-in MCP servers create direct access to production systems and sensitive data for AI agents.
+- Critical threats include tool poisoning, prompt injection, and supply chain vulnerabilities.
+- Defense strategies must address reasoning loops, memory stores, and multi-agent identity.</description>
+    </item>
+    <item>
+      <title>LLM CLI 0.32 Brings Reasoning Traces and Server Tools</title>
+      <link>https://www.oflight.co.jp/en/columns/llm-cli-032-release-guide-2026-08</link>
+      <guid isPermaLink="false">INT-20261216-5EA301</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>Simon Willison's LLM CLI released version 0.32 on August 4, 2026, featuring reasoning traces streamed to stderr and server-side tool execution for OpenAI and Anthropic.
+
+Key takeaways:
+- Reasoning traces are now streamed to stderr instead of stdout
+- Server-side tools like WebSearch and CodeInterpreter are natively supported
+- The SQLite log schema was rebuilt to support full-text search</description>
+    </item>
+    <item>
+      <title>FBI Warns TeamPCP Hackers Exploited Developer Tools for Supply Chain Attacks</title>
+      <link>https://cybersecuritynews.com/fbi-warns-teampcp-hackers-compromise-developer-tools</link>
+      <guid isPermaLink="false">INT-20261216-4E9416</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>The FBI reports that TeamPCP attackers compromised widely used developer and security tools to spread malware across multiple organizations by exploiting trust.
+
+Key takeaways:
+- TeamPCP targeted widely used developer and security tools for compromise
+- Attackers exploited trust in standard tools to spread malware broadly
+- The FBI confirmed a large-scale software supply chain attack occurred</description>
+    </item>
+    <item>
+      <title>2026 LLM Risks: Prompt Injection, Data Leakage, and MCP Abuse</title>
+      <link>https://nhimg.org/articles/llm-security-risks-in-2026-prompt-injection-mcp-and-agent-abuse</link>
+      <guid isPermaLink="false">INT-20261216-0FE663</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>NHI Mgmt Group identifies prompt injection, data leakage, supply-chain attacks, excessive agency, and MCP abuse as the primary 2026 LLM security risks.
+
+Key takeaways:
+- Prompt injection, data leakage, supply-chain attacks, excessive agency, and MCP abuse are the top 2026 LLM risks.
+- Security governance must address input, output, and tool execution as access-control problems.
+- The analysis combines NHI Mgmt Group findings with insights from Akto's blog post.</description>
+    </item>
+    <item>
+      <title>Open-Source LLM Leaderboard 2026: DeepSeek V4.1 Flash Leads</title>
+      <link>https://benchlm.ai/best/open-source</link>
+      <guid isPermaLink="false">INT-20261214-62A061</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>DeepSeek V4.1 Flash 1017 leads the open-weight ranking at 71.2 using BenchAlign v6.0 scores, while the list includes 93 models with varying evidence levels.
+
+Key takeaways:
+- DeepSeek V4.1 Flash 1017 leads open-weight models at 71.2
+- Scores are derived from BenchAlign v6.0 overall lane
+- Ranking excludes license and hardware cost metrics</description>
+    </item>
+    <item>
+      <title>Red Teaming LLMs: New AI Security Testing Strategies</title>
+      <link>https://checkmarx.com/learn/how-to-red-team-your-llms-appsec-testing-strategies-for-prompt-injection-and-beyond</link>
+      <guid isPermaLink="false">INT-20261214-13A192</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Generative AI introduces unique vulnerabilities like prompt injection and jailbreaking that traditional security testing misses. DevOps teams must integrate dynamic AI vulnerability scanning into CI/CD pipelines to detec
+
+Key takeaways:
+- LLMs require dynamic testing rather than traditional static analysis due to probabilistic behavior.
+- Prompt injection can occur indirectly through manipulated external inputs like emails or APIs.
+- Integration with plugins and system actions creates new attack vectors for privilege escalation.</description>
+    </item>
+    <item>
+      <title>Open Source LLM Comparison Table (2026) Overview</title>
+      <link>https://computingforgeeks.com/open-source-llm-comparison</link>
+      <guid isPermaLink="false">INT-20261214-083263</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>A new comparison table covers major open-weight families, detailing benchmarks, licenses, download sizes, and hardware requirements for Ollama or llama.cpp.
+
+Key takeaways:
+- Covers every major open-weight family
+- Details Ollama and llama.cpp requirements
+- Focuses on unified memory and VRAM limits</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra: Multimodal Model with Extended Runtime</title>
+      <link>https://www.msn.com/en-us/news/other/gpt-63-astra-can-hear-and-watch-and-work-for-over-a-day/ar-AA2jqajI?ocid=BingNewsVerp</link>
+      <guid isPermaLink="false">INT-20261213-43F4AD</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>OpenAI released GPT-6.3 Astra, a model capable of processing audio and video inputs while sustaining operation for over a day.
+
+Key takeaways:
+- GPT-6.3 Astra supports direct sound and video processing
+- The model can sustain operations for over one day
+- OpenAI has expanded multimodal capabilities beyond text</description>
+    </item>
+    <item>
+      <title>Top 51 AI and Agent Open-Source Repos Ranked for 2026</title>
+      <link>https://awesome-repositories.com/f/awesome-lists/ai/ai-and-agents</link>
+      <guid isPermaLink="false">INT-20261213-006A5C</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>A curated list of 51 open-source AI and agent repositories on GitHub is ranked by relevance, stars, and activity for the year 2026.
+
+Key takeaways:
+- 51 AI and agent repositories are curated from GitHub
+- Ranking factors include relevance, stars, and activity
+- The list is updated or relevant to the year 2026</description>
+    </item>
+    <item>
+      <title>Open-Source AI Agent Projects Guide by Job Use Case</title>
+      <link>https://flowith.io/blog/10-best-open-source-agent-projects-github-2026</link>
+      <guid isPermaLink="false">INT-20261212-EAA89B</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>A July 2026 guide advises selecting agent frameworks based on specific job functions like browser use or retrieval rather than relying on GitHub star rankings.
+
+Key takeaways:
+- Select agent frameworks based on specific job functions like browser use or retrieval.
+- GitHub stars do not prove maintenance, fit, or production readiness.
+- Verify directory-specific licenses such as Polyform Shield before adoption.</description>
+    </item>
+    <item>
+      <title>Best Open Source AI Agents 2026 GitHub List Revealed</title>
+      <link>https://github.com/GagnDeep/awesome-best-open-source-ai-agents-2026</link>
+      <guid isPermaLink="false">INT-20261212-DFFDD9</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>A curated GitHub list highlights top open source frameworks like Google ADK and coding agents for engineering teams, emphasizing transparency and self-hosting capabilities.
+
+Key takeaways:
+- Google ADK offers a code-first Python toolkit with modular composition and evaluation flows.
+- ADK Go provides a similar approach for Go teams requiring typed services and backend deployment.
+- The list prioritizes tools with public URLs for inspecting orchestration logic and licensing.</description>
+    </item>
+    <item>
+      <title>Crypto entrepreneur unveils $680M Las Vegas racetrack with pool</title>
+      <link>https://timesofindia.indiatimes.com/technology/tech-news/tech-executive-plans-lavish-680-million-racetrack-with-giant-pool-private-club-in-americas-sin-city/articleshow/136660429.cms</link>
+      <guid isPermaLink="false">INT-20261212-50228A</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>A cryptocurrency ATM founder is launching a massive $680 million horse racing project in Las Vegas featuring night races, $90 million in prize money, and a 30-acre surf pool.
+
+Key takeaways:
+- $680 million total project cost
+- $90 million in race prize money
+- 30-acre surf pool feature</description>
+    </item>
+    <item>
+      <title>LLM Red Teaming Shifts Security from Deterministic to Probabilistic</title>
+      <link>https://explore.n1n.ai/blog/practical-guide-llm-red-teaming-security-2026-08-28</link>
+      <guid isPermaLink="false">INT-20261212-17B332</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Traditional binary security checks fail against LLMs due to probabilistic token generation. Teams must now use Attack Success Rate (ASR) metrics and adversarial testing across four system layers.
+
+Key takeaways:
+- Vulnerabilities in LLMs are probabilistic rather than static binary states.
+- Attack Success Rate (ASR) is the standard metric for evaluating LLM security.
+- Red teaming must cover four distinct layers of system architecture.</description>
+    </item>
+    <item>
+      <title>MCP Server Exposed: 492 Unauthenticated Servers Found</title>
+      <link>https://www.practical-devsecops.com/mcp-security-statistics-2026-report</link>
+      <guid isPermaLink="false">INT-20261211-6CEFCE</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Trend Micro identified 492 Model Context Protocol servers exposed to the open internet with zero authentication, while HackerOne reported a 540% surge in prompt-injection reports.
+
+Key takeaways:
+- 492 MCP servers found exposed with zero authentication
+- 540% surge in prompt-injection reports logged by HackerOne
+- 47-53% of organizations report AI agent permission exceedance</description>
+    </item>
+    <item>
+      <title>Huawei leads ONE Summit push for Level 4 autonomy in Tokyo</title>
+      <link>https://www.msn.com/en-us/news/other/network-ai-agents-meet-safety-tests-as-one-summit-opens-in-tokyo-huawei-pushes-level-4-autonomy/ar-AA2jhKdr?ocid=BingNewsVerp</link>
+      <guid isPermaLink="false">INT-20261211-5FFD7C</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>The ONE Summit 2026 opened in Tokyo with a joint Huawei and China Mobile initiative to advance Level 4 autonomous networks.
+
+Key takeaways:
+- ONE Summit 2026 opened in Tokyo
+- Huawei and China Mobile are backing the event
+- The focus is on Level 4 autonomous networks</description>
+    </item>
+  </channel>
+</rss>
