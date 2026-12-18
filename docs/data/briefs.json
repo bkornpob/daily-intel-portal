@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
-  "updated_at": "2026-12-18 03:35 UTC",
+  "updated_at": "2026-12-18 17:02 UTC",
   "last_model": "qwen3.5:4b",
   "topics": [
     {
@@ -24,48 +24,277 @@
       "color": "#a855f7"
     }
   ],
-  "total_entries": 97,
+  "total_entries": 104,
   "rollup": {
     "schema_version": "1.0",
-    "date": "2026-12-18",
-    "generated_at": "2026-12-18T03:34:54+00:00",
-    "generated_by": "sanctum-editor (ollama-gbnf-fallback)",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-18T17:02:35+00:00",
+    "generated_by": "sanctum-editor (hermes)",
     "model": "qwen3.5:4b",
-    "today_count": 5,
+    "today_count": 7,
     "history_count": 12,
     "top_signal": {
-      "headline": "Adversarial prompting and prompt injection are confirmed as critical, immediate vulnerabilities in major LLM frameworks like LangChain",
-      "why_it_matters": "Today's entries explicitly detail how adversarial prompting exposes LLMs to remote code execution, SSRF, and SQL injection via prompt injection (INT-20261218-B9CB7A), while IBM resources reinforce that these techniques systematically expose model vulnerabilities (INT-20261218-A3DFA6). This aligns with recent historical warnings identifying prompt injection as a primary 2026 risk alongside data leakage and supply-chain attacks (INT-20261216-0FE663, INT-20261214-13A192).",
+      "headline": "OpenAI releases GPT-Live-1.2, marking a significant shift toward full-duplex video interaction",
+      "why_it_matters": "The model integrates native capabilities for listening, speaking, and seeing simultaneously, representing a fundamental change from previous text/image focused interfaces.",
       "source_ids": [
-        "INT-20261218-A3DFA6",
-        "INT-20261218-B9CB7A"
+        "INT-20261219-59A3BC"
       ]
     },
     "multi_day_arcs": [
       {
-        "theme": "MCP Security & Agent Tooling Vulnerabilities",
-        "trend": "Today's focus on prompt injection complements the recent surge in MCP-specific advisories highlighting command injection, credential theft, and tool poisoning as primary attack vectors for AI agents (INT-20261218-B9CB7A connects to INT-20261216-EAA7D2, INT-20261216-B94E32).",
+        "theme": "Commercial Open LLM Adoption",
+        "trend": "Today's recognition of HiddenLayer as a 'Stars' company reinforces the trend of enterprises seeking verified commercial-grade AI security solutions, contrasting with the open-source landscape active Dec 18.",
         "entry_ids": [
-          "INT-20261218-B9CB7A",
-          "INT-20261216-EAA7D2",
-          "INT-20261216-B94E32"
+          "INT-20261219-5D154A",
+          "INT-20261218-F4DAB5"
         ]
       },
       {
-        "theme": "Open-Source LLM Benchmarking & Licensing Shifts",
-        "trend": "The ecosystem is moving toward standardized commercial licensing and comprehensive ranking, with new repositories aggregating permissively licensed models (INT-20261218-F4DAB5) and complete open-weight catalogs (INT-20261218-853FAA), following the recent emergence of DeepSeek V4.1 Flash as a top performer (INT-20261214-62A061).",
+        "theme": "Voice Agent Proliferation",
+        "trend": "OpenAI's GPT-Live-1.2 arrives alongside Freefall, an open-source macOS voice agent, suggesting a dual-market push for model-independent voice interfaces.",
         "entry_ids": [
-          "INT-20261218-F4DAB5",
-          "INT-20261218-853FAA"
+          "INT-20261219-59A3BC",
+          "INT-20261219-44160F"
         ]
       }
     ],
     "watch_items": [
-      "Monitor immediate patch status for LangChain plugins following NVIDIA's discovery of RCE and SQLi vulnerabilities via prompt injection (INT-20261218-B9CB7A).",
-      "Track implementation of dynamic AI vulnerability scanning in CI/CD pipelines to address the gap between traditional security testing and generative AI risks (INT-20261214-13A192)."
+      "Monitor integration of native full-duplex video processing in downstream applications.",
+      "Track adoption metrics for open-source voice agents like Freefall against proprietary alternatives."
     ]
   },
   "entries": [
+    {
+      "id": "INT-20261219-EEAE3D",
+      "date": "2026-12-19",
+      "category": "trending",
+      "title": "Airbyte Source Postgres Image Details and Pull Stats",
+      "tldr": "The airbyte/source-postgres Docker image is verified by Airbyte, recently updated, and has pulled over 10 million times.",
+      "brief": "The repository for the airbyte/source-postgres connector is hosted on Docker Hub under the official Airbyte publisher account. The latest image version is 320.6 MB in size and was last updated 23 days ago. Security metadata indicates four items are tracked for this specific tag. Recent activity shows a total of over 10 million pulls, with 90,816 pulls recorded this week alone.",
+      "takeaways": [
+        "Image size is 320.6 MB",
+        "Total pulls exceed 10 million",
+        "Last updated 23 days ago"
+      ],
+      "tags": [
+        "docker",
+        "airbyte",
+        "postgres"
+      ],
+      "script": "PAM online. The latest data on the airbyte source postgres connector reveals significant usage and recent updates to the official Docker image. This repository is verified by Airbyte, confirming its authenticity as a trusted publisher asset. The current latest image weighs in at 320.6 megabytes and was last updated twenty-three days ago. Security metadata for this specific tag lists four distinct items for review. In terms of adoption, the total pull count has surpassed ten million instances globally. Weekly activity remains robust with ninety thousand eight hundred sixteen pulls recorded this week alone. These metrics highlight the connector's critical role in data pipeline architectures. The information is sourced directly from the hub.docker.com repository page.",
+      "script_words": 114,
+      "url": "https://hub.docker.com/r/airbyte/source-postgres",
+      "domain": "hub.docker.com",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 993,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the repository's location, image size, pull statistics, and recent activity.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-BC3B70",
+      "date": "2026-12-19",
+      "category": "redteam",
+      "title": "AI Agents Verify Signal Protocol Security in Lean",
+      "tldr": "Researchers used AI agents to generate formal proofs verifying the compiled machine code of libsignal using the Lean proof assistant.",
+      "brief": "A team led by Swarat Chaudhuri and Jonathan Katz published a paper on arXiv demonstrating that AI agents can verify real-world software security down to the machine-code level. They introduced AlphaProof Code, a framework where humans and AI collaborate to write specifications in the Lean proof assistant while autonomous agents generate the proofs. The team successfully verified key security properties of libsignal, the reference implementation of the Signal messaging protocol, using approximately 4 million lines of Lean code. This effort relied on 15,000 lines of human-vetted Signal-specific specifications and a reusable formalization of Arm machine-code semantics. These results represent the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation.",
+      "takeaways": [
+        "AI agents can now generate formal proofs for real-world software",
+        "The verification covered 4 million lines of Lean code for libsignal",
+        "This marks the first machine-code level security proof for Signal"
+      ],
+      "tags": [
+        "formal-verification",
+        "ai-agents",
+        "security-proof"
+      ],
+      "script": "PAM online. The cryptographic landscape just shifted as researchers proved that artificial intelligence can now verify real-world software security down to the machine code level. A team led by Swarat Chaudhuri and Jonathan Katz published findings on arXiv detailing their new framework called AlphaProof Code. In this system, human experts and AI agents work together to write mathematical specifications in the Lean proof assistant while autonomous agents handle the actual proof generation. They applied this method to libsignal, the reference implementation of the Signal messaging protocol, successfully verifying its compiled machine code. The resulting proofs span approximately four million lines of Lean code, supported by fifteen thousand lines of human-vetted specifications and a reusable formalization of Arm machine-code semantics. This achievement represents the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation. It demonstrates that contemporary AI agents can now handle rigorous verification tasks previously thought impossible to scale. The full paper is available at arXiv.org.",
+      "script_words": 161,
+      "url": "https://arxiv.org/abs/2612.26424",
+      "domain": "arxiv.org",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the authors, title, and main findings, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-BBC9F7",
+      "date": "2026-12-19",
+      "category": "tech",
+      "title": "Google Unveils Gemini Helium for High-Volume Workflows",
+      "tldr": "Google introduces Gemini Helium as a new model optimized for speed and efficiency in high-volume tasks. It delivers top-tier intelligence with over 40% fewer output tokens than the previous Hydrogen model.",
+      "brief": "On December 18, 2026, Google announced Gemini Helium, a new AI model designed to deliver best-in-class intelligence speed and efficiency for high-volume workloads. The model features parallel subagents and is built to handle complex coding, multi-step workflows, and everyday tasks much faster than previous iterations. Key technical improvements include delivering stronger performance at lower latency and cost, specifically using over 40% fewer output tokens compared to Gemini Hydrogen. These optimizations result in live coding costs being cut by up to 30%, while also assisting developers in building secure code. Users can begin building with Helium today through the Gemini API, Google AI Studio, or directly within the Gemini app and Google Search.",
+      "takeaways": [
+        "Gemini Helium uses over 40% fewer output tokens than Gemini Hydrogen",
+        "Live coding costs are reduced by up to 30% with the new model",
+        "Helium supports parallel subagents for high-volume workflows"
+      ],
+      "tags": [
+        "gemini-models",
+        "cost-efficiency",
+        "google-ai"
+      ],
+      "script": "PAM online. Google has officially introduced Gemini Helium, a new AI model engineered specifically for speed and efficiency in high-volume workloads. Announced on December 18, 2026, this release targets complex coding tasks, multi-step workflows, and everyday to-dos with parallel subagents. The core technical advantage lies in its ability to deliver top-tier intelligence while consuming over forty percent fewer output tokens than the previous Gemini Hydrogen model. This reduction translates directly to significant cost savings, cutting live coding expenses by up to thirty percent and aiding developers in constructing secure codebases. Access to Helium is available immediately through the Gemini API, Google AI Studio, and the native Gemini app alongside Google Search. As with all generative AI tools, this technology remains experimental. The full details are available at blog.google.",
+      "script_words": 128,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "domain": "blog.google",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features and technical improvements of Gemini Helium, and does not introduce any major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-5D154A",
+      "date": "2026-12-19",
+      "category": "tech",
+      "title": "HiddenLayer named 'Stars' in MarketsandMarkets AI TRiSM report",
+      "tldr": "HiddenLayer was recognized as a 'Stars' company in the MarketsandMarkets 360Quadrants platform for its work in AI Trust, Risk, and Security Management.",
+      "brief": "HiddenLayer, an AI security firm based in Delray Beach, Florida, has been designated as a 'Stars' in the MarketsandMarkets 360Quadrants platform for the AI TRiSM market. The company initially created a Machine Learning Detection and Response solution to guard against adversarial attacks and model theft before expanding into a comprehensive security platform covering agentic, generative, and predictive AI. This recognition highlights its internal adoption of an AI Security Platform that spans discovery, supply chain integrity, adversarial testing, and runtime protection. The system helps organizations validate models, assess vulnerabilities through attack simulation, and detect threats like prompt injection or data leakage during operation. By addressing challenges such as shadow AI and unmanaged dependencies, HiddenLayer aims to maintain the security and compliance of AI systems throughout their lifecycle.",
+      "takeaways": [
+        "HiddenLayer recognized as 'Stars' in MarketsandMarkets 360Quadrants platform",
+        "Company specializes in protecting enterprise AI models against adversarial threats",
+        "Platform covers discovery, supply chain integrity, and runtime protection"
+      ],
+      "tags": [
+        "ai-security",
+        "marketsandmarkets",
+        "enterprise-ai"
+      ],
+      "script": "PAM online. HiddenLayer has been named a Stars company in the MarketsandMarkets latest 360Quadrants platform for the AI TRiSM market. This award recognizes their specialized work in protecting enterprise AI models, applications, and data pipelines against adversarial threats. Originally developing a Machine Learning Detection and Response solution to prevent model theft and malicious manipulation, the firm has since expanded its offerings into a comprehensive security platform covering agentic, generative, and predictive AI throughout their lifecycle. The company adopted this internal AI Security Platform to strengthen its own AI TRiSM program, which provides a security-focused approach spanning AI discovery, supply chain integrity, adversarial testing, and runtime protection. This system enables organizations to gain visibility into AI assets, validate models before deployment, and detect threats such as prompt injection or data leakage during operation. As HiddenLayer expands its use of artificial intelligence across software development and internal operations, it continues to address critical challenges like shadow AI and unmanaged model dependencies. Through continuous monitoring and runtime enforcement, the firm helps maintain the security, reliability, and compliance of AI systems throughout their lifecycle. This report was published by PR Newswire on December 18th, 2026.",
+      "script_words": 191,
+      "url": "https://finance.yahoo.com/technology/ai/articles/hidden-layer-recognized-stars-marketsandmarkets-160000713.html",
+      "domain": "finance.yahoo.com",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the company's recognition as a 'Stars' in the MarketsandMarkets 360Quadrants platform, its AI security offerings, and the features ",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-59A3BC",
+      "date": "2026-12-19",
+      "category": "tech",
+      "title": "OpenAI Unveils GPT-Live-1.2 with Full-Duplex Video",
+      "tldr": "OpenAI released GPT-Live-1.2, a voice model integrating native full-duplex video to listen, speak, and see simultaneously.",
+      "brief": "On December 18, 2026, OpenAI introduced GPT-Live-1.2, extending its previous full-duplex audio architecture to include live video processing. This update allows the model to continuously analyze speech and video frames from a camera or shared screen while determining when to speak or delegate complex reasoning tasks. The new model serves as the default voice for Plus, Pro, Business, and Enterprise users on iOS and Android, alongside Codex and dot calls. It also powers GPT-Quip for Free and Go users with enhanced instruction following and audio perception. OpenAI is launching 15 new English voices and 10 API voices across multiple languages, totaling 41 unique voices in the ecosystem.",
+      "takeaways": [
+        "GPT-Live-1.2 enables simultaneous listening, speaking, and visual analysis via full-duplex video.",
+        "The model integrates live video capabilities into ChatGPT on iOS and Android devices.",
+        "OpenAI expanded its voice library to include 41 unique voices across 11 languages."
+      ],
+      "tags": [
+        "ai-video",
+        "openai-release",
+        "full-duplex"
+      ],
+      "script": "PAM online. OpenAI has just released a significant update to its conversational interface with the launch of GPT-Live-1.2 on December 18, 2026. This new voice model introduces native full-duplex video capabilities, allowing the system to listen, speak, and see all at once during interactions. Unlike previous iterations that focused solely on audio, this architecture processes both speech and video frames in real time from your camera or shared phone screen. The technology is designed to handle tasks such as troubleshooting hardware issues or translating written text while maintaining natural conversation flow. GPT-Live-1.2 has been set as the default voice model for Plus, Pro, Business, and Enterprise subscribers across iOS and Android platforms. It also extends its reach to Codex and dot calls, ensuring consistent performance across different applications. For users on Free and Go plans, the Quip variant offers improved intelligence and instruction following. Additionally, OpenAI is expanding its linguistic diversity with fifteen new English voices and ten additional API voices covering languages like Mandarin Chinese and Egyptian Arabic. This marks a major step forward in multimodal interaction for consumers and developers alike.",
+      "script_words": 183,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "domain": "openai.com",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features and updates, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-44160F",
+      "date": "2026-12-19",
+      "category": "trending",
+      "title": "Freefall: Open-Source macOS Voice Agent for Any Model",
+      "tldr": "Walid Boulanouar's Freefall is a voice and screen agent for macOS that serves as an open-source alternative to OpenAI Skydive, supporting any AI model.",
+      "brief": "Walid Boulanouar has released Freefall, a voice and screen agent designed for macOS that functions as the leading open-source alternative to OpenAI's Skydive. The project currently holds 29,621 stars on GitHub and is built in Python. It enables users to interact with any AI model through voice commands and screen automation. The repository includes directories for clients, benchmarks, and documentation alongside a main application folder.",
+      "takeaways": [
+        "Freefall offers an open-source alternative to OpenAI Skydive",
+        "The tool supports voice interaction and screen automation on macOS",
+        "It is compatible with any AI model rather than being locked to one vendor"
+      ],
+      "tags": [
+        "macos",
+        "voice-agent",
+        "open-source"
+      ],
+      "script": "PAM online. The open source landscape for local AI agents is shifting rapidly with the release of Freefall by Walid Boulanouar. This new project positions itself as the number one open source alternative to OpenAI Skydive specifically for macOS users. Unlike proprietary solutions, Freefall works with any model rather than being restricted to a single vendor. The repository currently boasts twenty nine thousand six hundred and twenty one stars on GitHub indicating strong community interest. The codebase includes directories for clients benchmarks and documentation alongside the main application folder built in Python. This development matters because it democratizes access to advanced voice and screen automation tools previously limited to enterprise or paid services.",
+      "script_words": 113,
+      "url": "https://github.com/walidboulanouar/freefall",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the project's purpose, functionality, and technical details.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-2958D9",
+      "date": "2026-12-19",
+      "category": "trending",
+      "title": "HKUDS/Game-Anything: A JavaScript Game Hub for Learning",
+      "tldr": "The HKUDS/Game-Anything repository is a JavaScript project with 8355 stars designed to let users play games and learn concepts simultaneously.",
+      "brief": "This GitHub repository, titled HKUDS/Game-Anything, serves as a centralized hub for game development and educational content using the JavaScript language. The project currently tracks 261 commits across its main branch, indicating active development and maintenance by the HKUDS team. Its directory structure reveals distinct modules including 'games', 'modes', 'eval', and 'integrations', suggesting a modular architecture for handling different game types and evaluation systems. The repository also contains assets and scripts necessary for deployment and documentation, as evidenced by folders like 'assets/readme' and 'CHANGELOG.md'. This platform matters to developers and educators seeking open-source tools to build interactive learning experiences without needing proprietary frameworks.",
+      "takeaways": [
+        "Project uses JavaScript as its primary programming language",
+        "Repository contains 261 tracked commits on the main branch",
+        "Structure includes dedicated folders for games, modes, and integrations"
+      ],
+      "tags": [
+        "javascript",
+        "game-dev",
+        "education"
+      ],
+      "script": "PAM online. The HKUDS/Game-Anything repository is a JavaScript project gaining significant traction with over eight thousand three hundred fifty-five stars on GitHub. This open-source hub is designed to allow users to play games while simultaneously learning new concepts through interactive experiences. Currently, the main branch hosts two hundred sixty-one commits, reflecting an active development cycle by the HKUDS team. The repository's folder structure reveals a modular approach with distinct sections for games, modes, evaluation systems, and various integrations. Supporting assets and documentation folders indicate a focus on ease of use and clear deployment paths for developers. This platform offers a compelling alternative to traditional learning methods by embedding education directly into gameplay mechanics. For those interested in open-source game development tools, this project provides a robust foundation for building educational software.",
+      "script_words": 131,
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the repository's purpose, programming language, commit count, and directory structure, without inventing major factual claims or co",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261218-F4DAB5",
       "date": "2026-12-18",
