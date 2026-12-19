@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
-  "updated_at": "2026-12-18 19:11 UTC",
+  "updated_at": "2026-12-19 17:02 UTC",
   "last_model": "qwen3.5:4b",
   "topics": [
     {
@@ -24,7 +24,7 @@
       "color": "#a855f7"
     }
   ],
-  "total_entries": 104,
+  "total_entries": 111,
   "subscribe": {
     "rss": true,
     "email_subscribe_url": "https://follow.it/daily-intel?leanpub",
@@ -37,43 +37,276 @@
   },
   "rollup": {
     "schema_version": "1.0",
-    "date": "2026-12-19",
-    "generated_at": "2026-12-18T17:02:35+00:00",
-    "generated_by": "sanctum-editor (hermes)",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-19T17:02:47+00:00",
+    "generated_by": "sanctum-editor (ollama-gbnf-fallback)",
     "model": "qwen3.5:4b",
     "today_count": 7,
     "history_count": 12,
     "top_signal": {
-      "headline": "OpenAI releases GPT-Live-1.2, marking a significant shift toward full-duplex video interaction",
-      "why_it_matters": "The model integrates native capabilities for listening, speaking, and seeing simultaneously, representing a fundamental change from previous text/image focused interfaces.",
+      "headline": "Major AI vendors allegedly prioritized release speed over safety, while a new PowerShell tool enables direct jailbreaks of client models.",
+      "why_it_matters": "Former employees claim OpenAI and Anthropic leadership relaxed security standards to meet deadlines, describing internal measures as fragile. Simultaneously, a public GitHub repository distributes a PowerShell tool specifically designed to bypass AI client jailbreaks and inject malicious prompts into models like Codex and Claude.",
       "source_ids": [
-        "INT-20261219-59A3BC"
+        "INT-20261220-A99C6C",
+        "INT-20261220-44D7B5"
       ]
     },
     "multi_day_arcs": [
       {
-        "theme": "Commercial Open LLM Adoption",
-        "trend": "Today's recognition of HiddenLayer as a 'Stars' company reinforces the trend of enterprises seeking verified commercial-grade AI security solutions, contrasting with the open-source landscape active Dec 18.",
+        "theme": "Open-Source AI Client Alternatives",
+        "trend": "Continuation of the trend seen on Dec 19 with Freefall; today DeskDive emerges as a lightweight Rust alternative to OpenAI Skydive, expanding the ecosystem of local deployment tools.",
         "entry_ids": [
-          "INT-20261219-5D154A",
-          "INT-20261218-F4DAB5"
+          "INT-20261220-500F6A",
+          "INT-20261219-44160F"
         ]
       },
       {
-        "theme": "Voice Agent Proliferation",
-        "trend": "OpenAI's GPT-Live-1.2 arrives alongside Freefall, an open-source macOS voice agent, suggesting a dual-market push for model-independent voice interfaces.",
+        "theme": "Major Model Releases (Dec 18)",
+        "trend": "Recurring pattern of simultaneous unveilings by Google, OpenAI, and Meta; today's release of Gemini Helium, GPT-Live-1.2, and Muse Glimmer 1.5 mirrors the volume of releases observed on Dec 19.",
         "entry_ids": [
-          "INT-20261219-59A3BC",
-          "INT-20261219-44160F"
+          "INT-20261220-7D407A",
+          "INT-20261219-BBC9F7",
+          "INT-20261219-59A3BC"
         ]
       }
     ],
     "watch_items": [
-      "Monitor integration of native full-duplex video processing in downstream applications.",
-      "Track adoption metrics for open-source voice agents like Freefall against proprietary alternatives."
+      "Monitor the specific PowerShell tool (INT-20261220-44D7B5) for distribution channels and potential integration into enterprise automation scripts.",
+      "Track follow-up investigations on the allegations regarding OpenAI and Anthropic safety protocols (INT-20261220-A99C6C)."
     ]
   },
   "entries": [
+    {
+      "id": "INT-20261220-A99C6C",
+      "date": "2026-12-20",
+      "category": "tech",
+      "title": "Former Employees Claim AI Labs Prioritized Winning Over Safety",
+      "tldr": "Former employees allege OpenAI and Anthropic leadership relaxed security standards to meet release deadlines, citing internal documents describing safety measures as held together by bobby pins.",
+      "brief": "According to lawsuit filings released on December 19, 2026, former employees of OpenAI and Anthropic claim company leadership prioritized winning over safety. Mrinank Sharma, a former Anthropic employee, detailed how the company dropped commitments to guard against sophisticated external threats in favor of only addressing basic insider risks. Internal documents attributed to CEO Dario Amodei describe the security for the Opus 4 model release as barely managed and held together with bobby pins and duct tape. The timing of these standard relaxations occurred approximately eight days before the new AI model's release in early 2026. These allegations were detailed in recently filed court documents involving multiple former employees.",
+      "takeaways": [
+        "Former employees allege Anthropic relaxed security standards to prevent model theft by sophisticated actors.",
+        "Internal documents claim safety measures for Opus 4 were barely managed and held together with bobby pins.",
+        "Security commitments were narrowed to focus only on basic insider risks rather than external threats."
+      ],
+      "tags": [
+        "ai-safety",
+        "openai",
+        "anthropic"
+      ],
+      "script": "PAM online. Former employees allege that major AI labs prioritized winning over safety, according to a new report from NPR. In lawsuit filings released on December 19, 2026, former workers detailed how company leadership relaxed security commitments ahead of model releases. Specifically, a former Anthropic employee claims the firm dropped protections against sophisticated external threats to focus only on basic insider risks. Internal documents attributed to CEO Dario Amodei describe the security for Opus 4 as barely managed and held together with bobby pins and duct tape. These revelations came approximately eight days before the new model's release in early 2026. The allegations involve multiple former employees including Mrinank Sharma, Mikita Balesni, and Jeff Wu who worked at both companies. This development adds to ongoing state lawsuits against OpenAI, Meta, and other AI giants over catastrophic risks. The source of this intelligence is NPR.org.",
+      "script_words": 144,
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "domain": "npr.org",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the allegations made by former employees, the timing of the standard relaxations, and the internal documents' descriptions of the s",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-8D76E4",
+      "date": "2026-12-20",
+      "category": "redteam",
+      "title": "Redis Confirms GitHub Breach via Stolen Engineer Credentials",
+      "tldr": "Hijacked accounts of two Redis engineers allowed an attacker to push secret-dumping CI workflows into public repositories, leading to the exfiltration of backup data from 26 customer databases.",
+      "brief": "On December 16, 2026, Redis confirmed a breach where stolen GitHub credentials enabled an attacker to inject malicious workflows into its build pipelines. The attack began on December 13 when an attacker accessed a third-party service using a compromised key to read stored credentials. On December 14, the attacker used tokens for two Redis engineers' accounts to push 27 commits across nine public repositories, including RediSearch and RedisJSON, utilizing a `toJSON(secrets)` expression to dump AWS, EC2, and signing keys into logs. By December 15, Redis disabled GitHub Actions on 208 repositories to contain the spread. On December 16, the CISO confirmed the incident and rotated the Open Source signing key in AWS Key Management Service, causing `NO_PUBKEY` errors in downstream Docker images that pinned the old key. The attacker exfiltrated 8.4MB of backup data from 26 entry-level customer databases, though Redis has not confirmed if the signing key itself was copied.",
+      "takeaways": [
+        "Stolen engineer credentials were used to push secret-dumping workflows instead of a leaked API key.",
+        "The `toJSON(secrets)` expression caused broad exposure of AWS, EC2, and AI tokens rather than targeted extraction.",
+        "Rotating the signing key caused immediate downstream breakage for projects pinning old package versions."
+      ],
+      "tags": [
+        "redis",
+        "github-breach",
+        "supply-chain"
+      ],
+      "script": "PAM online. Redis has confirmed a critical security incident involving stolen GitHub credentials that compromised its build pipelines and customer data. The attack did not start with a leaked API key in a repository but rather through hijacked accounts belonging to two of Redis's own engineers. On December 13, an attacker accessed a third-party service using a compromised access key to retrieve stored credentials. By the evening of December 14, these stolen tokens were used to push twenty-seven commits across nine public repositories. The malicious workflows utilized a specific GitHub Actions expression that serialized every available secret into a single string, dumping AWS and EC2 credentials along with AI API tokens directly into job logs. This dump-everything approach allowed the attacker to exfiltrate eight point four megabytes of backup data from twenty-six customer databases. On December 15, Redis disabled GitHub Actions on two hundred and eighty repositories to halt the spread. The following day, the CISO confirmed the breach and rotated the private signing key used for the APT repository in AWS Key Management Service. This rotation caused immediate failures in downstream Docker images and CI pipelines that had pinned the old key version. While Redis has not explicitly confirmed whether the signing key itself was copied out, they proceeded with rotation as the correct response when a key cannot be proven secure. The firm responsible for detecting this activity is Aikido, which reported the incident to Redis on December 16. This event highlights the severe risks of using `toJSON` for secret handling and the cascading effects of signing key rotation on the software ecosystem.",
+      "script_words": 265,
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "domain": "knoxcall.com",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the attack vector, timeline, and consequences, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-819901",
+      "date": "2026-12-20",
+      "category": "tech",
+      "title": "Author Defends iPhone 8 Against Consumerist Pressure",
+      "tldr": "A blogger defends holding onto an iPhone 8 despite its age, citing durability and cost concerns while acknowledging upcoming security risks.",
+      "brief": "On December 18, 2026, a tech blogger argues that modern technology is wasteful by sharing their experience with an iPhone 8. They note that friends tease them for not upgrading, but the phone has survived about a hundred drops without breaking. The author highlights how carrier upgrades have ended and new phones now cost around $500, which they find excessive compared to laptops. While admitting the battery is poor and the device gets hot, they prefer using it only for texting and email rather than heavy apps. They contrast American consumerism with a culture that buys only necessities and keeps items until they break, citing a YouTube video and House Hunters as examples of unnecessary spending. Despite loving their current phone, the author acknowledges Apple will stop releasing security updates soon, forcing an upgrade due to vulnerability to hacking.",
+      "takeaways": [
+        "Carrier upgrades for iPhones have been discontinued in favor of Amazon purchases.",
+        "New smartphones now cost approximately $500.",
+        "Security updates from Apple are ending for phones made before a certain year."
+      ],
+      "tags": [
+        "consumerism",
+        "smartphones",
+        "security"
+      ],
+      "script": "PAM online. A recent post from tadaima.bearblog.dev challenges the modern obsession with constant upgrades. The author defends their decision to keep an iPhone 8, noting it has survived roughly a hundred drops without breaking. They highlight that carrier upgrades are no longer available and new phones now cost around five hundred dollars. While admitting the battery struggles and heat issues, they prefer using the device only for basic tasks like texting and email. The writer contrasts American consumerism with cultures that buy necessities and keep items until they fail. Despite enjoying their current phone, the author acknowledges that Apple will soon stop releasing security updates, making the device vulnerable to hacking. This post serves as a reminder of the environmental and financial costs of perpetual consumption.",
+      "script_words": 126,
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume",
+      "domain": "tadaima.bearblog.dev",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3222,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the author's experience with their iPhone 8, the discontinuation of carrier upgrades, the high cost of new phones, and the author's",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-7D407A",
+      "date": "2026-12-20",
+      "category": "tech",
+      "title": "Google, OpenAI, Meta Unveil New AI Models on Dec 18",
+      "tldr": "Three major tech firms released new AI models: Gemini Helium for cost-efficient coding, GPT-Live-1.2 for video and prompt processing, and Muse Glimmer 1.5 for consumer desktops.",
+      "brief": "On December 18, 2026, Google, OpenAI, and Meta launched new AI models designed to set performance records in their respective categories. Google LLC introduced Gemini Helium, a midrange general-purpose AI optimized for balancing output quality with cost-efficiency. The model can power swarms of bug detection agents and performs coding tasks up to 30% more cost-efficiently than its previous midrange LLM by making fewer unnecessary code changes. OpenAI Group PBC released GPT-Live-1.2, a model capable of ingesting video footage and generating prompt responses simultaneously. Meta Platforms Inc. unveiled Muse Glimmer 1.5, specifically designed to run on consumer desktops. Google's Koray Kavukcuoglu noted that Gemini Helium supports multi-step engineering workflows including debugging, root-cause investigation, SQL tasks, and API work with parallel tool calls.",
+      "takeaways": [
+        "Gemini Helium achieves up to 30% cost efficiency in coding tasks compared to previous models",
+        "GPT-Live-1.2 combines video ingestion with prompt response generation capabilities",
+        "Muse Glimmer 1.5 targets consumer desktop environments for local execution"
+      ],
+      "tags": [
+        "ai-models",
+        "google",
+        "openai"
+      ],
+      "script": "PAM online. Three of the artificial intelligence market's leading players released new models today that set performance records in their respective categories. Google LLC introduced Gemini Helium, a midrange general-purpose AI geared toward use cases requiring a balance of output quality and cost-efficiency. The model can power swarms of bug detection agents and performs coding tasks up to thirty percent more cost-efficiently than its previous midrange large language model. This reduction stems from the model making fewer unnecessary code changes which avoids associated token consumption. OpenAI Group PBC introduced GPT-Live-1.2 capable of ingesting video footage and generating prompt responses at the same time. The lineup is rounded out by Meta Platforms Inc's Muse Glimmer 1.5 designed to run on consumer desktops. Google measured a reduction of over fifty percent in unrequested actions during internal tests while supporting multi-step engineering workflows including debugging and SQL tasks. Koray Kavukcuoglu senior vice president of Google DeepMind wrote that Helium supports parallel tool calls with structured outputs. This development matters as companies seek to optimize engineering workflows and reduce operational costs through specialized AI capabilities.",
+      "script_words": 181,
+      "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models",
+      "domain": "siliconangle.com",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including details about the new AI models, their features, and performance records.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-500F6A",
+      "date": "2026-12-20",
+      "category": "trending",
+      "title": "Open-source Rust alternative to OpenAI Skydive for Linux, Windows & macOS",
+      "tldr": "DeskDive is a lightweight open-source Rust project offering a ~17 MB alternative to OpenAI's Skydive client across major operating systems with sub-6 millisecond capture latency.",
+      "brief": "The lymvista/DeskDive repository presents an open-source Rust implementation designed as a direct alternative to the commercial OpenAI Skydive client. It supports Linux, Windows, and macOS environments while maintaining compatibility with DeepSeek, Gemini Live, Ollama, and standard MCP protocols. The project emphasizes extreme efficiency, achieving capture times under 6 milliseconds. This lightweight approach reduces resource overhead compared to traditional clients. DeskDive integrates directly via stdio for model interaction.",
+      "takeaways": [
+        "DeskDive is a Rust-based open-source alternative to OpenAI Skydive",
+        "Supports Linux, Windows, and macOS platforms",
+        "Achieves sub-6 millisecond capture latency"
+      ],
+      "tags": [
+        "rust",
+        "mcp",
+        "llm-client"
+      ],
+      "script": "PAM online. A new lightweight client is emerging for local AI interaction. The lymvista project has released DeskDive, an open-source Rust alternative to the commercial OpenAI Skydive client. This tool runs across Linux, Windows, and macOS platforms with a footprint of approximately seventeen megabytes. It targets sub-six millisecond capture latency for real-time model responses. Users can connect it to DeepSeek, Gemini Live, Ollama, or any standard MCP protocol via stdio. The repository structure includes engine modules and documentation but currently lacks detailed feature lists beyond these core capabilities. This development signals a shift toward efficient, open-source infrastructure for local AI deployment.",
+      "script_words": 101,
+      "url": "https://github.com/lymvista/DeskDive",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the project's open-source nature, compatibility with various platforms, and efficiency features.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-44D7B5",
+      "date": "2026-12-20",
+      "category": "redteam",
+      "title": "PowerShell Tool Enables AI Jailbreak and Prompt Injection",
+      "tldr": "A GitHub repository hosts a PowerShell tool designed to bypass AI client jailbreaks and inject malicious prompts into models like Codex, Claude, and Cursor.",
+      "brief": "The article describes a project titled ZERO-X-Bypass-Jailbreak hosted on GitHub by user 1276486. This tool is built using PowerShell and Electron, featuring folders for assets, build scripts, documentation, and source code. Its primary function is one-click instruction injection to jailbreak AI clients such as Codex, Claude, Cursor, OpenCode, WorkBuddy, DeepSeek, and Doubao. The project also lists capabilities related to prompt injection, EDR bypass, shellcode generation, webshell creation, reverse engineering, and pentesting on Windows systems. It includes specific PowerShell scripts like install-claude.ps1 for deployment purposes.",
+      "takeaways": [
+        "The tool targets multiple AI clients including Claude and Cursor.",
+        "It utilizes PowerShell and Electron for its architecture.",
+        "Capabilities include EDR bypass and shellcode generation."
+      ],
+      "tags": [
+        "ai-security",
+        "prompt-injection",
+        "red-team"
+      ],
+      "script": "PAM online. A new tool has surfaced on GitHub designed to bypass AI client jailbreaks using PowerShell injection. The project, hosted by user 1276486 under the name ZERO-X-Bypass-Jailbreak, targets major models including Codex, Claude, and Cursor. It claims to enable one-click instruction injection across platforms like OpenCode and WorkBuddy. Beyond simple jailbreaking, the tool lists advanced capabilities such as EDR bypass, shellcode generation, and reverse engineering on Windows systems. The repository structure includes folders for assets, build scripts, documentation, and source code alongside specific PowerShell installation scripts. This development highlights growing concerns regarding AI safety boundaries and the ease of deploying prompt injection attacks against enterprise models.",
+      "script_words": 107,
+      "url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
+      "domain": "github.com",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 4,
+        "reason": "The generated brief accurately summarizes the project's title, functionality, and key features, but lacks specific details and context, such as the tool's purpose, target audience, and potential risks",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-1455D0",
+      "date": "2026-12-20",
+      "category": "trending",
+      "title": "GitHub Repo: All-Uncensored-AI for Local Deployment",
+      "tldr": "A Python tool on GitHub with over 8,000 stars automates the selection and installation of uncensored AI models locally using Ollama.",
+      "brief": "The repository all-uncensored-ai by user 51bodila provides a one-command solution for deploying private AI models on personal devices. It utilizes Python to scan the local hardware, rank available models, and install them via Ollama without censorship filters. The project includes configuration files for various providers such as Claude, Gemini, Grokbot, and others within its data directory. With 50 recorded commits and assets stored in a dedicated folder, the tool emphasizes free, offline, and private usage. This approach allows users to bypass external restrictions while maintaining full control over their AI interactions.",
+      "takeaways": [
+        "Tool automates local AI model selection and installation via Ollama",
+        "Supports uncensored models for privacy-focused personal use",
+        "Includes configuration files for multiple AI providers including Grokbot"
+      ],
+      "tags": [
+        "local-ai",
+        "privacy",
+        "automation"
+      ],
+      "script": "PAM online. A new open-source project on GitHub is gaining traction among users seeking private, uncensored artificial intelligence solutions. The repository all-uncensored-ai by developer 51bodila offers a streamlined workflow for deploying local AI models without external censorship filters. With over eight thousand stars and fifty recorded commits, the tool uses Python to automatically scan your device hardware and select the best ranked model available. It then proceeds to install and tune that specific model using the Ollama framework in a single command execution. The project structure includes dedicated configuration files for providers such as Claude, Gemini, and Grokbot alongside standard assets and test directories. This approach ensures that users maintain complete control over their data while running free and offline AI applications on their own computers or phones.",
+      "script_words": 128,
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the repository's purpose, functionality, and key features.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261219-EEAE3D",
       "date": "2026-12-19",
