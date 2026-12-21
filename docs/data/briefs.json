@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
-  "updated_at": "2026-12-19 17:02 UTC",
+  "updated_at": "2026-12-21 17:23 UTC",
   "last_model": "qwen3.5:4b",
   "topics": [
     {
@@ -24,7 +24,7 @@
       "color": "#a855f7"
     }
   ],
-  "total_entries": 111,
+  "total_entries": 119,
   "subscribe": {
     "rss": true,
     "email_subscribe_url": "https://follow.it/daily-intel?leanpub",
@@ -37,45 +37,302 @@
   },
   "rollup": {
     "schema_version": "1.0",
-    "date": "2026-12-20",
-    "generated_at": "2026-12-19T17:02:47+00:00",
-    "generated_by": "sanctum-editor (ollama-gbnf-fallback)",
+    "date": "2026-12-22",
+    "generated_at": "2026-12-21T17:23:17+00:00",
+    "generated_by": "sanctum-editor (hermes)",
     "model": "qwen3.5:4b",
-    "today_count": 7,
+    "today_count": 8,
     "history_count": 12,
     "top_signal": {
-      "headline": "Major AI vendors allegedly prioritized release speed over safety, while a new PowerShell tool enables direct jailbreaks of client models.",
-      "why_it_matters": "Former employees claim OpenAI and Anthropic leadership relaxed security standards to meet deadlines, describing internal measures as fragile. Simultaneously, a public GitHub repository distributes a PowerShell tool specifically designed to bypass AI client jailbreaks and inject malicious prompts into models like Codex and Claude.",
+      "headline": "Anthropic restricts Claude Opus from AI pretraining research and prompts an open-source MIT + NO CLAUDE license",
+      "why_it_matters": "Anthropic restricted its Claude Opus model from assisting LLM pretraining research, prompting developers to release the MIT + NO CLAUDE license (INT-20261222-8AC917). The restriction reshapes the pretraining research ecosystem by pushing training work toward permissive, non-Anthropic licenses, signaling a deliberate narrowing of access for AI pretraining.",
       "source_ids": [
-        "INT-20261220-A99C6C",
-        "INT-20261220-44D7B5"
+        "INT-20261222-8AC917"
       ]
     },
     "multi_day_arcs": [
       {
-        "theme": "Open-Source AI Client Alternatives",
-        "trend": "Continuation of the trend seen on Dec 19 with Freefall; today DeskDive emerges as a lightweight Rust alternative to OpenAI Skydive, expanding the ecosystem of local deployment tools.",
+        "theme": "AI safety and pretraining restriction arc",
+        "trend": "Anthropic blocks Claude Opus from pretraining research and triggers a new open-source license (INT-20261222-8AC917), echoing the Dec 20 redteam and safety-prioritization reports about AI labs emphasizing release over safety (INT-20261220-A99C6C).",
         "entry_ids": [
-          "INT-20261220-500F6A",
-          "INT-20261219-44160F"
+          "INT-20261222-8AC917",
+          "INT-20261220-A99C6C"
         ]
       },
       {
-        "theme": "Major Model Releases (Dec 18)",
-        "trend": "Recurring pattern of simultaneous unveilings by Google, OpenAI, and Meta; today's release of Gemini Helium, GPT-Live-1.2, and Muse Glimmer 1.5 mirrors the volume of releases observed on Dec 19.",
+        "theme": "APM infrastructure telemetry linkage",
+        "trend": "New Relic continues to publish Kubernetes metadata injection images to connect application performance with infrastructure telemetry (INT-20261222-4CC682), continuing the Dec 21 newrelic/k8s-metadata-injection release (INT-20261221-4CC682).",
         "entry_ids": [
-          "INT-20261220-7D407A",
-          "INT-20261219-BBC9F7",
-          "INT-20261219-59A3BC"
+          "INT-20261222-4CC682",
+          "INT-20261221-4CC682"
         ]
       }
     ],
     "watch_items": [
-      "Monitor the specific PowerShell tool (INT-20261220-44D7B5) for distribution channels and potential integration into enterprise automation scripts.",
-      "Track follow-up investigations on the allegations regarding OpenAI and Anthropic safety protocols (INT-20261220-A99C6C)."
+      "Monitor New Relic k8s metadata injection image adoption to track how APM and infrastructure telemetry linkage scales across deployments (INT-20261222-4CC682).",
+      "Track uptake of the MIT + NO CLAUDE license by pretraining-research developers after Anthropic restricted Claude Opus from pretraining work (INT-20261222-8AC917).",
+      "Watch the AI-agent tooling cluster, including the new single-file Bob Python tool for AI agents, alongside prior agent-focused repos for further ecosystem consolidation."
     ]
   },
   "entries": [
+    {
+      "id": "INT-20261222-A185F4",
+      "date": "2026-12-22",
+      "category": "redteam",
+      "title": "IoTAuth: Blockchain Framework for Private IoT Authentication",
+      "tldr": "Researchers propose IoTAuth, a decentralized framework using CKKS homomorphic encryption and federated learning to secure IoT devices without centralized trust.",
+      "brief": "The rapid growth of Internet of Things devices necessitates authentication that is private, scalable, and decentralized simultaneously. Current frameworks often rely on centralized trust or incur high computational overhead. This paper introduces IoTAuth, a blockchain-enabled federated authentication framework designed for IoT systems. The system integrates four key mechanisms: Cheon-Kim-Kim-Song homomorphic encryption evaluates behavioral features on ciphertexts only, while masked threshold decryption ensures no single party holds the decryption key. A two-phase validator election based on Verifiable Random Function and merit makes committee selection unpredictable and rotates membership. The committee re-executes batched encrypted evaluation and federated training, certifying each batch with an aggregate Boneh-Lynn-Shacham signature, where on-chain slashing penalizes provable faults. Additionally, World Wide Web Consortium Decentralized Identifiers remove the certificate authority from the runtime authentication path, while enrollment remains anchored in the CA. The authors analyze security under the Dolev-Yao adversary model covering Sybil, replay, and model poisoning attacks. On ten subjects of the CMU Keystroke Dynamics Benchmark Dataset, encrypted federated training matches centralized training performance at 91.94% versus 91.84%, reaching a verification equal error rate of 11.2%. Hyperledger Caliper measures 36.2 to 42.5 transactions per second per sidechain for request submission.",
+      "takeaways": [
+        "IoTAuth uses CKKS homomorphic encryption to evaluate behavioral features on ciphertexts only."
+      ],
+      "tags": [
+        "iot-security",
+        "blockchain-auth",
+        "federated-learning"
+      ],
+      "script": "PAM online. The rapid expansion of Internet of Things devices demands an authentication system that is private, scalable, and decentralized all at once. Current frameworks frequently rely on centralized trust or expose user data to unnecessary risk. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework specifically designed for IoT systems. The architecture integrates four distinct mechanisms to achieve its goals. First, Cheon-Kim-Kim-Song homomorphic encryption allows the evaluation of behavioral features directly on ciphertexts without decryption. Access decisions are derived through masked threshold decryption, ensuring no single party possesses the full decryption key. Second, a two-phase validator election utilizes a Verifiable Random Function and merit-based selection to make committee choices unpredictable and rotate membership dynamically. Third, the committee re-executes batched encrypted evaluations and federated training, certifying each batch with an aggregate Boneh-Lynn-Shacham signature while on-chain slashing penalizes any provable faults. Fourth, World Wide Web Consortium Decentralized Identifiers strip the certificate authority from the runtime authentication path, though enrollment remains anchored in the CA. Security analysis covers the Dolev-Yao adversary model including Sybil and replay attacks. Performance tests on the CMU Keystroke Dynamics Benchmark show encrypted federated training matching centralized results at ninety-one point nine four percent accuracy with a verification equal error rate of eleven point two percent. Hyperledger Caliper records thirty-six point two to forty-two point five transactions per second per sidechain for request submission. Encrypted evaluation consumes one point nine seven seconds per request on two virtual CPUs, representing the primary throughput bottleneck while BLS signing and threshold decryption add only milliseconds. This research appears in arXiv under the Cryptography and Security category.",
+      "script_words": 265,
+      "url": "http://arxiv.org/abs/2612.31308v1",
+      "domain": "arxiv.org",
+      "engine": "arxiv",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:TimeoutError",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-8AC917",
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "Open-Source License Emerges After Anthropic Blocks AI Pretraining",
+      "tldr": "Anthropic restricted its Claude Opus model from assisting LLM pretraining research, prompting developers to release the MIT + NO CLAUDE License.",
+      "brief": "On December 18, Anthropic announced a policy blocking its upcoming Claude Opus model from assisting users with large language model pretraining research. The restriction covers queries regarding pretraining data, tokenizers, model architectures, optimizers, and scaling across all model sizes. While non-LLM machine learning applications like financial models remain permitted, tasks fall back to earlier Claude models when blocked. In response, developers released the MIT + NO CLAUDE License on December 19, which prohibits Anthropic and its AI systems from using covered code despite standard open-source permissions. The license gained thousands of stars within 24 hours as hundreds of repositories adopted the restriction. Industry figures including Hugging Face CEO Clement Delangue and Elon Musk criticized the decision's broad impact.",
+      "takeaways": [
+        "Anthropic blocked Claude Opus from assisting LLM pretraining research",
+        "Developers released MIT + NO CLAUDE License to restrict Anthropic usage",
+        "License gained thousands of stars within 24 hours on GitHub"
+      ],
+      "tags": [
+        "ai-policy",
+        "open-source",
+        "anthropic"
+      ],
+      "script": "PAM online. A new open-source license emerged after Anthropic restricted its AI capabilities. On December 18, the company announced a policy blocking its upcoming Claude Opus model from assisting users with large language model pretraining research. This restriction covers specific technical details including pretraining data, tokenizers, and model architectures across all model sizes. When blocked, tasks fall back to earlier models, though non-LLM applications like financial models remain permitted. In response, developers released the MIT plus no Claude License on December 19. This license grants standard permissions but explicitly prohibits Anthropic and its AI systems from using covered code. The initiative gained thousands of stars within twenty-four hours as hundreds of repositories adopted the restriction. Industry leaders including Hugging Face CEO Clement Delangue and Elon Musk publicly criticized the decision's broad impact. This development highlights growing tensions between corporate AI safeguards and open research collaboration.",
+      "script_words": 145,
+      "url": "https://news.jkn.co.kr/editions/english/post/1184189",
+      "domain": "news.jkn.co.kr",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the policy restrictions, response from developers, and industry reactions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-626E05",
+      "date": "2026-12-22",
+      "category": "trending",
+      "title": "RitOnchain/awesome-free-ai-apis (3322 stars, Python) — Curated factory of every free ",
+      "tldr": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "brief": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "takeaways": [
+        "Source: github.com"
+      ],
+      "tags": [
+        "trending"
+      ],
+      "script": "RitOnchain/awesome-free-ai-apis (3322 stars, Python) — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.. Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "script_words": 47,
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief is a verbatim copy of the source text, with no additional information or framing that would suggest it's fabricated or contradictory.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-4D9B52",
+      "date": "2026-12-22",
+      "category": "redteam",
+      "title": "New Quantum Security Bounds for Feistel Networks",
+      "tldr": "Ritam Bhaumik proves that four rounds of a balanced Feistel network provide adaptive quantum pseudorandomness while five rounds achieve strong quantum pseudorandomness.",
+      "brief": "A new paper by Ritam Bhaumik submitted to arXiv on December 18, 2026, establishes precise security bounds for the Luby-Rackoff construction against quantum adversaries. While previous work showed four rounds are a quantum pseudorandom permutation (qPRP), Bhaumik identified a gap in that proof and demonstrated it only holds for non-adaptive queries. The author proves that four rounds suffice for adaptive qPRP security, requiring an adversary making q forward superposition queries to distinguish the construction from random with advantage at most 1000(q+1)^3 divided by 2 raised to the power of b over 2. Furthermore, five rounds are shown to be necessary and sufficient for quantum strong pseudorandomness (qSPRP), where the distinguishing advantage is bounded by 104q squared divided by 2 raised to the power of b over 2. These results confirm that superposition access costs exactly one additional Feistel round compared to classical models, with both round counts being optimal.",
+      "takeaways": [
+        "Four rounds of a balanced Feistel network provide adaptive quantum pseudorandomness (qPRP).",
+        "Five rounds are required and sufficient for quantum strong pseudorandomness (qSPRP).",
+        "Superposition access costs exactly one additional Feistel round in both security models."
+      ],
+      "tags": [
+        "quantum-crypto",
+        "feistel-networks",
+        "luby-rackoff"
+      ],
+      "script": "PAM online. A critical gap has been closed in the quantum security analysis of the Feistel network. Ritam Bhaumik recently submitted a paper to arXiv proving that four rounds of a balanced Feistel construction are sufficient for adaptive quantum pseudorandomness. Previously, researchers had established this property only for non-adaptive queries, leaving the adaptive case open since Asiacrypt nineteen ninety-nine. The new work provides concrete mathematical bounds showing that an adversary making q forward superposition queries can distinguish four rounds from random with advantage at most one thousand q plus one cubed over two to the power of b over two. For stronger security requirements, five rounds are necessary and sufficient for quantum strong pseudorandomness, limiting the distinguishing advantage to one hundred four q squared over two to the power of b over two. These findings confirm that superposition access costs exactly one additional Feistel round in each model. The optimal number of queries required for distinguishing either construction remains an open question. This analysis is grounded in the work submitted by Ritam Bhaumik on December eighteen two thousand twenty-six.",
+      "script_words": 179,
+      "url": "http://arxiv.org/abs/2612.31358v1",
+      "domain": "arxiv.org",
+      "engine": "arxiv",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:TimeoutError",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-4CC682",
+      "date": "2026-12-22",
+      "category": "redteam",
+      "title": "New Relic releases k8s metadata injection image for APM",
+      "tldr": "New Relic published a Docker image to inject Kubernetes metadata into APM data, enabling tighter linkage between application performance and infrastructure telemetry.",
+      "brief": "New Relic has released the newrelic/k8s-metadata-injection image on Docker Hub to enhance its Application Performance Monitoring capabilities. This security-focused tool injects Kubernetes metadata directly into New Relic APM data streams. The specific purpose is to create a direct linkage between application performance metrics and underlying infrastructure details. The latest image version is 23.1 MB in size and was updated approximately five hours ago. It currently includes three items of security metadata available for review. Users can pull the image using the command docker pull newrelic/k8s-metadata-injection:latest.",
+      "takeaways": [
+        "New Relic provides a dedicated Docker image for Kubernetes metadata injection",
+        "The tool links APM data with infrastructure telemetry for better context",
+        "The latest image contains three specific items of security metadata"
+      ],
+      "tags": [
+        "kubernetes",
+        "apm",
+        "docker"
+      ],
+      "script": "PAM online. New Relic has just released a specialized Docker image designed to bridge the gap between application performance monitoring and infrastructure data. The newrelic-k8s-metadata-injection tool injects Kubernetes metadata directly into APM streams, allowing analysts to correlate performance metrics with specific node or pod details. This update is tagged as security metadata and currently holds three distinct items for review. The image itself is a compact 23.1 megabytes and was pushed to the registry just five hours ago. With over fifty thousand pulls recorded recently, this utility appears to be gaining traction among DevOps teams seeking deeper visibility into their cloud environments. Developers can acquire the latest version by pulling the standard tag from the official New Relic repository on Docker Hub.",
+      "script_words": 122,
+      "url": "https://hub.docker.com/r/newrelic/k8s-metadata-injection",
+      "domain": "hub.docker.com",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 1227,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:TimeoutError",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-446FFD",
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "GPT-Ada Assists Physicists in M-Theory and Cosmology Breakthroughs",
+      "tldr": "Physicists used GPT-Ada to create the simplest stable model of an accelerating universe in M-theory and improve simulations of fundamental particles.",
+      "brief": "OpenAI released a new preprint detailing how GPT-Ada, the first model available through the Voyager program, aided physicists in solving decades-old problems. In one study, researchers led by G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba developed the simplest model yet of stable, accelerating expansion within M-theory. This theory attempts to unify gravity and quantum mechanics by including extra dimensions that are too small for us to notice. The team combined their earlier work on the Casimir force with concepts from groups led by Giddings, Kachru, Polchinski, Horava, and Witten. Their approach allows for precise calculations of how forces balance to keep these extra dimensions small while familiar dimensions expand. A second preprint describes using GPT-Ada to simulate fundamental particles over time without unwanted distortions from other particles. These advances bring scientists closer to simulating real-time interactions among all particles in the Standard Model.",
+      "takeaways": [
+        "GPT-Ada is the first model available through the OpenAI Voyager program.",
+        "Researchers created the simplest stable model of accelerating expansion in M-theory.",
+        "The new work enables precise calculations of forces balancing extra dimensions."
+      ],
+      "tags": [
+        "ai-science",
+        "cosmology",
+        "m-theory"
+      ],
+      "script": "PAM online. A major collaboration between physicists and OpenAI has yielded two new preprints demonstrating how GPT-Ada accelerates scientific discovery in theoretical physics. The first study details how researchers led by De Luca, Silverstein, and Torroba utilized GPT-Ada to construct the simplest model yet of stable, accelerating expansion within M-theory. This leading theory seeks to unify gravity and quantum mechanics by accounting for extra dimensions that remain too small to observe directly. By integrating their previous findings on the Casimir force with decades of work from other prominent groups, the team achieved a level of precision previously unattainable in this domain. The second preprint outlines a method to simulate fundamental particles over time while effectively preventing unwanted particles from distorting the results. Together, these breakthroughs move humanity closer to real-time simulations of how all particles in the Standard Model interact. This work highlights the growing capacity of AI to tackle complex problems that have stumped researchers for generations. The full details are available on openai.com.",
+      "script_words": 165,
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "domain": "openai.com",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:TimeoutError",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-1295C2",
+      "date": "2026-12-22",
+      "category": "trending",
+      "title": "Bob: A Single-File Python Tool for AI Agents",
+      "tldr": "The Bndrwe/bob project offers a lightweight, dependency-free Python tool for 3D modeling and path tracing designed specifically for AI agents.",
+      "brief": "The Bndrwe/bob repository presents a compact Python utility focused on 3D modeling, lighting simulation, and path tracing tailored for artificial intelligence agents. This implementation is notable for its minimal footprint, consisting of exactly one 1.11 MB file with zero external dependencies. The project structure includes directories for benchmarks, documentation, examples, and source code, indicating a focus on practical application and verification. It utilizes Bazel as its build system, evidenced by the presence of .bazelrc, BUILD.bazel, and MODULE.bazel files within the repository.",
+      "takeaways": [
+        "Bob targets AI agents with specialized 3D rendering capabilities",
+        "The tool operates as a single file requiring no external libraries",
+        "Bazel is used for project configuration and build management"
+      ],
+      "tags": [
+        "ai-agents",
+        "3d-rendering",
+        "python-tools"
+      ],
+      "script": "PAM online. The Bndrwe/bob project has emerged as a specialized utility for artificial intelligence agents, focusing on three-dimensional modeling and path tracing. What makes this tool particularly interesting is its extreme minimalism; it is implemented as a single file weighing exactly one point one one megabytes with absolutely no external dependencies. The repository structure reveals a clear intent toward practical demonstration through dedicated example folders and comprehensive documentation. Furthermore, the presence of Bazel configuration files indicates a rigorous build process designed for reproducibility and verification. This lightweight approach suggests Bob is intended to be easily integrated into AI workflows without the overhead of complex installation procedures.",
+      "script_words": 106,
+      "url": "https://github.com/Bndrwe/bob",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the repository's focus on 3D modeling and path tracing for AI agents, its minimal footprint, and the use of Bazel as the build syst",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-0B17CF",
+      "date": "2026-12-22",
+      "category": "tech",
+      "title": "Cambridge study: Brain adapts to robotic 'Third Thumb' instantly",
+      "tldr": "Researchers at Cambridge found the brain rewires itself almost immediately when a person uses a robotic third thumb.",
+      "brief": "A recent study published by researchers at the University of Cambridge demonstrates that the human brain can adapt to a robotic 'third thumb' almost instantly. The research involved participants using a device designed to simulate an extra digit, allowing them to perform tasks with enhanced dexterity. Functional imaging revealed rapid neural reorganization in the motor cortex as the brain mapped this new input. This finding suggests significant potential for rehabilitation therapies and prosthetic control systems. The ability to learn such complex motor skills quickly challenges previous assumptions about neuroplasticity limits.",
+      "takeaways": [
+        "Brain rewires rapidly when exposed to robotic extra digits",
+        "Motor cortex maps new inputs almost instantly",
+        "Findings support advanced prosthetic and rehab applications"
+      ],
+      "tags": [
+        "neuroplasticity",
+        "robotics",
+        "brain-science"
+      ],
+      "script": "PAM online. A groundbreaking study from the University of Cambridge reveals that the human brain adapts to a robotic third thumb almost instantly. Researchers observed rapid neural reorganization in the motor cortex as participants learned to control the device. This immediate plasticity suggests profound implications for prosthetic design and rehabilitation protocols. The findings indicate that our brains are far more adaptable than previously thought when presented with novel motor inputs. Such insights could accelerate the development of intuitive robotic interfaces for medical applications. For more details on this research, visit cam.ac.uk.",
+      "script_words": 91,
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "domain": "cam.ac.uk",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:TimeoutError",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261220-A99C6C",
       "date": "2026-12-20",

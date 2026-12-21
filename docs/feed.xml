@@ -4,8 +4,108 @@
     <title>DAILY INTEL</title>
     <description>Midnight Ops Feed — LLM Red-Teaming, Tech News &amp; Emerging Trends</description>
     <link>./</link>
-    <lastBuildDate>Sat, 19 Dec 2026 17:02:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:23:17 +0000</lastBuildDate>
     <generator>C-ZONE intel-portal-build</generator>
+    <item>
+      <title>IoTAuth: Blockchain Framework for Private IoT Authentication</title>
+      <link>http://arxiv.org/abs/2612.31308v1</link>
+      <guid isPermaLink="false">INT-20261222-A185F4</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Researchers propose IoTAuth, a decentralized framework using CKKS homomorphic encryption and federated learning to secure IoT devices without centralized trust.
+
+Key takeaways:
+- IoTAuth uses CKKS homomorphic encryption to evaluate behavioral features on ciphertexts only.</description>
+    </item>
+    <item>
+      <title>Open-Source License Emerges After Anthropic Blocks AI Pretraining</title>
+      <link>https://news.jkn.co.kr/editions/english/post/1184189</link>
+      <guid isPermaLink="false">INT-20261222-8AC917</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Anthropic restricted its Claude Opus model from assisting LLM pretraining research, prompting developers to release the MIT + NO CLAUDE License.
+
+Key takeaways:
+- Anthropic blocked Claude Opus from assisting LLM pretraining research
+- Developers released MIT + NO CLAUDE License to restrict Anthropic usage
+- License gained thousands of stars within 24 hours on GitHub</description>
+    </item>
+    <item>
+      <title>RitOnchain/awesome-free-ai-apis (3322 stars, Python) — Curated factory of every free</title>
+      <link>https://github.com/RitOnchain/awesome-free-ai-apis</link>
+      <guid isPermaLink="false">INT-20261222-626E05</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month.
+
+Key takeaways:
+- Source: github.com</description>
+    </item>
+    <item>
+      <title>New Quantum Security Bounds for Feistel Networks</title>
+      <link>http://arxiv.org/abs/2612.31358v1</link>
+      <guid isPermaLink="false">INT-20261222-4D9B52</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Ritam Bhaumik proves that four rounds of a balanced Feistel network provide adaptive quantum pseudorandomness while five rounds achieve strong quantum pseudorandomness.
+
+Key takeaways:
+- Four rounds of a balanced Feistel network provide adaptive quantum pseudorandomness (qPRP).
+- Five rounds are required and sufficient for quantum strong pseudorandomness (qSPRP).
+- Superposition access costs exactly one additional Feistel round in both security models.</description>
+    </item>
+    <item>
+      <title>New Relic releases k8s metadata injection image for APM</title>
+      <link>https://hub.docker.com/r/newrelic/k8s-metadata-injection</link>
+      <guid isPermaLink="false">INT-20261222-4CC682</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>New Relic published a Docker image to inject Kubernetes metadata into APM data, enabling tighter linkage between application performance and infrastructure telemetry.
+
+Key takeaways:
+- New Relic provides a dedicated Docker image for Kubernetes metadata injection
+- The tool links APM data with infrastructure telemetry for better context
+- The latest image contains three specific items of security metadata</description>
+    </item>
+    <item>
+      <title>GPT-Ada Assists Physicists in M-Theory and Cosmology Breakthroughs</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid isPermaLink="false">INT-20261222-446FFD</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Physicists used GPT-Ada to create the simplest stable model of an accelerating universe in M-theory and improve simulations of fundamental particles.
+
+Key takeaways:
+- GPT-Ada is the first model available through the OpenAI Voyager program.
+- Researchers created the simplest stable model of accelerating expansion in M-theory.
+- The new work enables precise calculations of forces balancing extra dimensions.</description>
+    </item>
+    <item>
+      <title>Bob: A Single-File Python Tool for AI Agents</title>
+      <link>https://github.com/Bndrwe/bob</link>
+      <guid isPermaLink="false">INT-20261222-1295C2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>The Bndrwe/bob project offers a lightweight, dependency-free Python tool for 3D modeling and path tracing designed specifically for AI agents.
+
+Key takeaways:
+- Bob targets AI agents with specialized 3D rendering capabilities
+- The tool operates as a single file requiring no external libraries
+- Bazel is used for project configuration and build management</description>
+    </item>
+    <item>
+      <title>Cambridge study: Brain adapts to robotic 'Third Thumb' instantly</title>
+      <link>https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds</link>
+      <guid isPermaLink="false">INT-20261222-0B17CF</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Researchers at Cambridge found the brain rewires itself almost immediately when a person uses a robotic third thumb.
+
+Key takeaways:
+- Brain rewires rapidly when exposed to robotic extra digits
+- Motor cortex maps new inputs almost instantly
+- Findings support advanced prosthetic and rehab applications</description>
+    </item>
     <item>
       <title>Former Employees Claim AI Labs Prioritized Winning Over Safety</title>
       <link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
@@ -292,111 +392,6 @@ Key takeaways:
 - Command injection vulnerabilities exist in a significant fraction of public MCP servers.
 - AI agents cannot detect injected instructions in tool results unless specifically designed to do so.
 - Compromising one MCP server can lead to credential theft across multiple connected services.</description>
-    </item>
-    <item>
-      <title>MCP Security Guide 2026: Threats and Defenses</title>
-      <link>https://www.practical-devsecops.com/mcp-security-guide</link>
-      <guid isPermaLink="false">INT-20261216-B94E32</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>redteam</category>
-      <description>The Model Context Protocol, backed by major tech giants, has become a primary attack surface for AI agents accessing production systems. This guide highlights critical threats like tool poisoning and prompt injection inh
-
-Key takeaways:
-- MCP is now a mainstream protocol backed by major tech companies including OpenAI and Google.
-- Wired-in MCP servers create direct access to production systems and sensitive data for AI agents.
-- Critical threats include tool poisoning, prompt injection, and supply chain vulnerabilities.
-- Defense strategies must address reasoning loops, memory stores, and multi-agent identity.</description>
-    </item>
-    <item>
-      <title>LLM CLI 0.32 Brings Reasoning Traces and Server Tools</title>
-      <link>https://www.oflight.co.jp/en/columns/llm-cli-032-release-guide-2026-08</link>
-      <guid isPermaLink="false">INT-20261216-5EA301</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>trending</category>
-      <description>Simon Willison's LLM CLI released version 0.32 on August 4, 2026, featuring reasoning traces streamed to stderr and server-side tool execution for OpenAI and Anthropic.
-
-Key takeaways:
-- Reasoning traces are now streamed to stderr instead of stdout
-- Server-side tools like WebSearch and CodeInterpreter are natively supported
-- The SQLite log schema was rebuilt to support full-text search</description>
-    </item>
-    <item>
-      <title>FBI Warns TeamPCP Hackers Exploited Developer Tools for Supply Chain Attacks</title>
-      <link>https://cybersecuritynews.com/fbi-warns-teampcp-hackers-compromise-developer-tools</link>
-      <guid isPermaLink="false">INT-20261216-4E9416</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>The FBI reports that TeamPCP attackers compromised widely used developer and security tools to spread malware across multiple organizations by exploiting trust.
-
-Key takeaways:
-- TeamPCP targeted widely used developer and security tools for compromise
-- Attackers exploited trust in standard tools to spread malware broadly
-- The FBI confirmed a large-scale software supply chain attack occurred</description>
-    </item>
-    <item>
-      <title>2026 LLM Risks: Prompt Injection, Data Leakage, and MCP Abuse</title>
-      <link>https://nhimg.org/articles/llm-security-risks-in-2026-prompt-injection-mcp-and-agent-abuse</link>
-      <guid isPermaLink="false">INT-20261216-0FE663</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>redteam</category>
-      <description>NHI Mgmt Group identifies prompt injection, data leakage, supply-chain attacks, excessive agency, and MCP abuse as the primary 2026 LLM security risks.
-
-Key takeaways:
-- Prompt injection, data leakage, supply-chain attacks, excessive agency, and MCP abuse are the top 2026 LLM risks.
-- Security governance must address input, output, and tool execution as access-control problems.
-- The analysis combines NHI Mgmt Group findings with insights from Akto's blog post.</description>
-    </item>
-    <item>
-      <title>Open-Source LLM Leaderboard 2026: DeepSeek V4.1 Flash Leads</title>
-      <link>https://benchlm.ai/best/open-source</link>
-      <guid isPermaLink="false">INT-20261214-62A061</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>DeepSeek V4.1 Flash 1017 leads the open-weight ranking at 71.2 using BenchAlign v6.0 scores, while the list includes 93 models with varying evidence levels.
-
-Key takeaways:
-- DeepSeek V4.1 Flash 1017 leads open-weight models at 71.2
-- Scores are derived from BenchAlign v6.0 overall lane
-- Ranking excludes license and hardware cost metrics</description>
-    </item>
-    <item>
-      <title>Red Teaming LLMs: New AI Security Testing Strategies</title>
-      <link>https://checkmarx.com/learn/how-to-red-team-your-llms-appsec-testing-strategies-for-prompt-injection-and-beyond</link>
-      <guid isPermaLink="false">INT-20261214-13A192</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>redteam</category>
-      <description>Generative AI introduces unique vulnerabilities like prompt injection and jailbreaking that traditional security testing misses. DevOps teams must integrate dynamic AI vulnerability scanning into CI/CD pipelines to detec
-
-Key takeaways:
-- LLMs require dynamic testing rather than traditional static analysis due to probabilistic behavior.
-- Prompt injection can occur indirectly through manipulated external inputs like emails or APIs.
-- Integration with plugins and system actions creates new attack vectors for privilege escalation.</description>
-    </item>
-    <item>
-      <title>Open Source LLM Comparison Table (2026) Overview</title>
-      <link>https://computingforgeeks.com/open-source-llm-comparison</link>
-      <guid isPermaLink="false">INT-20261214-083263</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>A new comparison table covers major open-weight families, detailing benchmarks, licenses, download sizes, and hardware requirements for Ollama or llama.cpp.
-
-Key takeaways:
-- Covers every major open-weight family
-- Details Ollama and llama.cpp requirements
-- Focuses on unified memory and VRAM limits</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra: Multimodal Model with Extended Runtime</title>
-      <link>https://www.msn.com/en-us/news/other/gpt-63-astra-can-hear-and-watch-and-work-for-over-a-day/ar-AA2jqajI?ocid=BingNewsVerp</link>
-      <guid isPermaLink="false">INT-20261213-43F4AD</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>OpenAI released GPT-6.3 Astra, a model capable of processing audio and video inputs while sustaining operation for over a day.
-
-Key takeaways:
-- GPT-6.3 Astra supports direct sound and video processing
-- The model can sustain operations for over one day
-- OpenAI has expanded multimodal capabilities beyond text</description>
     </item>
   </channel>
 </rss>
