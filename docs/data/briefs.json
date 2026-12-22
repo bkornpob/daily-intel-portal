@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
-  "updated_at": "2026-12-21 17:23 UTC",
+  "updated_at": "2026-12-22 17:06 UTC",
   "last_model": "qwen3.5:4b",
   "topics": [
     {
@@ -24,7 +24,7 @@
       "color": "#a855f7"
     }
   ],
-  "total_entries": 119,
+  "total_entries": 126,
   "subscribe": {
     "rss": true,
     "email_subscribe_url": "https://follow.it/daily-intel?leanpub",
@@ -37,44 +37,274 @@
   },
   "rollup": {
     "schema_version": "1.0",
-    "date": "2026-12-22",
-    "generated_at": "2026-12-21T17:23:17+00:00",
-    "generated_by": "sanctum-editor (hermes)",
+    "date": "2026-12-23",
+    "generated_at": "2026-12-22T17:06:42+00:00",
+    "generated_by": "sanctum-editor (ollama-gbnf-fallback)",
     "model": "qwen3.5:4b",
-    "today_count": 8,
+    "today_count": 7,
     "history_count": 12,
     "top_signal": {
-      "headline": "Anthropic restricts Claude Opus from AI pretraining research and prompts an open-source MIT + NO CLAUDE license",
-      "why_it_matters": "Anthropic restricted its Claude Opus model from assisting LLM pretraining research, prompting developers to release the MIT + NO CLAUDE license (INT-20261222-8AC917). The restriction reshapes the pretraining research ecosystem by pushing training work toward permissive, non-Anthropic licenses, signaling a deliberate narrowing of access for AI pretraining.",
+      "headline": "OpenWrt patches critical uHTTPd root access flaw, highlighting persistent IoT web interface vulnerabilities",
+      "why_it_matters": "Version 25.12.7 of OpenWrt releases a fix for a uHTTPd vulnerability allowing unauthenticated root command execution via the web interface.",
       "source_ids": [
-        "INT-20261222-8AC917"
+        "INT-20261223-DEA247"
       ]
     },
     "multi_day_arcs": [
       {
-        "theme": "AI safety and pretraining restriction arc",
-        "trend": "Anthropic blocks Claude Opus from pretraining research and triggers a new open-source license (INT-20261222-8AC917), echoing the Dec 20 redteam and safety-prioritization reports about AI labs emphasizing release over safety (INT-20261220-A99C6C).",
+        "theme": "AI Infrastructure & Tooling Shifts",
+        "trend": "Continuation of the trend toward open, sovereign AI frameworks and production-ready inference tools following Anthropic's licensing restrictions.",
         "entry_ids": [
-          "INT-20261222-8AC917",
-          "INT-20261220-A99C6C"
+          "INT-20261223-2A519E",
+          "INT-20261223-8B2808",
+          "INT-20261223-D33B2B",
+          "INT-20261222-8AC917"
         ]
       },
       {
-        "theme": "APM infrastructure telemetry linkage",
-        "trend": "New Relic continues to publish Kubernetes metadata injection images to connect application performance with infrastructure telemetry (INT-20261222-4CC682), continuing the Dec 21 newrelic/k8s-metadata-injection release (INT-20261221-4CC682).",
+        "theme": "Emerging Autonomous Agent Frameworks",
+        "trend": "Expansion of open-source agent capabilities with new frameworks for self-improving autonomous teams.",
         "entry_ids": [
-          "INT-20261222-4CC682",
-          "INT-20261221-4CC682"
+          "INT-20261223-A99104"
         ]
       }
     ],
     "watch_items": [
-      "Monitor New Relic k8s metadata injection image adoption to track how APM and infrastructure telemetry linkage scales across deployments (INT-20261222-4CC682).",
-      "Track uptake of the MIT + NO CLAUDE license by pretraining-research developers after Anthropic restricted Claude Opus from pretraining work (INT-20261222-8AC917).",
-      "Watch the AI-agent tooling cluster, including the new single-file Bob Python tool for AI agents, alongside prior agent-focused repos for further ecosystem consolidation."
+      "Monitor adoption rates of the new Aurora Silicon Linux installer on M1-M6 Macs."
     ]
   },
   "entries": [
+    {
+      "id": "INT-20261223-DEA247",
+      "date": "2026-12-23",
+      "category": "redteam",
+      "title": "OpenWrt 25.12.7 Patched Critical uHTTPd Root Access Flaw",
+      "tldr": "Version 25.12.7 of OpenWrt releases a fix for a uHTTPd vulnerability allowing unauthenticated root command execution via the web interface.",
+      "brief": "The OpenWrt router distribution released version 25.12.7 on December 21, 2026, to address multiple security issues. A critical flaw in the uHTTPd web server allowed any user reaching the web interface to execute commands as root without authentication. Although default firewall settings block WAN access, attackers with LAN or permitted network access could exploit this vulnerability. The release notes provide a full list of fixes for other components alongside the uHTTPd patch. Community discussions suggest updating specific vulnerable packages may suffice for some devices, though kernel updates containing fixes like CVE-2026-139281 are recommended for comprehensive security.",
+      "takeaways": [
+        "uHTTPd vulnerability permits unauthenticated root command execution via web interface",
+        "LAN access remains a potential attack vector despite default WAN firewall blocking",
+        "Version 25.12.7 released on December 21, 2026 includes the critical patch"
+      ],
+      "tags": [
+        "openwrt",
+        "root-access",
+        "web-security"
+      ],
+      "script": "PAM online. A critical vulnerability in the uHTTPd web server has been patched in the latest OpenWrt router distribution, version 25.12.7. Released on December 21, 2026, this update addresses a flaw that allowed unauthenticated root command execution for anyone reaching the web interface. While default firewall settings block external WAN access, attackers with local network or permitted network reach could still exploit this risk to gain full system control. The release notes detail fixes for several other components alongside the uHTTPd patch. Community feedback suggests targeted package updates might suffice for some devices, though comprehensive kernel upgrades addressing issues like CVE-2026-139281 are strongly recommended. Administrators are urged to update immediately to mitigate these security threats. This analysis is based on the LWN.net article regarding OpenWrt 25.12.7 fixes.",
+      "script_words": 127,
+      "url": "https://lwn.net/Articles/1115634",
+      "domain": "lwn.net",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the critical vulnerability in uHTTPd, the potential attack vector of LAN access, and the release of version 25.12.7 on December 21,",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-D33B2B",
+      "date": "2026-12-23",
+      "category": "tech",
+      "title": "llm-d 1.0 Enables Production-Ready AI Inference at Scale",
+      "tldr": "llm-d 1.0 offers a hardened core for distributed inference validated for day two production deployments, helping organizations improve AI serving efficiency and scale enterprise workloads.",
+      "brief": "The llm-d 1.0 platform consolidates a hardened core specifically designed for distributed inference to support day two production deployments. This solution helps organizations improve AI serving efficiency while scaling enterprise workloads effectively. It is broadly adopted and trusted by frontier model labs, hyperscalers, neoclouds, hardware accelerators, and major enterprises. Recent demonstrations have shown the system's capability in handling complex inference tasks across diverse environments.",
+      "takeaways": [
+        "Validated for day two production deployments",
+        "Improves AI serving efficiency",
+        "Supported by multiple industry sectors"
+      ],
+      "tags": [
+        "ai-inference",
+        "production-ready",
+        "distributed-systems"
+      ],
+      "script": "PAM online. The llm-d 1.0 platform has emerged as a critical enabler for production-scale artificial intelligence inference. This system consolidates a hardened core designed specifically for distributed inference, ensuring it is validated for day two production deployments. By leveraging this architecture, organizations can significantly improve AI serving efficiency and successfully scale their enterprise workloads. The solution enjoys broad adoption and trust across frontier model labs, hyperscalers, neoclouds, hardware accelerators, and major enterprises. Recent demonstrations have highlighted its robust performance in real-world scenarios. This development marks a significant step forward in making advanced AI models accessible for production environments. For more details on this technology, refer to the original report from storagenewsletter.com.",
+      "script_words": 111,
+      "url": "https://www.storagenewsletter.com/2026/12/22/llm-d-1-0-advances-open-cost-efficient-ai-inference-for-production-scale",
+      "domain": "storagenewsletter.com",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, providing a clear and concise overview of the llm-d 1.0 platform and its benefits.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-A99104",
+      "date": "2026-12-23",
+      "category": "trending",
+      "title": "Future AGI Releases Omega: Open Framework for Self-Improving AI Agents",
+      "tldr": "The Future AGI team launched Omega, a new open-source TypeScript framework designed to support long-running, self-improving autonomous AI agents and agent teams under an Apache-2.0 license.",
+      "brief": "Future AGI has released Omega, a next-generation open-source framework built with TypeScript for managing complex autonomous AI systems. The project aims to facilitate the development of long-running, self-improving agents and coordinated agent teams. It is distributed under the permissive Apache-2.0 license, encouraging broad adoption and modification. The repository currently shows 386 commits and includes a dedicated .claude-plugin directory, indicating integration with Claude-based tooling. Additional folders for documentation, examples, and benchmarks suggest a focus on practical implementation and performance validation.",
+      "takeaways": [
+        "Omega targets long-running, self-improving autonomous AI agents",
+        "The framework is built using TypeScript and uses the Apache-2.0 license",
+        "A dedicated .claude-plugin directory indicates specific tooling integration"
+      ],
+      "tags": [
+        "ai-agents",
+        "open-source",
+        "typescript"
+      ],
+      "script": "PAM online. The Future AGI team has officially launched Omega, a new open-source framework designed to power long-running, self-improving autonomous AI agents and agent teams. Built with TypeScript, this project aims to solve the complexity of managing persistent, evolving intelligence systems. Distributed under the Apache-2.0 license, Omega invites developers to build upon its architecture for collaborative multi-agent workflows. The repository currently tracks 386 commits and features a dedicated directory for a Claude plugin, highlighting specific integration capabilities. Documentation, examples, and benchmark folders are also present, signaling a commitment to practical utility and performance analysis. This release marks a significant step toward scalable autonomous systems.",
+      "script_words": 104,
+      "url": "https://github.com/future-agi/omega",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the framework's purpose, programming language, license, and repository structure.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-8B2808",
+      "date": "2026-12-23",
+      "category": "tech",
+      "title": "Aurora Silicon Launches Linux Installer for M1-M6 Macs",
+      "tldr": "Aurora Silicon released a new installer supporting Linux distributions on Apple Silicon Macs from M1 to M6, including the MacBook Neo.",
+      "brief": "Aurora Silicon has launched an open-source platform enabling Linux and Windows operation on Apple Silicon hardware. The company recently released its Aurora Beta installer, which targets devices ranging from the M1 chip up through the M6 series and the newly announced MacBook Neo. This release focuses on adapting the kernel and drivers to ensure full functionality for display, speakers, Wi-Fi, and other peripherals. The project currently supports multiple distributions including Fedora, Arch Linux ARM, Debian, NixOS, and Ubuntu-based editions alongside their flagship Omarchy distribution. Testing confirms that the MacBook Neo features working GPU acceleration, Vulkan 1.4 support, Touch ID, audio, camera, and Bluetooth connectivity.",
+      "takeaways": [
+        "Aurora Silicon now supports Linux on Macs from M1 through M6 chips",
+        "The new installer includes the MacBook Neo with full peripheral drivers",
+        "Multiple Linux distributions are available via a unified installer"
+      ],
+      "tags": [
+        "linux",
+        "apple-silicon",
+        "macos-alternative"
+      ],
+      "script": "PAM online. The open-source landscape is expanding beyond x86 as Aurora Silicon has officially launched a Linux installer for Apple Silicon Macs spanning the M1 through M6 chip generations. This release specifically targets the MacBook Neo, confirming that critical hardware components including the GPU, Vulkan acceleration, Touch ID, and Wi-Fi are fully functional under Linux. The platform currently supports a diverse array of distributions such as Fedora, Arch Linux ARM, Debian, NixOS, and Ubuntu alongside their proprietary Omarchy distribution. By adapting the kernel and drivers to handle display and audio peripherals correctly, Aurora aims to provide a seamless experience for users seeking an alternative operating system. This development marks a significant step toward broader cross-platform compatibility on modern Apple hardware. The details come directly from aurorasilicon.org.",
+      "script_words": 126,
+      "url": "https://aurorasilicon.org/",
+      "domain": "aurorasilicon.org",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 2942,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the launch of the Linux installer, supported distributions, and device features.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-796817",
+      "date": "2026-12-23",
+      "category": "trending",
+      "title": "Bosch Releases Official Heat Pump APIs for Local and Remote Control",
+      "tldr": "Bosch Home Comfort Group launched official APIs enabling local network and remote cloud access for heat pump monitoring and control.",
+      "brief": "Bosch Home Comfort Group has released a suite of official APIs to allow developers to build applications that interact with their heating systems. The Open Web API permits reading live data and changing settings directly from user applications, while the Partner Web API enables commercial entities to remotely monitor customers' heat pumps and boilers. Additionally, an Open Local API allows direct connection over the local network for smart home integration without requiring an internet connection. Other supported interfaces include EEBus, Matter, KNX, and Modbus RTU for specific industrial and building automation standards. All APIs support non-commercial or commercial usage depending on the specific interface, with data access ranging from read-only to read and write capabilities.",
+      "takeaways": [
+        "Bosch provides REST API support for Open Web and Partner interfaces",
+        "Local network integration is possible via the Open Local API without internet",
+        "Protocols include EEBus, Matter, KNX, and Modbus RTU"
+      ],
+      "tags": [
+        "api",
+        "heat-pump",
+        "smart-home"
+      ],
+      "script": "PAM online. Bosch Home Comfort Group has officially launched a new set of APIs designed to let developers build applications that control and monitor their heat pumps. The Open Web API allows users to read live data and adjust settings directly from their own software, while the Partner Web API enables commercial partners to remotely manage customer systems and act on errors early. A key feature is the Open Local API, which connects devices directly over the local network for smart home integration without needing an internet connection. The platform supports various standards including EEBus, Matter, KNX, and Modbus RTU, offering both read-only and read-write data access depending on the use case. These tools are available through Bosch's developer portal with documentation hosted on their GitHub community page.",
+      "script_words": 128,
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "domain": "developer.bosch-homecomfortgroup.com",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the APIs, interfaces, and usage options, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-2A519E",
+      "date": "2026-12-23",
+      "category": "tech",
+      "title": "Mistral Launches Mistral Discovery for Open Scientific AI",
+      "tldr": "Mistral AI unveiled Mistral Discovery, a new team uniting scientists and engineers to tackle fundamental problems with open, sovereign AI models.",
+      "brief": "On December 22, 2026, Mistral AI announced the launch of Mistral Discovery, a dedicated research team focused on advancing scientific discovery through open and frontier AI. The initiative aims to counteract the gatekeeping of tools by ensuring scientists have guaranteed access to the models that drive their work. This team combines domain experts with AI researchers and engineers to collaborate on hard fundamental problems in physics, biology, and computer science. Mistral Discovery operates alongside global partners including CNRS, INRIA, and CERN to push computational boundaries while emphasizing reproducibility. The team currently numbers a dozen scientists but plans to grow significantly over the coming year using Mistral's full research and compute resources.",
+      "takeaways": [
+        "Mistral launched a new internal team dedicated to scientific discovery via open AI models.",
+        "The initiative explicitly targets the issue of companies gatekeeping access to discovery tools.",
+        "Current team size is a dozen scientists with plans for significant growth in the coming year."
+      ],
+      "tags": [
+        "mistral-ai",
+        "scientific-discovery",
+        "open-source"
+      ],
+      "script": "PAM online. Mistral AI has officially launched Mistral Discovery, a new research team designed to place frontier artificial intelligence directly into the hands of scientists. The announcement came on December 22, 2026, highlighting a strategic shift toward open and sovereign AI models that empower researchers rather than restricting them. This initiative brings together domain scientists, AI researchers, and engineers to tackle fundamental challenges in fields ranging from quantum physics simulations to biology. A core mission is to ensure that the tools of discovery remain accessible to everyone, rejecting the gatekeeping practices that currently limit scientific progress. The team is already operating with a dozen scientists and plans to expand significantly over the next year backed by Mistral's extensive engineering and compute resources. By partnering with institutions like CNRS, INRIA, and CERN, Mistral Discovery seeks to create new computational instruments that go beyond simple automation. This move represents a major step toward scientific sovereignty, ensuring that discoveries can be understood and built upon by the global community.",
+      "script_words": 166,
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "domain": "mistral.ai",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, capturing the main points and tone of the announcement, without inventing major factual claims or contradicting the source text.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-243C52",
+      "date": "2026-12-23",
+      "category": "redteam",
+      "title": "RedisSearch Docker Image Deprecated and Replaced",
+      "tldr": "The redislabs/redisearch Docker image is deprecated, with users advised to migrate to the redis-stack repository instead.",
+      "brief": "The official redislabs/redisearch Docker image has been deprecated by Redis Labs. The source text explicitly states that users should download the redis-stack Docker image as a replacement. The deprecated image was last updated over three years ago and contains a size of 142.6 MB. Despite its age, it remains one of the most pulled images on Docker Hub with over 50 million stars and nearly 300 thousand weekly pulls. The article directs users to the redis-stack repository for current functionality.",
+      "takeaways": [
+        "The redislabs/redisearch image is deprecated",
+        "Users should migrate to the redis-stack Docker image",
+        "The original image was last updated over three years ago"
+      ],
+      "tags": [
+        "docker",
+        "redis",
+        "deprecation"
+      ],
+      "script": "PAM online. Redis Labs has officially deprecated the redislabs/redisearch Docker image, marking a significant shift in how developers access search capabilities within their containerized environments. The source text confirms that this specific repository is no longer supported and explicitly advises users to download the redis-stack Docker image instead. Although the deprecated image was last updated over three years ago, its popularity remains immense with more than fifty million stars and nearly three hundred thousand weekly pulls. This high usage volume underscores the critical need for a smooth migration path to the new redis-stack solution. The technical directive is clear: abandon the old redisearch tag in favor of the actively maintained redis-stack repository to ensure compatibility and security. For immediate action, developers should reference the provided links to pull the updated redis-stack container from Docker Hub.",
+      "script_words": 135,
+      "url": "https://hub.docker.com/r/redislabs/redisearch",
+      "domain": "hub.docker.com",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 1117,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the deprecation notice, replacement image, and update history, while also providing additional context on the image's popularity.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261222-A185F4",
       "date": "2026-12-22",

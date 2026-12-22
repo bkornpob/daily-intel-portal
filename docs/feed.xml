@@ -4,8 +4,99 @@
     <title>DAILY INTEL</title>
     <description>Midnight Ops Feed — LLM Red-Teaming, Tech News &amp; Emerging Trends</description>
     <link>./</link>
-    <lastBuildDate>Mon, 21 Dec 2026 17:23:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:06:42 +0000</lastBuildDate>
     <generator>C-ZONE intel-portal-build</generator>
+    <item>
+      <title>OpenWrt 25.12.7 Patched Critical uHTTPd Root Access Flaw</title>
+      <link>https://lwn.net/Articles/1115634</link>
+      <guid isPermaLink="false">INT-20261223-DEA247</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Version 25.12.7 of OpenWrt releases a fix for a uHTTPd vulnerability allowing unauthenticated root command execution via the web interface.
+
+Key takeaways:
+- uHTTPd vulnerability permits unauthenticated root command execution via web interface
+- LAN access remains a potential attack vector despite default WAN firewall blocking
+- Version 25.12.7 released on December 21, 2026 includes the critical patch</description>
+    </item>
+    <item>
+      <title>llm-d 1.0 Enables Production-Ready AI Inference at Scale</title>
+      <link>https://www.storagenewsletter.com/2026/12/22/llm-d-1-0-advances-open-cost-efficient-ai-inference-for-production-scale</link>
+      <guid isPermaLink="false">INT-20261223-D33B2B</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>llm-d 1.0 offers a hardened core for distributed inference validated for day two production deployments, helping organizations improve AI serving efficiency and scale enterprise workloads.
+
+Key takeaways:
+- Validated for day two production deployments
+- Improves AI serving efficiency
+- Supported by multiple industry sectors</description>
+    </item>
+    <item>
+      <title>Future AGI Releases Omega: Open Framework for Self-Improving AI Agents</title>
+      <link>https://github.com/future-agi/omega</link>
+      <guid isPermaLink="false">INT-20261223-A99104</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>The Future AGI team launched Omega, a new open-source TypeScript framework designed to support long-running, self-improving autonomous AI agents and agent teams under an Apache-2.0 license.
+
+Key takeaways:
+- Omega targets long-running, self-improving autonomous AI agents
+- The framework is built using TypeScript and uses the Apache-2.0 license
+- A dedicated .claude-plugin directory indicates specific tooling integration</description>
+    </item>
+    <item>
+      <title>Aurora Silicon Launches Linux Installer for M1-M6 Macs</title>
+      <link>https://aurorasilicon.org/</link>
+      <guid isPermaLink="false">INT-20261223-8B2808</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Aurora Silicon released a new installer supporting Linux distributions on Apple Silicon Macs from M1 to M6, including the MacBook Neo.
+
+Key takeaways:
+- Aurora Silicon now supports Linux on Macs from M1 through M6 chips
+- The new installer includes the MacBook Neo with full peripheral drivers
+- Multiple Linux distributions are available via a unified installer</description>
+    </item>
+    <item>
+      <title>Bosch Releases Official Heat Pump APIs for Local and Remote Control</title>
+      <link>https://developer.bosch-homecomfortgroup.com/</link>
+      <guid isPermaLink="false">INT-20261223-796817</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>Bosch Home Comfort Group launched official APIs enabling local network and remote cloud access for heat pump monitoring and control.
+
+Key takeaways:
+- Bosch provides REST API support for Open Web and Partner interfaces
+- Local network integration is possible via the Open Local API without internet
+- Protocols include EEBus, Matter, KNX, and Modbus RTU</description>
+    </item>
+    <item>
+      <title>Mistral Launches Mistral Discovery for Open Scientific AI</title>
+      <link>https://mistral.ai/news/mistral-discovery</link>
+      <guid isPermaLink="false">INT-20261223-2A519E</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Mistral AI unveiled Mistral Discovery, a new team uniting scientists and engineers to tackle fundamental problems with open, sovereign AI models.
+
+Key takeaways:
+- Mistral launched a new internal team dedicated to scientific discovery via open AI models.
+- The initiative explicitly targets the issue of companies gatekeeping access to discovery tools.
+- Current team size is a dozen scientists with plans for significant growth in the coming year.</description>
+    </item>
+    <item>
+      <title>RedisSearch Docker Image Deprecated and Replaced</title>
+      <link>https://hub.docker.com/r/redislabs/redisearch</link>
+      <guid isPermaLink="false">INT-20261223-243C52</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>The redislabs/redisearch Docker image is deprecated, with users advised to migrate to the redis-stack repository instead.
+
+Key takeaways:
+- The redislabs/redisearch image is deprecated
+- Users should migrate to the redis-stack Docker image
+- The original image was last updated over three years ago</description>
+    </item>
     <item>
       <title>IoTAuth: Blockchain Framework for Private IoT Authentication</title>
       <link>http://arxiv.org/abs/2612.31308v1</link>
@@ -301,97 +392,6 @@ Key takeaways:
 - Some licenses allow remixing but require downstream contributions under the same license terms.
 - External benchmarks like HELM and TextSynth Server Benchmarks are linked for evaluation.
 - Maintainers explicitly state they do not provide legal advice on model usage.</description>
-    </item>
-    <item>
-      <title>Top Open-Source LLMs Ranked for Real Work in October 2026</title>
-      <link>https://www.taskade.com/blog/open-source-llms</link>
-      <guid isPermaLink="false">INT-20261218-F0288E</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>GLM-5.3 leads open-source models with a 1M context window and strong coding scores, while Kimi K3 dominates human voting on the LMArena leaderboard.
-
-Key takeaways:
-- GLM-5.3 is the top all-rounder with a 1M context window and 66.9 DeepSWE coding score.
-- Kimi K3 leads human voting on LMArena at 1487 points.
-- Xiaomi MiMo-V2.6-Pro holds the highest open-weights index score at 46.</description>
-    </item>
-    <item>
-      <title>NVIDIA Red Team Finds LangChain Prompt Injection Flaws</title>
-      <link>https://developer.nvidia.com/blog/securing-llm-systems-against-prompt-injection</link>
-      <guid isPermaLink="false">INT-20261218-B9CB7A</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>redteam</category>
-      <description>NVIDIA AI Red Team identified three LangChain plugin vulnerabilities enabling remote code execution, SSRF, and SQL injection via prompt injection. The team recommends immediate updates to the latest library version which
-
-Key takeaways:
-- Three specific LangChain plugins were vulnerable to prompt injection attacks.
-- Exploits included remote code execution, server-side request forgery, and SQL injection.
-- The latest LangChain version removed these affected chains from the core library.</description>
-    </item>
-    <item>
-      <title>IBM Watsonx.ai Guides Adversarial Prompting for LLM Security</title>
-      <link>https://developer.ibm.com/tutorials/awb-adversarial-prompting-security-llms</link>
-      <guid isPermaLink="false">INT-20261218-A3DFA6</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>redteam</category>
-      <description>IBM released resources on September 23, 2026, detailing how adversarial prompting and red teaming expose vulnerabilities in large language models.
-
-Key takeaways:
-- Adversarial prompting reveals hidden LLM vulnerabilities
-- Prompt injection and jailbreaking are key testing methods
-- IBM watsonx.ai provides the security framework</description>
-    </item>
-    <item>
-      <title>Open-Source LLMs: Complete List of Open-Weight Models</title>
-      <link>https://llmmodels.org/open-source</link>
-      <guid isPermaLink="false">INT-20261218-853FAA</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>A new resource catalogs over 1,900 open-source and open-weight large language models including Llama, Qwen, DeepSeek, Mistral, Gemma, and GPT-OSS.
-
-Key takeaways:
-- Over 1,900 open-source and open-weight LLMs are cataloged.
-- Key models like Llama, Qwen, DeepSeek, Mistral, Gemma, and GPT-OSS are included.
-- The database provides parameters, licenses, and download links for each model.</description>
-    </item>
-    <item>
-      <title>Eightfold AI Unveils Workforce Intelligence Platform</title>
-      <link>https://siliconangle.com/2026/12/16/eightfold-ai-launches-workforce-intelligence-that-puts-enterprise-skill-and-talent-knowledge-to-work</link>
-      <guid isPermaLink="false">INT-20261217-0D5B36</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>Eightfold AI launched Workforce Intelligence to manage talent by skills rather than job titles, integrating HR data with AI agents for hybrid workforce productivity.
-
-Key takeaways:
-- Workforce management is shifting from job titles to skill-based organization
-- AI agents are designed to work alongside employees rather than replace them
-- Holistic data integration bridges gaps between HR systems and future talent needs</description>
-    </item>
-    <item>
-      <title>Simon Willison's LLM CLI: Reproducible Prompting at Shell Level</title>
-      <link>https://theainuggets.com/simon-willison-llm-cli-new-release</link>
-      <guid isPermaLink="false">INT-20261216-EBC8C9</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>trending</category>
-      <description>Simon Willison released a new open-source command-line tool that routes prompts to major providers and local runtimes while storing interactions in a local database for auditing.
-
-Key takeaways:
-- Prompts and outputs are logged locally for diffing, reviewing, and rolling back changes.
-- Users can pipe files and commands into models to build CI jobs and cron tasks.
-- Plugins allow switching between cloud APIs and local runtimes for privacy control.</description>
-    </item>
-    <item>
-      <title>MCP Security Guide 2026: Securing AI Agent Tool Access</title>
-      <link>https://www.explainx.ai/blog/mcp-security-guide-2026</link>
-      <guid isPermaLink="false">INT-20261216-EAA7D2</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>redteam</category>
-      <description>A new CISA advisory and research highlight critical vulnerabilities in Model Context Protocol servers, including command injection and credential theft. The guide outlines unique attack vectors where AI agents process to
-
-Key takeaways:
-- Command injection vulnerabilities exist in a significant fraction of public MCP servers.
-- AI agents cannot detect injected instructions in tool results unless specifically designed to do so.
-- Compromising one MCP server can lead to credential theft across multiple connected services.</description>
     </item>
   </channel>
 </rss>
