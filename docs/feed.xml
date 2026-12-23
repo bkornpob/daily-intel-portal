@@ -4,8 +4,86 @@
     <title>DAILY INTEL</title>
     <description>Midnight Ops Feed — LLM Red-Teaming, Tech News &amp; Emerging Trends</description>
     <link>./</link>
-    <lastBuildDate>Tue, 22 Dec 2026 17:06:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:05:46 +0000</lastBuildDate>
     <generator>C-ZONE intel-portal-build</generator>
+    <item>
+      <title>Inferrax: Rust/Metal LLM Engine Runs 95B MoE in 23GB</title>
+      <link>https://github.com/erfanzar/inferrex</link>
+      <guid isPermaLink="false">INT-20261224-A56637</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>A new Rust and Metal 4.1 engine named Inferrax runs a 95 billion parameter model of memory efficiency using only 23 gigabytes.
+
+Key takeaways:
+- Inferrax utilizes Rust and Metal 4.1 for inference
+- A 95B MoE model runs in only 23GB of RAM
+- The project includes native bindings and benchmarking tools</description>
+    </item>
+    <item>
+      <title>FARM Framework Boosts Compiler Bug Detection Efficiency</title>
+      <link>http://arxiv.org/abs/2612.37731v1</link>
+      <guid isPermaLink="false">INT-20261224-83D3E9</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>A new framework named FARM combines LLM reasoning with CPU execution to detect compiler bugs more efficiently than standalone agents.
+
+Key takeaways:
+- Naive CPU offloading reduces bug validity from 68% to 22% due to sparse feedback.
+- FARM framework cuts per-run LLM costs by 42% to 47% compared to standalone agents.
+- Two-worker FARM setups achieved a cost per valid bug of $2.84 versus $13.16 for Claude Code.</description>
+    </item>
+    <item>
+      <title>New Quantum Collision Bounds Demand Exponential Memory</title>
+      <link>http://arxiv.org/abs/2612.37740v1</link>
+      <guid isPermaLink="false">INT-20261224-5F074B</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Researchers proved that quantum collision finding requires exponential memory, establishing new time-space lower bounds that improve upon previous query-only limits.
+
+Key takeaways:
+- Quantum collision finding probability is bounded by O(T^(5/2)S/N)
+- New time-space lower bound established as T^(5/2)S equals Omega(M^2)
+- Improves upon previous query-only bounds of T equals Omega(N^(1/3))</description>
+    </item>
+    <item>
+      <title>GitHub Repo Lists Hidden Hacker News Mechanics</title>
+      <link>https://github.com/minimaxir/hacker-news-undocumented</link>
+      <guid isPermaLink="false">INT-20261224-5C3B44</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>A GitHub repository catalogs undocumented behaviors on Hacker News, including karma mechanics and community norms not found in official guidelines.
+
+Key takeaways:
+- Karma incentivizes positive contributions on Hacker News
+- Many platform behaviors lack official documentation
+- Community can correct undocumented features via GitHub</description>
+    </item>
+    <item>
+      <title>Mozilla MDN: Operational Security Guide for Developers</title>
+      <link>https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Operational_security</link>
+      <guid isPermaLink="false">INT-20261224-5A2DBF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>This guide outlines non-code security practices essential for development, building, shipping, and updating projects to defend against supply chain attacks.
+
+Key takeaways:
+- Supply chain attacks target the development process to introduce vulnerable code.
+- Passkeys offer the strongest defense against phishing for maintainer accounts.
+- Role-based access control limits privileges to only what is necessary for specific tasks.</description>
+    </item>
+    <item>
+      <title>UTM 5.0.8 Adds Snapshots, DirectX Support, and iOS Duo</title>
+      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
+      <guid isPermaLink="false">INT-20261224-2C3F3A</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>UTM version 5.0.8 introduces snapshots for VMs, experimental DirectX graphics on Windows, and a new iPhone Duo foldable mode.
+
+Key takeaways:
+- Snapshots feature added for QEMU and Apple Virtualization VMs
+- Experimental DirectX graphics support introduced for Windows guests
+- iPhone Duo foldable mode allows bottom half to act as keyboard or touchpad</description>
+    </item>
     <item>
       <title>OpenWrt 25.12.7 Patched Critical uHTTPd Root Access Flaw</title>
       <link>https://lwn.net/Articles/1115634</link>
@@ -313,85 +391,6 @@ Key takeaways:
 - AI agents can now generate formal proofs for real-world software
 - The verification covered 4 million lines of Lean code for libsignal
 - This marks the first machine-code level security proof for Signal</description>
-    </item>
-    <item>
-      <title>Google Unveils Gemini Helium for High-Volume Workflows</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium</link>
-      <guid isPermaLink="false">INT-20261219-BBC9F7</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>Google introduces Gemini Helium as a new model optimized for speed and efficiency in high-volume tasks. It delivers top-tier intelligence with over 40% fewer output tokens than the previous Hydrogen model.
-
-Key takeaways:
-- Gemini Helium uses over 40% fewer output tokens than Gemini Hydrogen
-- Live coding costs are reduced by up to 30% with the new model
-- Helium supports parallel subagents for high-volume workflows</description>
-    </item>
-    <item>
-      <title>HiddenLayer named 'Stars' in MarketsandMarkets AI TRiSM report</title>
-      <link>https://finance.yahoo.com/technology/ai/articles/hidden-layer-recognized-stars-marketsandmarkets-160000713.html</link>
-      <guid isPermaLink="false">INT-20261219-5D154A</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>HiddenLayer was recognized as a 'Stars' company in the MarketsandMarkets 360Quadrants platform for its work in AI Trust, Risk, and Security Management.
-
-Key takeaways:
-- HiddenLayer recognized as 'Stars' in MarketsandMarkets 360Quadrants platform
-- Company specializes in protecting enterprise AI models against adversarial threats
-- Platform covers discovery, supply chain integrity, and runtime protection</description>
-    </item>
-    <item>
-      <title>OpenAI Unveils GPT-Live-1.2 with Full-Duplex Video</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid isPermaLink="false">INT-20261219-59A3BC</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>OpenAI released GPT-Live-1.2, a voice model integrating native full-duplex video to listen, speak, and see simultaneously.
-
-Key takeaways:
-- GPT-Live-1.2 enables simultaneous listening, speaking, and visual analysis via full-duplex video.
-- The model integrates live video capabilities into ChatGPT on iOS and Android devices.
-- OpenAI expanded its voice library to include 41 unique voices across 11 languages.</description>
-    </item>
-    <item>
-      <title>Freefall: Open-Source macOS Voice Agent for Any Model</title>
-      <link>https://github.com/walidboulanouar/freefall</link>
-      <guid isPermaLink="false">INT-20261219-44160F</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>trending</category>
-      <description>Walid Boulanouar's Freefall is a voice and screen agent for macOS that serves as an open-source alternative to OpenAI Skydive, supporting any AI model.
-
-Key takeaways:
-- Freefall offers an open-source alternative to OpenAI Skydive
-- The tool supports voice interaction and screen automation on macOS
-- It is compatible with any AI model rather than being locked to one vendor</description>
-    </item>
-    <item>
-      <title>HKUDS/Game-Anything: A JavaScript Game Hub for Learning</title>
-      <link>https://github.com/HKUDS/Game-Anything</link>
-      <guid isPermaLink="false">INT-20261219-2958D9</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>trending</category>
-      <description>The HKUDS/Game-Anything repository is a JavaScript project with 8355 stars designed to let users play games and learn concepts simultaneously.
-
-Key takeaways:
-- Project uses JavaScript as its primary programming language
-- Repository contains 261 tracked commits on the main branch
-- Structure includes dedicated folders for games, modes, and integrations</description>
-    </item>
-    <item>
-      <title>GitHub Repo Lists Commercially Licensed Open LLMs</title>
-      <link>https://github.com/eugeneyan/open-llms</link>
-      <guid isPermaLink="false">INT-20261218-F4DAB5</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>A new GitHub repository aggregates large language models licensed for commercial use under permissive licenses like Apache 2.0 and MIT.
-
-Key takeaways:
-- Repository aggregates LLMs with commercial-use licenses including Apache 2.0 and MIT.
-- Some licenses allow remixing but require downstream contributions under the same license terms.
-- External benchmarks like HELM and TextSynth Server Benchmarks are linked for evaluation.
-- Maintainers explicitly state they do not provide legal advice on model usage.</description>
     </item>
   </channel>
 </rss>

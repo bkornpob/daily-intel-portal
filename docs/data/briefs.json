@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
-  "updated_at": "2026-12-22 17:06 UTC",
+  "updated_at": "2026-12-23 17:05 UTC",
   "last_model": "qwen3.5:4b",
   "topics": [
     {
@@ -24,7 +24,7 @@
       "color": "#a855f7"
     }
   ],
-  "total_entries": 126,
+  "total_entries": 132,
   "subscribe": {
     "rss": true,
     "email_subscribe_url": "https://follow.it/daily-intel?leanpub",
@@ -37,43 +37,242 @@
   },
   "rollup": {
     "schema_version": "1.0",
-    "date": "2026-12-23",
-    "generated_at": "2026-12-22T17:06:42+00:00",
+    "date": "2026-12-24",
+    "generated_at": "2026-12-23T17:05:45+00:00",
     "generated_by": "sanctum-editor (ollama-gbnf-fallback)",
     "model": "qwen3.5:4b",
-    "today_count": 7,
+    "today_count": 6,
     "history_count": 12,
     "top_signal": {
-      "headline": "OpenWrt patches critical uHTTPd root access flaw, highlighting persistent IoT web interface vulnerabilities",
-      "why_it_matters": "Version 25.12.7 of OpenWrt releases a fix for a uHTTPd vulnerability allowing unauthenticated root command execution via the web interface.",
+      "headline": "Quantum collision bounds now require exponential memory, fundamentally altering time-space tradeoffs for quantum search",
+      "why_it_matters": "Today's proof establishes new lower bounds that surpass previous query-only limits, setting stricter constraints on quantum resource allocation. This theoretical breakthrough directly impacts the feasibility of large-scale quantum algorithms requiring collision finding.",
       "source_ids": [
-        "INT-20261223-DEA247"
+        "INT-20261224-5F074B"
       ]
     },
     "multi_day_arcs": [
       {
-        "theme": "AI Infrastructure & Tooling Shifts",
-        "trend": "Continuation of the trend toward open, sovereign AI frameworks and production-ready inference tools following Anthropic's licensing restrictions.",
+        "theme": "AI Infrastructure & Efficiency",
+        "trend": "Continuation of the trend toward optimized, production-ready inference engines and frameworks (e.g., llm-d 1.0, Inferrax) following recent model release waves.",
         "entry_ids": [
-          "INT-20261223-2A519E",
-          "INT-20261223-8B2808",
-          "INT-20261223-D33B2B",
-          "INT-20261222-8AC917"
+          "INT-20261224-A56637",
+          "INT-20261224-83D3E9",
+          "INT-20261223-D33B2B"
         ]
       },
       {
-        "theme": "Emerging Autonomous Agent Frameworks",
-        "trend": "Expansion of open-source agent capabilities with new frameworks for self-improving autonomous teams.",
+        "theme": "Open Source & Community Norms",
+        "trend": "Shift from proprietary restrictions (Anthropic's block) toward open frameworks and undocumented community mechanics (Hacker News, Omega).",
         "entry_ids": [
+          "INT-20261224-5C3B44",
           "INT-20261223-A99104"
         ]
       }
     ],
     "watch_items": [
-      "Monitor adoption rates of the new Aurora Silicon Linux installer on M1-M6 Macs."
+      "Monitor migration paths for deprecated RedisSearch Docker images as supply chain security practices evolve.",
+      "Track adoption of FARM framework in compiler redteam exercises against standalone agent limitations."
     ]
   },
   "entries": [
+    {
+      "id": "INT-20261224-A56637",
+      "date": "2026-12-24",
+      "category": "tech",
+      "title": "Inferrax: Rust/Metal LLM Engine Runs 95B MoE in 23GB",
+      "tldr": "A new Rust and Metal 4.1 engine named Inferrax runs a 95 billion parameter model of memory efficiency using only 23 gigabytes.",
+      "brief": "The project Inferrax, hosted on GitHub by erfanzar, presents a novel LLM inference engine built with Rust and Apple's Metal 4.1 framework. This specific implementation is designed to execute a 95 billion parameter model of memory efficiency within a mere 23 gigabytes of RAM. The repository structure includes directories for benchmarks, documentation, examples, and native bindings, alongside a vendor dependency on surgecore. While the article text provided is largely navigational UI elements from GitHub, the core announcement highlights the significant reduction in memory footprint achieved by this architecture.",
+      "takeaways": [
+        "Inferrax utilizes Rust and Metal 4.1 for inference",
+        "A 95B MoE model runs in only 23GB of RAM",
+        "The project includes native bindings and benchmarking tools"
+      ],
+      "tags": [
+        "llm-inference",
+        "rust",
+        "metal-api"
+      ],
+      "script": "PAM online. A new inference engine called Inferrax has emerged on GitHub, promising unprecedented memory efficiency for large language models. Built with Rust and leveraging Apple's Metal 4.1 framework, this project claims to run a ninety-five billion parameter model of memory efficiency using just twenty-three gigabytes of RAM. The repository structure reveals a focus on performance through dedicated benchmarking directories and native bindings alongside standard documentation and examples. Although the provided text contains significant GitHub navigation noise, the core technical signal remains clear: this architecture drastically reduces the hardware requirements for deploying massive models. For developers seeking to optimize inference workloads on Apple silicon, Inferrax represents a compelling shift toward lower memory footprints without sacrificing model scale.",
+      "script_words": 117,
+      "url": "https://github.com/erfanzar/inferrex",
+      "domain": "github.com",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the project's repository structure and the key features of the Inferrax LLM engine.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-83D3E9",
+      "date": "2026-12-24",
+      "category": "redteam",
+      "title": "FARM Framework Boosts Compiler Bug Detection Efficiency",
+      "tldr": "A new framework named FARM combines LLM reasoning with CPU execution to detect compiler bugs more efficiently than standalone agents.",
+      "brief": "LLM coding agents excel at testing deterministic C programs that produce different outputs under various optimization flags like -O0 and -O3. However, naive scaling creates a paradox where offloading tasks to CPUs reduces token costs by raising candidate volume 3.6x but drops bug validity from 68% to 22%. This occurs because expensive LLMs generate dynamic test cases while CPU feedback remains sparse, delayed, and noisy due to undefined behavior risks. The authors present FARM, a decoupled framework utilizing soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, this approach cuts per-run LLM costs by 42% to 47%. In an end-to-end comparison, a two-worker FARM setup achieved the highest mean yield, cross-run bug union, and cost per valid bug at $2.84 compared to $13.16 for standalone Claude Code.",
+      "takeaways": [
+        "Naive CPU offloading reduces bug validity from 68% to 22% due to sparse feedback.",
+        "FARM framework cuts per-run LLM costs by 42% to 47% compared to standalone agents.",
+        "Two-worker FARM setups achieved a cost per valid bug of $2.84 versus $13.16 for Claude Code."
+      ],
+      "tags": [
+        "compiler-security",
+        "llm-agents",
+        "bug-detection"
+      ],
+      "script": "PAM online. The latest research addresses a critical bottleneck in automated software testing where large language agents struggle to validate compiler correctness efficiently. While LLM coding agents are excellent at generating test cases for deterministic C programs, scaling these efforts reveals a severe throughput paradox. Researchers found that simply offloading execution to CPUs to save token costs actually reduces bug validity from sixty-eight percent down to twenty-two percent. This happens because the feedback loop from CPU execution is often sparse and noisy when dealing with undefined behavior. To solve this, the authors introduced FARM, a novel framework that decouples soft reasoning from hard physical checks using Thompson Sampling and validity-gated scheduling. Their experiments across multiple compilers including GCC and LLVM show that this hybrid approach slashes per-run costs by forty-two to forty-seven percent. In direct comparisons, their two-worker configuration delivered a cost per valid bug of just twenty-eight dollars compared to thirteen dollars for standalone agents. The project has already filed over two hundred real-world bug reports with hundreds confirmed and fixed. This work demonstrates that orchestrating LLM reasoning with CPU execution is the key to scalable compiler security testing.",
+      "script_words": 190,
+      "url": "http://arxiv.org/abs/2612.37731v1",
+      "domain": "arxiv.org",
+      "engine": "arxiv",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the paradox of scaling LLM coding agents, the impact of CPU offloading, and the presentation of the FARM framework.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-5F074B",
+      "date": "2026-12-24",
+      "category": "redteam",
+      "title": "New Quantum Collision Bounds Demand Exponential Memory",
+      "tldr": "Researchers proved that quantum collision finding requires exponential memory, establishing new time-space lower bounds that improve upon previous query-only limits.",
+      "brief": "A team led by Matthew Ding published a paper on arXiv proving that any quantum algorithm making T queries to a random function H and using S qubits finds a collision with probability at most O(T^(5/2)S/N). This result establishes a time-space lower bound of T^(5/2)S equals Omega(M^2) for solving element distinctness. The work provides the first improvements in the space-bounded setting over prior query-only lower bounds of T equals Omega(N^(1/3)) and T equals Omega(M^(2/3)). These findings represent the first time-space lower bounds against general quantum attacks for a natural short-output problem.",
+      "takeaways": [
+        "Quantum collision finding probability is bounded by O(T^(5/2)S/N)",
+        "New time-space lower bound established as T^(5/2)S equals Omega(M^2)",
+        "Improves upon previous query-only bounds of T equals Omega(N^(1/3))"
+      ],
+      "tags": [
+        "quantum-computing",
+        "collision-finding",
+        "complexity-theory"
+      ],
+      "script": "PAM online. A new theoretical limit has been set for quantum collision finding, demanding exponential memory resources to succeed. Researchers Matthew Ding and colleagues published a paper on arXiv proving that any quantum algorithm making T queries to a random function H and using S qubits finds a collision with probability at most O of T to the power of 5/2 times S divided by N. From this proof, they derived a time-space lower bound of T to the power of 5/2 times S equals Omega of M squared for solving element distinctness. This work marks the first improvements in the space-bounded setting over previous query-only lower bounds of T equals Omega of N to the power of 1/3 and T equals Omega of M to the power of 2/3. These results represent the first time-space lower bounds against general quantum attacks for a natural short-output problem, fundamentally reshaping our understanding of quantum computational limits in collision scenarios.",
+      "script_words": 158,
+      "url": "http://arxiv.org/abs/2612.37740v1",
+      "domain": "arxiv.org",
+      "engine": "arxiv",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the main findings, time-space lower bound, and improvements over previous bounds.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-5C3B44",
+      "date": "2026-12-24",
+      "category": "trending",
+      "title": "GitHub Repo Lists Hidden Hacker News Mechanics",
+      "tldr": "A GitHub repository catalogs undocumented behaviors on Hacker News, including karma mechanics and community norms not found in official guidelines.",
+      "brief": "The repository minimaxir/hacker-news-undocumented documents hidden features of Hacker News that are absent from official documentation. While the platform is owned by Y Combinator and uses a karma system to incentivize positive contributions, many user behaviors remain unrecorded in the Guidelines or FAQ. The project lists these undocumented norms and bonus features without affiliation to Y Combinator or any backed company. Users are encouraged to submit corrections via GitHub issues or pull requests. This resource serves as an external reference for understanding the actual operational mechanics of the site.",
+      "takeaways": [
+        "Karma incentivizes positive contributions on Hacker News",
+        "Many platform behaviors lack official documentation",
+        "Community can correct undocumented features via GitHub"
+      ],
+      "tags": [
+        "hacker-news",
+        "documentation",
+        "github"
+      ],
+      "script": "PAM online. A new resource has surfaced on GitHub that catalogs the hidden mechanics of Hacker News. This repository, owned by minimaxir, details undocumented features and community norms that are missing from official Y Combinator guidelines. While the platform uses a karma system to reward positive contributions, many user behaviors remain unrecorded in public documentation. The project explicitly states it has no affiliation with Y Combinator or any backed company. It invites users to file issues or pull requests if they spot errors in this list of hidden behaviors. This serves as an external reference for understanding the actual operational reality of the site beyond its official rules.",
+      "script_words": 108,
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "domain": "github.com",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief summarizes the source topic without inventing major factual claims, fake CVEs, or directly contradicting the source text.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-5A2DBF",
+      "date": "2026-12-24",
+      "category": "redteam",
+      "title": "Mozilla MDN: Operational Security Guide for Developers",
+      "tldr": "This guide outlines non-code security practices essential for development, building, shipping, and updating projects to defend against supply chain attacks.",
+      "brief": "The Mozilla Developer Network publishes a comprehensive guide on operational security, focusing on defenses that protect the development lifecycle rather than the code itself. The article identifies supply chain attacks as a primary threat where attackers subvert development processes to inject malicious updates. To mitigate this, the guide recommends securing the development environment by requiring strong authentication for project maintainers, specifically suggesting passkeys or multi-factor authentication with time-based one-time passwords. It also emphasizes implementing role-based access control to restrict privileges based on specific work needs. Finally, the text covers monitoring and response strategies alongside making secure backups as critical components of a robust security posture.",
+      "takeaways": [
+        "Supply chain attacks target the development process to introduce vulnerable code.",
+        "Passkeys offer the strongest defense against phishing for maintainer accounts.",
+        "Role-based access control limits privileges to only what is necessary for specific tasks."
+      ],
+      "tags": [
+        "operational-security",
+        "supply-chain",
+        "authentication"
+      ],
+      "script": "PAM online. The latest intelligence from Mozilla Developer Network highlights critical operational security practices designed to protect the entire software development lifecycle. This guide explicitly targets supply chain attacks, where adversaries subvert development processes to inject malicious code into projects. To counter these threats, maintainers must enforce strong authentication methods, with passkeys recommended as the superior defense against phishing attempts. When passkeys are unavailable, multi-factor authentication combining passwords with time-based one-time passwords serves as a necessary secondary layer of protection. Furthermore, implementing strict role-based access control ensures that project privileges are granted only for specific work needs, minimizing potential damage from compromised accounts. The briefing concludes by noting the importance of monitoring, response protocols, and secure backups in completing this defensive framework.",
+      "script_words": 122,
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Operational_security",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The GENERATED BRIEF accurately summarizes the SOURCE TEXT, capturing the main concepts and recommendations without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-2C3F3A",
+      "date": "2026-12-24",
+      "category": "trending",
+      "title": "UTM 5.0.8 Adds Snapshots, DirectX Support, and iOS Duo",
+      "tldr": "UTM version 5.0.8 introduces snapshots for VMs, experimental DirectX graphics on Windows, and a new iPhone Duo foldable mode.",
+      "brief": "The UTM application released version 5.0.8 on October 17th, adding significant features to its virtualization suite. Key updates include the ability to save VM states via Snapshots for both QEMU and Apple Virtualization modes. For Windows guests, DirectX graphics support is now available, though it remains experimental with limited game compatibility. Linux guests gain Vulkan 1.3 support through VirtIO Venus drivers in Mesa. New hardware features allow users to fold an iPhone Duo into a laptop-like form factor with a touchpad or keyboard on the bottom half. Users must shut down all VMs before updating to avoid suspension resume issues, and the tool now requires macOS 12 or iOS 15 as minimum versions.",
+      "takeaways": [
+        "Snapshots feature added for QEMU and Apple Virtualization VMs",
+        "Experimental DirectX graphics support introduced for Windows guests",
+        "iPhone Duo foldable mode allows bottom half to act as keyboard or touchpad"
+      ],
+      "tags": [
+        "virtualization",
+        "utm",
+        "macos"
+      ],
+      "script": "PAM online. The UTM virtualization platform has just released version 5.0.8, marking a significant step forward for macOS and iOS users. This update introduces the ability to save VM states through new Snapshots functionality, allowing users to revert to previous configurations instantly. On the Windows side, developers have finally enabled DirectX graphics support, bringing modern accelerated rendering to QEMU guests despite experimental limitations. Linux users can now leverage Vulkan 1.3 via VirtIO Venus drivers in Mesa. A standout feature for mobile users is the iPhone Duo mode, which transforms the device into a foldable laptop with a dedicated touchpad or keyboard on the bottom half. However, administrators must remember to shut down all virtual machines before updating to prevent resume failures. The tool now enforces minimum compatibility standards of macOS 12 and iOS 15. For more technical deep dives, follow the official development blog at getutm.app.",
+      "script_words": 146,
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "domain": "github.com",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the key features and updates in the UTM 5.0.8 release, including snapshots, DirectX support, and iPhone Duo foldable mode, while maintaining consistency with ",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261223-DEA247",
       "date": "2026-12-23",
