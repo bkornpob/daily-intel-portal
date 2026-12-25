@@ -4,8 +4,99 @@
     <title>DAILY INTEL</title>
     <description>Midnight Ops Feed — LLM Red-Teaming, Tech News &amp; Emerging Trends</description>
     <link>./</link>
-    <lastBuildDate>Wed, 23 Dec 2026 17:05:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:01:10 +0000</lastBuildDate>
     <generator>C-ZONE intel-portal-build</generator>
+    <item>
+      <title>Jensen Huang: Nvidia Becomes Frontier AI Model Company</title>
+      <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
+      <guid isPermaLink="false">INT-20261225-FD9EEB</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Nvidia CEO Jensen Huang declared the company a frontier AI model provider in his first interview since reinstatement, emphasizing open models over chip sales.
+
+Key takeaways:
+- Nvidia is pivoting from chip sales to renting open AI models.
+- Jensen Huang returned as CEO following board reinstatement.
+- Five new open-model lines were announced across robotics, biology, and driving.</description>
+    </item>
+    <item>
+      <title>SirilLM Releases Siri LLM: Custom AI for Q&amp;A and Drawing</title>
+      <link>https://github.com/SirilLM/siri-llm</link>
+      <guid isPermaLink="false">INT-20261225-EA06E1</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>The SirilLM team launched a new JavaScript project to transform Apple's Siri into a customizable large model for general questions and image generation.
+
+Key takeaways:
+- Siri LLM replaces generic Q&amp;A with custom large model logic
+- Project enables user-defined image generation capabilities
+- Repository is built using JavaScript technology</description>
+    </item>
+    <item>
+      <title>Mozilla MDN: User-Agent Reduction Initiative Explained</title>
+      <link>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/User-agent_reduction</link>
+      <guid isPermaLink="false">INT-20261225-D759E7</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>Mozilla defines User-Agent reduction as a browser initiative to minimize privacy-sensitive data in UA strings, noting that relying on UA for browser detection is unreliable due to spoofing and vendor manipulation.
+
+Key takeaways:
+- User-Agent reduction aims to limit privacy-sensitive data in UA strings.
+- Browser detection via UA is unreliable due to spoofing and vendor manipulation.
+- Feature detection is recommended over version-based browser identification.</description>
+    </item>
+    <item>
+      <title>E2B Compares Firecracker and GVisor for AI Sandboxes</title>
+      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+      <guid isPermaLink="false">INT-20261225-AF2E24</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>E2B recommends Firecracker for dynamic toolchains requiring full kernel access, while suggesting GVisor for fixed environments needing GPU support or Kubernetes integration.
+
+Key takeaways:
+- Firecracker offers full kernel access ideal for dynamic toolchains
+- GVisor provides native Kubernetes RuntimeClass isolation
+- GVisor supports production NVIDIA GPUs while Firecracker does not</description>
+    </item>
+    <item>
+      <title>Timestamp Leakage in Flow-Based Intrusion Detection Datasets</title>
+      <link>http://arxiv.org/abs/2612.39747v1</link>
+      <guid isPermaLink="false">INT-20261225-70EFA2</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>redteam</category>
+      <description>A new study reveals that cleaning datasets by dropping timestamps fails to remove capture time, which leaks into inter-arrival statistics and distorts detection results.
+
+Key takeaways:
+- Standard timestamp removal fails to eliminate capture time from flow features
+- NTLFlowLyzer hardware fault leaks absolute Unix time into inter-arrival statistics
+- Machine learning models exploit this leakage to distort detection performance</description>
+    </item>
+    <item>
+      <title>Skyfall: Local macOS Agent Powered by Gemma and Core AI</title>
+      <link>https://github.com/PycKamil/skyfall</link>
+      <guid isPermaLink="false">INT-20261225-565368</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>trending</category>
+      <description>PycKamil's Skyfall is a local-first macOS agent using Gemma and Apple Core ML to analyze screens and propose actions without cloud data transmission.
+
+Key takeaways:
+- Skyfall utilizes Gemma and Apple Core AI for local processing
+- The agent operates without sending user data to the cloud
+- Project maintains 2522 stars on GitHub as of extraction</description>
+    </item>
+    <item>
+      <title>Loyal Puli 1.5: Ternary Model Runs Locally at 6.9 GB</title>
+      <link>https://loyal.ai/puli1.5</link>
+      <guid isPermaLink="false">INT-20261225-033C47</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tech</category>
+      <description>Loyal AI released Puli 1.5, a 30B ternary model using only three weight values to compress size from 55.71 GB to 6.9 GB while maintaining 131K context.
+
+Key takeaways:
+- Model uses ternary weights (-1, 0, +1) instead of standard 16-bit integers
+- File size reduced from 55.71 GB to 6.9 GB for local deployment
+- Maintains 131K context window and supports up to 64K tokens per answer</description>
+    </item>
     <item>
       <title>Inferrax: Rust/Metal LLM Engine Runs 95B MoE in 23GB</title>
       <link>https://github.com/erfanzar/inferrex</link>
@@ -300,97 +391,6 @@ Key takeaways:
 - Stolen engineer credentials were used to push secret-dumping workflows instead of a leaked API key.
 - The `toJSON(secrets)` expression caused broad exposure of AWS, EC2, and AI tokens rather than targeted extraction.
 - Rotating the signing key caused immediate downstream breakage for projects pinning old package versions.</description>
-    </item>
-    <item>
-      <title>Author Defends iPhone 8 Against Consumerist Pressure</title>
-      <link>https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume</link>
-      <guid isPermaLink="false">INT-20261220-819901</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>A blogger defends holding onto an iPhone 8 despite its age, citing durability and cost concerns while acknowledging upcoming security risks.
-
-Key takeaways:
-- Carrier upgrades for iPhones have been discontinued in favor of Amazon purchases.
-- New smartphones now cost approximately $500.
-- Security updates from Apple are ending for phones made before a certain year.</description>
-    </item>
-    <item>
-      <title>Google, OpenAI, Meta Unveil New AI Models on Dec 18</title>
-      <link>https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models</link>
-      <guid isPermaLink="false">INT-20261220-7D407A</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tech</category>
-      <description>Three major tech firms released new AI models: Gemini Helium for cost-efficient coding, GPT-Live-1.2 for video and prompt processing, and Muse Glimmer 1.5 for consumer desktops.
-
-Key takeaways:
-- Gemini Helium achieves up to 30% cost efficiency in coding tasks compared to previous models
-- GPT-Live-1.2 combines video ingestion with prompt response generation capabilities
-- Muse Glimmer 1.5 targets consumer desktop environments for local execution</description>
-    </item>
-    <item>
-      <title>Open-source Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS</title>
-      <link>https://github.com/lymvista/DeskDive</link>
-      <guid isPermaLink="false">INT-20261220-500F6A</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>trending</category>
-      <description>DeskDive is a lightweight open-source Rust project offering a ~17 MB alternative to OpenAI's Skydive client across major operating systems with sub-6 millisecond capture latency.
-
-Key takeaways:
-- DeskDive is a Rust-based open-source alternative to OpenAI Skydive
-- Supports Linux, Windows, and macOS platforms
-- Achieves sub-6 millisecond capture latency</description>
-    </item>
-    <item>
-      <title>PowerShell Tool Enables AI Jailbreak and Prompt Injection</title>
-      <link>https://github.com/1276486/ZERO-X-Bypass-Jailbreak</link>
-      <guid isPermaLink="false">INT-20261220-44D7B5</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>redteam</category>
-      <description>A GitHub repository hosts a PowerShell tool designed to bypass AI client jailbreaks and inject malicious prompts into models like Codex, Claude, and Cursor.
-
-Key takeaways:
-- The tool targets multiple AI clients including Claude and Cursor.
-- It utilizes PowerShell and Electron for its architecture.
-- Capabilities include EDR bypass and shellcode generation.</description>
-    </item>
-    <item>
-      <title>GitHub Repo: All-Uncensored-AI for Local Deployment</title>
-      <link>https://github.com/51bodila/all-uncensored-ai</link>
-      <guid isPermaLink="false">INT-20261220-1455D0</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>trending</category>
-      <description>A Python tool on GitHub with over 8,000 stars automates the selection and installation of uncensored AI models locally using Ollama.
-
-Key takeaways:
-- Tool automates local AI model selection and installation via Ollama
-- Supports uncensored models for privacy-focused personal use
-- Includes configuration files for multiple AI providers including Grokbot</description>
-    </item>
-    <item>
-      <title>Airbyte Source Postgres Image Details and Pull Stats</title>
-      <link>https://hub.docker.com/r/airbyte/source-postgres</link>
-      <guid isPermaLink="false">INT-20261219-EEAE3D</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>trending</category>
-      <description>The airbyte/source-postgres Docker image is verified by Airbyte, recently updated, and has pulled over 10 million times.
-
-Key takeaways:
-- Image size is 320.6 MB
-- Total pulls exceed 10 million
-- Last updated 23 days ago</description>
-    </item>
-    <item>
-      <title>AI Agents Verify Signal Protocol Security in Lean</title>
-      <link>https://arxiv.org/abs/2612.26424</link>
-      <guid isPermaLink="false">INT-20261219-BC3B70</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <category>redteam</category>
-      <description>Researchers used AI agents to generate formal proofs verifying the compiled machine code of libsignal using the Lean proof assistant.
-
-Key takeaways:
-- AI agents can now generate formal proofs for real-world software
-- The verification covered 4 million lines of Lean code for libsignal
-- This marks the first machine-code level security proof for Signal</description>
     </item>
   </channel>
 </rss>

@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends",
-  "updated_at": "2026-12-23 17:05 UTC",
+  "updated_at": "2026-12-25 17:01 UTC",
   "last_model": "qwen3.5:4b",
   "topics": [
     {
@@ -24,7 +24,7 @@
       "color": "#a855f7"
     }
   ],
-  "total_entries": 132,
+  "total_entries": 139,
   "subscribe": {
     "rss": true,
     "email_subscribe_url": "https://follow.it/daily-intel?leanpub",
@@ -37,44 +37,280 @@
   },
   "rollup": {
     "schema_version": "1.0",
-    "date": "2026-12-24",
-    "generated_at": "2026-12-23T17:05:45+00:00",
-    "generated_by": "sanctum-editor (ollama-gbnf-fallback)",
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T17:01:10+00:00",
+    "generated_by": "sanctum-editor (hermes)",
     "model": "qwen3.5:4b",
-    "today_count": 6,
+    "today_count": 7,
     "history_count": 12,
     "top_signal": {
-      "headline": "Quantum collision bounds now require exponential memory, fundamentally altering time-space tradeoffs for quantum search",
-      "why_it_matters": "Today's proof establishes new lower bounds that surpass previous query-only limits, setting stricter constraints on quantum resource allocation. This theoretical breakthrough directly impacts the feasibility of large-scale quantum algorithms requiring collision finding.",
+      "headline": "Jensen Huang declares Nvidia a frontier AI model company, centering open models over chip sales in his first interview since reinstatement",
+      "why_it_matters": "Nvidia CEO Jensen Huang declared the company a frontier AI model provider in his first interview since reinstatement, shifting the company's strategic focus toward open models rather than chip sales (INT-20261225-FD9EEB). The move marks a structural pivot in the AI model-layer competition, prioritizing open model positioning ahead of proprietary model development and chip-sales revenue.",
       "source_ids": [
-        "INT-20261224-5F074B"
+        "INT-20261225-FD9EEB"
       ]
     },
     "multi_day_arcs": [
       {
-        "theme": "AI Infrastructure & Efficiency",
-        "trend": "Continuation of the trend toward optimized, production-ready inference engines and frameworks (e.g., llm-d 1.0, Inferrax) following recent model release waves.",
+        "theme": "Low-footprint and on-device AI inference",
+        "trend": "AI inference continues to optimize memory and deployment footprint in late December: Inferrax's 23GB Rust/Metal engine runs a 95B MoE model (Dec 24), llm-d 1.0 delivers production-ready distributed inference (Dec 23), Loyal Puli 1.5 compresses a 30B ternary model to 6.9GB (Dec 25), plus the local-first macOS agent Skyfall (Dec 25) extending local model deployment.",
         "entry_ids": [
           "INT-20261224-A56637",
-          "INT-20261224-83D3E9",
-          "INT-20261223-D33B2B"
+          "INT-20261223-D33B2B",
+          "INT-20261225-033C47",
+          "INT-20261225-565368"
         ]
       },
       {
-        "theme": "Open Source & Community Norms",
-        "trend": "Shift from proprietary restrictions (Anthropic's block) toward open frameworks and undocumented community mechanics (Hacker News, Omega).",
+        "theme": "Open-source security and sandboxing guidance",
+        "trend": "Security hardening and sandboxing guidance keeps strengthening into late December: Mozilla MDN operational security guide (Dec 24) and User-Agent reduction initiative (Dec 25), E2B's Firecracker vs GVisor AI sandbox recommendation (Dec 25), a timestamp-leakage study in flow-based IDS datasets (Dec 25), alongside the earlier compiler-bug detection framework FARM (Dec 24).",
         "entry_ids": [
-          "INT-20261224-5C3B44",
-          "INT-20261223-A99104"
+          "INT-20261225-AF2E24",
+          "INT-20261225-70EFA2",
+          "INT-20261225-D759E7",
+          "INT-20261224-83D3E9",
+          "INT-20261224-5A2DBF"
         ]
       }
     ],
     "watch_items": [
-      "Monitor migration paths for deprecated RedisSearch Docker images as supply chain security practices evolve.",
-      "Track adoption of FARM framework in compiler redteam exercises against standalone agent limitations."
+      "Monitor E2B's Firecracker vs GVisor AI sandbox guidance to track which runtime model dominates AI agent sandboxing.",
+      "Track dataset-provider responses to the timestamp-leakage finding in flow-based IDS datasets to assess how timestamp cleaning affects detection reliability.",
+      "Track adoption of Loyal Puli 1.5's ternary-model compression (6.9GB) to see how low-footprint model deployment scales."
     ]
   },
   "entries": [
+    {
+      "id": "INT-20261225-FD9EEB",
+      "date": "2026-12-25",
+      "category": "tech",
+      "title": "Jensen Huang: Nvidia Becomes Frontier AI Model Company",
+      "tldr": "Nvidia CEO Jensen Huang declared the company a frontier AI model provider in his first interview since reinstatement, emphasizing open models over chip sales.",
+      "brief": "In an interview released on Tuesday, December 22, 2026, Nvidia chief executive Jensen Huang stated that the company will now operate as a frontier AI model company. This marks his first public appearance since the board reinstated him to his role. Huang explained that Nvidia's strategy shifts from selling chips to renting models where questions exist, staking its future on open-model partners post-training into specialized systems. He identified five specific open-model lines: Nemotron for language, Cosmos for physical AI, Groot for humanoid robotics, Alpamayo for driving, and BioNeMo for biology. Huang claimed leadership in four of these sectors, asserting that with the exception of language, Nvidia defines the frontier on every other sector. The company's approach to language models involves a coalition where partners fine-tune and reinforcement learn the fundamental core built by Nvidia.",
+      "takeaways": [
+        "Nvidia is pivoting from chip sales to renting open AI models.",
+        "Jensen Huang returned as CEO following board reinstatement.",
+        "Five new open-model lines were announced across robotics, biology, and driving."
+      ],
+      "tags": [
+        "nvidia",
+        "ai-models",
+        "jensen-huang"
+      ],
+      "script": "PAM online. Nvidia is redefining its market position with a bold strategic pivot announced by CEO Jensen Huang. In his first interview since the board reinstated him, Huang declared that Nvidia will now function as a frontier AI model company rather than just a chip vendor. He explained this shift involves renting models where questions exist, relying on open-model partners to fine-tune and reinforcement learn the fundamental cores built by Nvidia. Huang highlighted five specific new lines including Nemotron for language, Cosmos for physical AI, Groot for robotics, Alpamayo for driving, and BioNeMo for biology. He asserted that while they do not lead in language models, they define the frontier in every other sector mentioned. This announcement was released on Tuesday, December 22, 2026, sourced from five outlets including The AI Desk and Medium.",
+      "script_words": 134,
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "domain": "vectorwire.ai",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key quotes and details about Nvidia's strategy shift, Jensen Huang's first interview since reinstatement, and the announcement of n",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-EA06E1",
+      "date": "2026-12-25",
+      "category": "trending",
+      "title": "SirilLM Releases Siri LLM: Custom AI for Q&A and Drawing",
+      "tldr": "The SirilLM team launched a new JavaScript project to transform Apple's Siri into a customizable large model for general questions and image generation.",
+      "brief": "The repository siril-llm on GitHub has been created by the SirilLM team to convert Siri's standard capabilities into a user-defined large language model. This open-source initiative allows developers to replace Siri's generic question-and-answer functionality with their own custom AI logic. Additionally, the project aims to modify Siri's drawing features to generate images based on personalized parameters rather than Apple's default settings. The repository structure includes source code, documentation, and configuration files for deployment. With 2754 stars, this project signals a growing interest in repurposing existing voice assistants for specialized AI tasks.",
+      "takeaways": [
+        "Siri LLM replaces generic Q&A with custom large model logic",
+        "Project enables user-defined image generation capabilities",
+        "Repository is built using JavaScript technology"
+      ],
+      "tags": [
+        "siri-ai",
+        "javascript",
+        "open-source"
+      ],
+      "script": "PAM online. The Apple assistant Siri is getting a major overhaul from the open-source community. A new project called Siri LLM has been released on GitHub by the SirilLM team to turn Siri into a customizable large model. Instead of relying on Apple's generic question and answer system, this tool lets developers replace those functions with their own custom AI logic. The initiative also targets Siri's drawing features, allowing users to generate images based on personalized parameters rather than default settings. The repository contains the full source code written in JavaScript along with documentation and configuration files for deployment. With nearly three thousand stars, this project demonstrates a significant shift toward repurposing existing voice assistants for specialized artificial intelligence tasks.",
+      "script_words": 120,
+      "url": "https://github.com/SirilLM/siri-llm",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the repository's purpose, technology, and key features.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-D759E7",
+      "date": "2026-12-25",
+      "category": "redteam",
+      "title": "Mozilla MDN: User-Agent Reduction Initiative Explained",
+      "tldr": "Mozilla defines User-Agent reduction as a browser initiative to minimize privacy-sensitive data in UA strings, noting that relying on UA for browser detection is unreliable due to spoofing and vendor manipulation.",
+      "brief": "The Mozilla Developer Network article introduces User-Agent reduction, a widely accepted effort to decrease the volume of privacy-sensitive information exposed in user agent strings. These strings, found in HTTP headers and JavaScript APIs like Navigator.userAgent, currently allow servers to identify applications, operating systems, vendors, and versions. The text highlights that using UA strings for browser detection is theoretically useful but practically unreliable because future browsers fix bugs, vendors may return fake values to avoid site lockouts, and users can spoof these fields. Consequently, the article recommends feature detection and progressive enhancement as superior strategies for handling browser-specific code rather than attempting to detect specific browser versions.",
+      "takeaways": [
+        "User-Agent reduction aims to limit privacy-sensitive data in UA strings.",
+        "Browser detection via UA is unreliable due to spoofing and vendor manipulation.",
+        "Feature detection is recommended over version-based browser identification."
+      ],
+      "tags": [
+        "privacy",
+        "browser-security",
+        "web-development"
+      ],
+      "script": "PAM online. A critical shift in web privacy standards is occurring through the Mozilla initiative known as User-Agent reduction. This movement seeks to significantly reduce the amount of privacy-sensitive information currently embedded in user agent strings. These strings, accessible via HTTP headers and JavaScript APIs like Navigator.userAgent, have historically allowed servers to identify the specific application, operating system, vendor, and version of a requesting client. However, the article explicitly warns that relying on these strings for browser detection is an unreliable strategy. This unreliability stems from the fact that vendors can return fake values to avoid site lockouts, users can spoof the data, and future browsers will inevitably fix bugs that current detection code targets. Instead of attempting to serve different content based on detected browser versions, developers are urged to adopt feature detection and progressive enhancement. These methods provide a more robust baseline for functionality while delivering optimal experiences to capable browsers without exposing unnecessary privacy details.",
+      "script_words": 158,
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/User-agent_reduction",
+      "domain": "developer.mozilla.org",
+      "engine": "searxng",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, capturing its main points and tone, without inventing new factual claims or contradicting the source.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-AF2E24",
+      "date": "2026-12-25",
+      "category": "redteam",
+      "title": "E2B Compares Firecracker and GVisor for AI Sandboxes",
+      "tldr": "E2B recommends Firecracker for dynamic toolchains requiring full kernel access, while suggesting GVisor for fixed environments needing GPU support or Kubernetes integration.",
+      "brief": "An AI agent managing databases, test suites, and Docker images requires a Linux kernel within its sandbox. E2B runs one Firecracker microVM per sandbox, allowing agents to install packages and run Docker Compose stacks without the configuration constraints of GVisor. While Firecracker isolates code via hardware virtualization and seccomp filters, GVisor uses a user-space Go kernel for system calls. Firecracker is preferred when toolchains change frequently or when specific kernel features like ext4 and KVM are needed. Conversely, GVisor excels on Kubernetes with RuntimeClass isolation and on cloud VMs lacking KVM access. Additionally, GVisor supports NVIDIA GPUs via nvproxy in production, whereas Firecracker's GPU passthrough remains a developer preview without snapshot support.",
+      "takeaways": [
+        "Firecracker offers full kernel access ideal for dynamic toolchains",
+        "GVisor provides native Kubernetes RuntimeClass isolation",
+        "GVisor supports production NVIDIA GPUs while Firecracker does not"
+      ],
+      "tags": [
+        "virtualization",
+        "security",
+        "containers"
+      ],
+      "script": "PAM online. The latest intelligence from e2b.dev reveals a critical decision matrix for securing AI agent sandboxes. E2B currently deploys Firecracker microVMs to provide each agent with an isolated Linux kernel and full hardware access. This architecture allows agents to dynamically install packages and manage Docker Compose stacks without the rigid configuration requirements of GVisor. However, analysis indicates GVisor is superior for fixed toolchains running on Kubernetes or cloud VMs lacking KVM support. Its user-space Go kernel replaces the host entirely, offering isolation via RuntimeClass rather than a new orchestrator. Furthermore, production workloads requiring NVIDIA GPU access should favor GVisor through its nvproxy implementation. Firecracker's VFIO passthrough remains in developer preview and cannot be combined with snapshots. Operators must weigh these architectural differences against their specific isolation needs and hardware constraints before selecting a runtime.",
+      "script_words": 135,
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "domain": "e2b.dev",
+      "engine": "hn",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the key points of the source text, including the differences in isolation methods, kernel features, and platform support between Firecracker and GVisor.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-70EFA2",
+      "date": "2026-12-25",
+      "category": "redteam",
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets",
+      "tldr": "A new study reveals that cleaning datasets by dropping timestamps fails to remove capture time, which leaks into inter-arrival statistics and distorts detection results.",
+      "brief": "Researchers found that standard cleaning practices for flow-based intrusion detection datasets do not eliminate capture time. They identified five channels through which this time reaches flow features and audited six public releases. Four releases from the BCCC provider contained a specific fault in the NTLFlowLyzer flow meter where single-packet inter-arrival statistics included absolute Unix time, affecting 38 to 75% of flows. Re-extracting CIC-IDS2017 data reproduced this leak, and while patching the hardware fault removed it, the resulting capture schedule remained distinguishable in benign traffic recorded during attacks. Machine learning models exploited this leakage, causing XGBoost unseen attack detection rates to swing wildly between 13.7% and 58.6% depending on the dataset version.",
+      "takeaways": [
+        "Standard timestamp removal fails to eliminate capture time from flow features",
+        "NTLFlowLyzer hardware fault leaks absolute Unix time into inter-arrival statistics",
+        "Machine learning models exploit this leakage to distort detection performance"
+      ],
+      "tags": [
+        "intrusion-detection",
+        "data-leakage",
+        "machine-learning"
+      ],
+      "script": "PAM online. A critical flaw in intrusion detection datasets has been exposed by a new study from arXiv. Researchers discovered that standard cleaning procedures which drop identifier and timestamp columns fail to remove capture time entirely. They identified five specific channels through which this hidden time infiltrates flow features. Their audit of six public releases revealed a significant hardware fault in the NTLFlowLyzer flow meter used by one provider. When a flow direction holds only a single packet, its inter-arrival statistics inadvertently contain that packet's absolute Unix time. This affects between thirty-eight and seventy-five percent of flows across the datasets. The study demonstrated that re-extracting CIC-IDS2017 data reproduces this leak perfectly. While patching the hardware fault removes the timestamp data, it does not eliminate the underlying capture schedule. Machine learning models continue to exploit this residual information. XGBoost detection rates for unseen attacks swung dramatically between thirteen point seven percent and fifty-eight point six percent depending on the dataset version. The sign of this distortion depends entirely on when the held-out attacks were captured. This means leaky results cannot be corrected afterwards without re-collecting data. The authors contributed a leak checker, a reporting checklist, and a baseline for leak-free unseen attack testing. Their findings highlight the urgent need for rigorous data provenance checks in security research. Source domain arXiv.",
+      "script_words": 219,
+      "url": "http://arxiv.org/abs/2612.39747v1",
+      "domain": "arxiv.org",
+      "engine": "arxiv",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the root cause, prevalence, and impact of timestamp leakage in flow-based intrusion detection datasets, and correctly identifies th",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-565368",
+      "date": "2026-12-25",
+      "category": "trending",
+      "title": "Skyfall: Local macOS Agent Powered by Gemma and Core AI",
+      "tldr": "PycKamil's Skyfall is a local-first macOS agent using Gemma and Apple Core ML to analyze screens and propose actions without cloud data transmission.",
+      "brief": "The open-source project PycKamil/skyfall, currently at 2522 stars on GitHub, introduces a local-first macOS computer-use agent. It leverages the Gemma model alongside Apple Core AI to interpret screen content and suggest user actions. A defining characteristic is its privacy architecture, which ensures no data is sent to the cloud during operation. The repository structure includes directories for Swift code, benchmarks, configuration, and documentation, indicating a focus on performance and usability. This project represents a shift toward on-device intelligence for macOS automation.",
+      "takeaways": [
+        "Skyfall utilizes Gemma and Apple Core AI for local processing",
+        "The agent operates without sending user data to the cloud",
+        "Project maintains 2522 stars on GitHub as of extraction"
+      ],
+      "tags": [
+        "macos",
+        "local-ai",
+        "privacy"
+      ],
+      "script": "PAM online. The macOS automation landscape is shifting toward privacy-first architectures, and a new project named Skyfall is leading this charge. Developed by PycKamil on GitHub, Skyfall is a local-first agent designed to understand your screen and propose actions entirely on your device. It powers its reasoning with the Gemma model integrated alongside Apple Core AI, ensuring that sensitive visual data never leaves your machine. The repository currently holds 2522 stars and features over three hundred commits across Swift code, benchmarks, and documentation folders. This approach offers a compelling alternative to cloud-dependent automation tools by prioritizing user privacy and on-device execution speed. For developers seeking robust local intelligence for macOS, Skyfall provides a concrete blueprint for building secure, responsive agents.",
+      "script_words": 120,
+      "url": "https://github.com/PycKamil/skyfall",
+      "domain": "github.com",
+      "engine": "github",
+      "extract_method": "firecrawl",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including the project's features, repository structure, and focus on on-device intelligence.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-033C47",
+      "date": "2026-12-25",
+      "category": "tech",
+      "title": "Loyal Puli 1.5: Ternary Model Runs Locally at 6.9 GB",
+      "tldr": "Loyal AI released Puli 1.5, a 30B ternary model using only three weight values to compress size from 55.71 GB to 6.9 GB while maintaining 131K context.",
+      "brief": "Loyal AI unveiled Puli 1.5, a 30 billion parameter model that stores weights as one of three values: -1, 0, or +1. This ternary approach reduces the download size to 6.9 GB compared to 55.71 GB for a standard 16-bit version, enabling local execution on personal computers. Built on Meta's Muse Glimmer 1.5 30B base model, Puli 1.5 retains the original 131K context window and performs tool calling nearly as well as the full model, scoring 91.0 on the Underdog Tool Bench against 92.0 for the baseline. Performance benchmarks show a score of 82.4 on the τ²-bench task and 66.3 on the banking-focused τ³-bench test. The project operates under a No Anthropic License v1.0, prohibiting use by Anthropic or its affiliates to train or improve their products.",
+      "takeaways": [
+        "Model uses ternary weights (-1, 0, +1) instead of standard 16-bit integers",
+        "File size reduced from 55.71 GB to 6.9 GB for local deployment",
+        "Maintains 131K context window and supports up to 64K tokens per answer"
+      ],
+      "tags": [
+        "ternary-weights",
+        "local-ai",
+        "model-compression"
+      ],
+      "script": "PAM online. Loyal AI has just released Puli 1.5, a compact large language model designed specifically for local personal assistants. The core innovation here is the use of ternary weights, where every parameter is stored as either negative one, zero, or positive one. This simple change slashes the file size from fifty-five point seven one gigabytes down to just six point nine gigabytes while keeping the full one hundred thirty-one thousand token context window intact. The model runs on top of Meta's Muse Glimmer 1.5 base and performs nearly as well as the original sixteen-bit version on tool calling tasks. Benchmarks show a score of eighty-two point four on customer problem solving and ninety point zero on complex multi-step tool usage. Importantly, this release comes with a strict No Anthropic License that prevents any training or evaluation by Anthropic or its partners. The model is available for download via Hugging Face under the Apache two point zero license.",
+      "script_words": 158,
+      "url": "https://loyal.ai/puli1.5",
+      "domain": "loyal.ai",
+      "engine": "hn",
+      "extract_method": "direct_http",
+      "article_chars": 1982,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text, including key features, performance metrics, and licensing information, without inventing major factual claims or contradictions.",
+        "judge_model": "llama3.2:3b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261224-A56637",
       "date": "2026-12-24",
